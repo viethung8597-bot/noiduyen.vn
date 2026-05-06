@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Nối Duyên — Ghép Đôi Bằng Tử Vi | Kết Nối Duyên Số Định Mệnh</title>
+    <meta name="description"
+        content="Nối Duyên — Nền tảng mai mối #1 TP.HCM. Chúng tôi phân tích Tử Vi & ngày giờ sinh để tự động ghép đôi chính xác nhất. Đăng ký ngay — chỉ 190K cho 100 suất đầu tiên!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="main-nav">
+        <div class="container nav-inner">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">🧧</span>
+                <span class="logo-text">Nối <span class="logo-accent">Duyên</span></span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#how-it-works">Cách Hoạt Động</a></li>
+                <li><a href="#do-duyen">Đo Duyên</a></li>
+                <li><a href="#duyen-card">Duyên Card</a></li>
+                <li><a href="#pricing">Bảng Giá</a></li>
+                <li><a href="#stories">Câu Chuyện</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#register" class="btn-primary-sm">Đăng Ký Ngay</a>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="images/hero-bg.png" alt="Couple connected by red thread" loading="eager">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="thread-particles" id="thread-particles"></div>
+        <div class="container hero-content">
+            <div class="hero-badge">🔮 Phân Tích Tử Vi — Ghép Đôi Tự Động</div>
+            <h1 class="hero-title">
+                Tìm Người <span class="text-gradient">Định Mệnh</span><br>
+                Bằng <span class="text-gradient-alt">Tử Vi</span>
+            </h1>
+            <p class="hero-subtitle">
+                Chúng tôi phân tích <strong>ngày giờ sinh & Tử Vi</strong> của bạn để <strong>tự động tìm ra người hợp
+                    mệnh nhất</strong>. Không phải may rủi — là khoa học tâm linh kết tinh qua các thuật toán phần mềm.
+            </p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="2850">0</span>
+                    <span class="stat-suffix">K+</span>
+                    <span class="stat-label">Người độc thân TP.HCM</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="89">0</span>
+                    <span class="stat-suffix">%</span>
+                    <span class="stat-label">Tỷ lệ hợp duyên</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="100">0</span>
+                    <span class="stat-suffix">🎁</span>
+                    <span class="stat-label">Suất ưu đãi còn lại</span>
+                </div>
+            </div>
+            <div class="hero-cta">
+                <a href="#do-duyen" class="btn-primary pulse-glow">🔮 Đo Duyên Miễn Phí</a>
+                <a href="#pricing" class="btn-secondary">Xem Gói 190K →</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Cuộn xuống</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="section problem-section" id="problem">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">💔 Nỗi Đau</span>
+                <h2>Bạn Đang Gặp Vấn Đề Này?</h2>
+            </div>
+            <div class="problem-grid">
+                <div class="problem-card glass-card">
+                    <div class="problem-icon">📱</div>
+                    <h3>Chán quẹt Tinder?</h3>
+                    <p>80% profile fake, chat 100 người gặp được 1. Tốn thời gian, tổn thương tinh thần.</p>
+                </div>
+                <div class="problem-card glass-card">
+                    <div class="problem-icon">⏰</div>
+                    <h3>Quá bận để yêu?</h3>
+                    <p>25-35 tuổi, tập trung sự nghiệp, xung quanh toàn đồng nghiệp đã có đôi.</p>
+                </div>
+                <div class="problem-card glass-card">
+                    <div class="problem-icon">🎯</div>
+                    <h3>Không biết mình hợp ai?</h3>
+                    <p>Yêu rồi chia, chia rồi yêu. Không biết "type" nào mới thật sự phù hợp với mình.</p>
+                </div>
+                <div class="problem-card glass-card">
+                    <div class="problem-icon">🔮</div>
+                    <h3>Tin vào duyên số?</h3>
+                    <p>Muốn tìm người "hợp mệnh, hợp tuổi" nhưng không biết cách xem — hay xem rồi không biết tìm ai.
+                    </p>
+                </div>
+            </div>
+            <div class="problem-cta">
+                <p class="highlight-text">👆 Nếu bạn gật đầu ít nhất 1 lần — <strong>Nối Duyên</strong> chính là giải
+                    pháp.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section howitworks-section" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">🤖 Tử Vi</span>
+                <h2>Cách <span class="text-gradient">Chúng Tôi Ghép Đôi</span> Hoạt Động</h2>
+                <p class="section-desc">4 bước đơn giản — Chúng tôi làm hết phần phức tạp cho bạn</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">📝</div>
+                    <h3>Nhập Ngày Giờ Sinh</h3>
+                    <p>Bạn cung cấp ngày, tháng, năm, giờ sinh (âm lịch hoặc dương lịch). Càng chính xác, kết quả càng
+                        chuẩn.</p>
+                </div>
+                <div class="step-connector">
+                    <div class="thread-line"></div>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">🤖</div>
+                    <h3>Phân Tích Tử Vi</h3>
+                    <p>Chúng tôi phân tích Tử Vi, Thần Số Học, Ngũ Hành để xác định bản đồ tình duyên của bạn.</p>
+                </div>
+                <div class="step-connector">
+                    <div class="thread-line"></div>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">💕</div>
+                    <h3>Tự Động Ghép Đôi</h3>
+                    <p>Chúng tôi so sánh hàng trăm hồ sơ để tìm người <strong>hợp mệnh nhất</strong> với bạn. Kết quả
+                        gửi qua Telegram.</p>
+                </div>
+                <div class="step-connector">
+                    <div class="thread-line"></div>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">04</div>
+                    <div class="step-icon">☕</div>
+                    <h3>Gặp Gỡ & Kết Nối</h3>
+                    <p>Hẹn gặp tại quán café đối tác (giảm giá với Duyên Card). An toàn, thoải mái, đúng người.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Đo Duyên AI Section -->
+    <section class="section doduyen-section" id="do-duyen">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">🔮 Đo Duyên</span>
+                <h2>Phân Tích <span class="text-gradient">Tử Vi Tình Duyên</span></h2>
+                <p class="section-desc">Nhập ngày giờ sinh — Chúng tôi sẽ phân tích Tử Vi và cho bạn biết bạn hợp với ai
+                </p>
+            </div>
+            <div class="doduyen-card glass-card">
+                <form id="doduyen-form" class="doduyen-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Họ tên của bạn <span class="required">*</span></label>
+                            <input type="text" id="dd-name" placeholder="Nguyễn Văn A" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Giới tính <span class="required">*</span></label>
+                            <select id="dd-gender" required>
+                                <option value="">Chọn...</option>
+                                <option value="nam">Nam</option>
+                                <option value="nu">Nữ</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Ngày sinh (dương lịch) <span class="required">*</span></label>
+                            <input type="date" id="dd-birthday" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Giờ sinh (nếu biết)</label>
+                            <select id="dd-birthtime">
+                                <option value="">Không rõ</option>
+                                <option value="ty">Tý (23h-1h)</option>
+                                <option value="suu">Sửu (1h-3h)</option>
+                                <option value="dan">Dần (3h-5h)</option>
+                                <option value="mao">Mão (5h-7h)</option>
+                                <option value="thin">Thìn (7h-9h)</option>
+                                <option value="ti">Tỵ (9h-11h)</option>
+                                <option value="ngo">Ngọ (11h-13h)</option>
+                                <option value="mui">Mùi (13h-15h)</option>
+                                <option value="than">Thân (15h-17h)</option>
+                                <option value="dau">Dậu (17h-19h)</option>
+                                <option value="tuat">Tuất (19h-21h)</option>
+                                <option value="hoi">Hợi (21h-23h)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Số điện thoại (Telegram) <span class="required">*</span></label>
+                            <input type="tel" id="dd-phone" placeholder="0901 234 567" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" id="dd-email" placeholder="email@example.com">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Bạn mong muốn nửa kia như thế nào? (tuỳ chọn)</label>
+                        <textarea id="dd-note" rows="3"
+                            placeholder="Ví dụ: Người hiền lành, chín chắn, yêu gia đình..."></textarea>
+                    </div>
+                    <div class="form-note-inline">
+                        <span class="slots-badge">🔥 Còn <strong id="slots-count">100</strong> suất ưu đãi 190K</span>
+                    </div>
+                    <button type="submit" class="btn-primary btn-full" id="doduyen-submit">
+                        <span class="btn-text">🔮 Phân Tích Tử Vi & Đăng Ký Ghép Đôi</span>
+                        <span class="btn-loading" style="display:none;">⏳ Đang gửi...</span>
+                    </button>
+                </form>
+                <div id="doduyen-result" class="doduyen-result" style="display:none;">
+                    <div class="result-icon">🧧</div>
+                    <h3 id="result-title"></h3>
+                    <div id="result-content" class="result-content"></div>
+                    <div class="result-actions">
+                        <a href="#pricing" class="btn-primary">💕 Xem Gói Ghép Đôi Chính Thức</a>
+                        <button class="btn-secondary btn-retry" onclick="resetDoDuyen()">🔄 Thử Lại</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Duyên Card Section (replaces complex ecosystem)-->
+    <section class="section duyencard-section" id="duyen-card">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">💳 Đặc Quyền</span>
+                <h2><span class="text-gradient">Duyên Card</span> — Thẻ Hẹn Hò Ưu Đãi</h2>
+                <p class="section-desc">Thẻ thành viên dành riêng cho cặp đôi Nối Duyên — giảm giá tại 50+ địa điểm hẹn
+                    hò TP.HCM</p>
+            </div>
+            <div class="duyencard-showcase">
+                <div class="duyencard-visual">
+                    <div class="card-3d">
+                        <div class="card-front">
+                            <div class="card-brand">🧧 Nối Duyên</div>
+                            <div class="card-name-label">DUYÊN CARD</div>
+                            <div class="card-chip">💳</div>
+                            <div class="card-number">•••• •••• •••• 2026</div>
+                            <div class="card-holder">THÀNH VIÊN NỐI DUYÊN</div>
+                            <div class="card-validity">Hiệu lực: 12 tháng</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="duyencard-benefits">
+                    <div class="benefit-item glass-card">
+                        <div class="benefit-icon">☕</div>
+                        <div class="benefit-info">
+                            <h4>50+ Quán Café & Nhà Hàng</h4>
+                            <p>Giảm 10-30% tại các quán café đẹp, nhà hàng lãng mạn TP.HCM</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item glass-card">
+                        <div class="benefit-icon">🎬</div>
+                        <div class="benefit-info">
+                            <h4>Rạp Phim & Giải Trí</h4>
+                            <p>Combo couple giá ưu đãi tại CGV, Galaxy, Lotte — mỗi tuần đều có deal</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item glass-card">
+                        <div class="benefit-icon">💐</div>
+                        <div class="benefit-info">
+                            <h4>Quà & Hoa Tươi</h4>
+                            <p>Deal đặc biệt Valentine, 8/3, Anniversary — luôn có ưu đãi cho thành viên</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item glass-card">
+                        <div class="benefit-icon">🧖</div>
+                        <div class="benefit-info">
+                            <h4>Spa & Couple Activities</h4>
+                            <p>Massage couple, workshop nấu ăn, painting date — trải nghiệm hẹn hò mới lạ</p>
+                        </div>
+                </div>
+                    <div class="benefit-item glass-card">
+                        <div class="benefit-icon">🛍️</div>
+                        <div class="benefit-info">
+                            <h4>Sản Phẩm Tình Yêu</h4>
+                            <p>Ưu đãi độc quyền cho các sản phẩm cặp đôi, quà tặng kỷ niệm</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item glass-card">
+                        <div class="benefit-icon">✈️</div>
+                        <div class="benefit-info">
+                            <h4>Du Lịch Trăng Mật</h4>
+                            <p>Tour du lịch lãng mạn, combo nghỉ dưỡng resort giá tốt</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item glass-card">
+                        <div class="benefit-icon">💒</div>
+                        <div class="benefit-info">
+                            <h4>Cưới Hỏi Gia Đình</h4>
+                            <p>Giảm giá dịch vụ chụp ảnh cưới, trang phục, nhà hàng tiệc cưới</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item glass-card">
+                        <div class="benefit-icon">👶</div>
+                        <div class="benefit-info">
+                            <h4>Mẹ Và Bé</h4>
+                            <p>Ưu đãi đặc biệt cho các dịch vụ chăm sóc và sản phẩm mẹ & bé</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="duyencard-cta" style="display: flex; flex-direction: column; align-items: center; gap: 15px;">
+                <p>Duyên Card tặng <strong>MIỄN PHÍ</strong> khi đăng ký gói <strong>Nối Duyên</strong> trở lên</p>
+                <div style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: center;">
+                    <a href="duyencard.html" class="btn-primary pulse-glow" style="background: linear-gradient(135deg, #d6336c, #a61e4d);">Mở App Duyên Card 🎁</a>
+                    <a href="#pricing" class="btn-primary" style="background: transparent; border: 2px solid var(--deep-rose); color: var(--deep-rose); box-shadow: none;">Xem Bảng Giá →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stories Section -->
+    <section class="section stories-section" id="stories">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">💕 Câu Chuyện</span>
+                <h2>Những Cặp Đôi <span class="text-gradient">Nối Duyên</span> Thành</h2>
+            </div>
+            <div class="stories-grid">
+                <div class="story-card glass-card">
+                    <div class="story-quote">"Hệ thống phân tích tử vi cho mình và anh ấy hợp mệnh Kim - Thổ. Ban đầu
+                        không tin, nhưng gặp nhau thì đúng là 'duyên trời định'. Giờ đã cưới rồi!"</div>
+                    <div class="story-author">
+                        <div class="story-avatar">👩‍❤️‍👨</div>
+                        <div>
+                            <strong>Minh Thư & Hoàng Nam</strong>
+                            <span>Ghép đôi tháng 8/2025 → Cưới tháng 3/2026</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="story-card glass-card">
+                    <div class="story-quote">"Mình introvert, ngại app hẹn hò. Nối Duyên xem tử vi rồi tự ghép với anh
+                        ấy — mọi thứ 'click' từ lần gặp đầu tiên. Giờ yêu nhau hạnh phúc lắm."</div>
+                    <div class="story-author">
+                        <div class="story-avatar">💑</div>
+                        <div>
+                            <strong>Thanh Hà & Đức Anh</strong>
+                            <span>Ghép đôi tháng 11/2025 → Yêu nhau 5 tháng</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="story-card glass-card">
+                    <div class="story-quote">"Bạn bè introduce app quẹt hoài không được. Thử Nối Duyên, nhập đúng ngày
+                        giờ sinh — Hệ thống ghép cho 1 bạn hợp cung hợp số. 190K mà đổi đời luôn!"</div>
+                    <div class="story-author">
+                        <div class="story-avatar">❤️</div>
+                        <div>
+                            <strong>Phương Linh</strong>
+                            <span>Đăng ký tháng 1/2026 — Đã có người yêu</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="story-card glass-card">
+                    <div class="story-quote">"Lúc đầu mình chỉ định xem tử vi cho vui vì tò mò. Không ngờ hệ thống lại phân tích đúng tính cách mình đến vậy. Bạn nam được ghép đôi rất tinh tế, nói chuyện hợp gu. Mới đi cafe tuần trước mà giờ đã thấy 'đúng người' rồi."</div>
+                    <div class="story-author">
+                        <div class="story-avatar">🥰</div>
+                        <div>
+                            <strong>Thu Trang & Nhật Minh</strong>
+                            <span>Ghép đôi tháng 2/2026 → Đang tìm hiểu</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="story-card glass-card">
+                    <div class="story-quote">"Mình làm IT, môi trường toàn nam nên cực khó kiếm người yêu. Nối Duyên giúp mình tiết kiệm bao nhiêu thời gian quẹt app mệt mỏi. Bạn gái hiện tại cực kỳ hiểu chuyện và thông cảm cho công việc của mình."</div>
+                    <div class="story-author">
+                        <div class="story-avatar">👨‍💻</div>
+                        <div>
+                            <strong>Hoàng Bách</strong>
+                            <span>Gói Premium → Hẹn hò 3 tháng</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="story-card glass-card">
+                    <div class="story-quote">"Từng đổ vỡ nên mình rất sợ chọn sai người lần nữa. Chuyên viên tử vi tư vấn rất sâu, chỉ ra những điểm yếu trong tình cảm của mình. Người hiện tại có lá số bù trừ hoàn hảo. Cảm ơn Nối Duyên rất nhiều."</div>
+                    <div class="story-author">
+                        <div class="story-avatar">💍</div>
+                        <div>
+                            <strong>Ngọc Mai & Tiến Dũng</strong>
+                            <span>Ghép đôi tháng 10/2025 → Đã đính hôn</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">💰 Bảng Giá</span>
+                <h2>Chọn Gói <span class="text-gradient">Phù Hợp</span></h2>
+                <p class="section-desc">Chúng tôi phân tích tử vi hoàn toàn miễn phí — chọn gói để được ghép đôi chính
+                    thức</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card glass-card">
+                    <div class="pricing-name">Khám Phá</div>
+                    <div class="pricing-price"><span class="price-currency">đ</span>190K</div>
+                    <div class="pricing-period">
+                        <span class="pricing-promo">🔥 Ưu đãi 100 suất đầu tiên</span>
+                    </div>
+                    <div class="pricing-original">Chỉ thanh toán trước 50% (95K)<br>Hoàn tất thanh toán khi ghép đôi</div>
+                    <ul class="pricing-features">
+                        <li>✅ Xem tử vi & hỗ trợ duyên miễn phí</li>
+                        <li>✅ Ghép đôi 1 lần</li>
+                        <li>✅ Báo cáo duyên số chi tiết</li>
+                        <li>✅ Tham gia group cộng đồng</li>
+                        <li>❌ Setup buổi hẹn</li>
+                        <li>❌ Duyên Card</li>
+                    </ul>
+                    <a href="#register" class="btn-primary btn-full pulse-glow">🔥 Đăng Ký 190K →</a>
+                </div>
+                <div class="pricing-card glass-card popular">
+                    <div class="popular-badge">⭐ PHỔ BIẾN NHẤT</div>
+                    <div class="pricing-name">Nối Duyên</div>
+                    <div class="pricing-price"><span class="price-currency">đ</span>490K</div>
+                    <div class="pricing-period">Combo hẹn hò trọn gói</div>
+                    <div class="pricing-original">Chỉ thanh toán trước 50% (245K)<br>Hoàn tất thanh toán khi ghép đôi</div>
+                    <ul class="pricing-features">
+                        <li>✅ Tất cả gói Khám Phá</li>
+                        <li>✅ <strong>1 buổi hẹn tại quán Café</strong></li>
+                        <li>✅ Setup bàn riêng lãng mạn</li>
+                        <li>✅ Nước trái cây cho 2 người</li>
+                        <li>✅ Hoa tươi & đèn trang trí</li>
+                        <li>✅ <strong>Ưu đãi Duyên Card</strong> (giảm giá 50+ nơi)</li>
+                    </ul>
+                    <a href="#register" class="btn-primary btn-full">Đăng Ký Ngay 🧧</a>
+                </div>
+                <div class="pricing-card glass-card">
+                    <div class="pricing-name">Nối Duyên Premium</div>
+                    <div class="pricing-price"><span class="price-currency">đ</span>1.990K</div>
+                    <div class="pricing-period">/ 3 tháng</div>
+                    <div class="pricing-original">Chỉ thanh toán trước 50% (995K)<br>Hoàn tất thanh toán khi ghép đôi</div>
+                    <ul class="pricing-features">
+                        <li>✅ Tất cả gói Nối Duyên 490K</li>
+                        <li>✅ Ghép đôi 3 lần/tháng</li>
+                        <li>✅ <strong>Duyên Card MIỄN PHÍ</strong></li>
+                        <li>✅ Tư vấn hẹn hò 1 buổi</li>
+                        <li>✅ Báo cáo tử vi tương hợp chuyên sâu</li>
+                        <li>✅ Hỗ trợ 24/7</li>
+                    </ul>
+                    <a href="#register" class="btn-primary btn-full">Liên Hệ Tư Vấn</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Register / CTA Section -->
+    <section class="section register-section" id="register">
+        <div class="container">
+            <div class="register-card glass-card">
+                <div class="register-content">
+                    <div class="register-icon">🧧</div>
+                    <h2>Đăng Ký <span class="text-gradient">Ghép Đôi</span></h2>
+                    <p>Nhập thông tin tử vi — Chúng tôi sẽ tìm người hợp duyên nhất cho bạn</p>
+                    <form id="register-form" class="register-form" autocomplete="on">
+                        <div class="form-row">
+                            <input type="text" id="reg-name" placeholder="Họ tên" required autocomplete="name">
+                            <select id="reg-gender" required>
+                                <option value="">Giới tính</option>
+                                <option value="nam">Nam</option>
+                                <option value="nu">Nữ</option>
+                            </select>
+                        </div>
+                        <div class="form-row">
+                            <input type="date" id="reg-birthday" required placeholder="Ngày sinh" autocomplete="bday">
+                            <select id="reg-birthtime">
+                                <option value="">Giờ sinh (nếu biết)</option>
+                                <option value="ty">Tý (23h-1h)</option>
+                                <option value="suu">Sửu (1h-3h)</option>
+                                <option value="dan">Dần (3h-5h)</option>
+                                <option value="mao">Mão (5h-7h)</option>
+                                <option value="thin">Thìn (7h-9h)</option>
+                                <option value="ti">Tỵ (9h-11h)</option>
+                                <option value="ngo">Ngọ (11h-13h)</option>
+                                <option value="mui">Mùi (13h-15h)</option>
+                                <option value="than">Thân (15h-17h)</option>
+                                <option value="dau">Dậu (17h-19h)</option>
+                                <option value="tuat">Tuất (19h-21h)</option>
+                                <option value="hoi">Hợi (21h-23h)</option>
+                            </select>
+                        </div>
+                        <div class="form-row">
+                            <input type="tel" id="reg-phone" placeholder="Số điện thoại (Telegram)" required autocomplete="tel" inputmode="tel">
+                            <input type="email" id="reg-email" placeholder="Email (tuỳ chọn)" autocomplete="email" inputmode="email">
+                        </div>
+                        <div class="form-row">
+                            <select id="reg-package" required>
+                                <option value="">Gói quan tâm?</option>
+                                <option value="kham-pha">Khám Phá (190K — 100 suất)</option>
+                                <option value="noi-duyen">Nối Duyên Combo (490K) ⭐</option>
+                                <option value="premium">Nối Duyên Premium (1.990K)</option>
+                            </select>
+                            <select id="reg-location" required>
+                                <option value="">Khu vực tiện gặp mặt?</option>
+                                <option value="Quận 1">Quận 1</option>
+                                <option value="Quận 3">Quận 3</option>
+                                <option value="Quận 4">Quận 4</option>
+                                <option value="Quận 5">Quận 5</option>
+                                <option value="Quận 6">Quận 6</option>
+                                <option value="Quận 7">Quận 7</option>
+                                <option value="Quận 8">Quận 8</option>
+                                <option value="Quận 10">Quận 10</option>
+                                <option value="Quận 11">Quận 11</option>
+                                <option value="Quận 12">Quận 12</option>
+                                <option value="Bình Thạnh">Quận Bình Thạnh</option>
+                                <option value="Gò Vấp">Quận Gò Vấp</option>
+                                <option value="Phú Nhuận">Quận Phú Nhuận</option>
+                                <option value="Tân Bình">Quận Tân Bình</option>
+                                <option value="Tân Phú">Quận Tân Phú</option>
+                                <option value="Bình Tân">Quận Bình Tân</option>
+                                <option value="TP Thủ Đức">TP. Thủ Đức</option>
+                                <option value="Khác">Huyện/Khu vực khác</option>
+                            </select>
+                        </div>
+                        <div class="form-row" style="grid-template-columns: 1fr !important;">
+                            <textarea id="reg-note" placeholder="Mong muốn nửa kia? (tuỳ chọn)" rows="2"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary btn-full btn-lg" id="register-submit">
+                            <span class="btn-text">🧧 Đăng Ký Ghép Đôi</span>
+                            <span class="btn-loading" style="display:none;">⏳ Đang gửi thông tin...</span>
+                        </button>
+                    </form>
+                    <p class="form-note">🔒 Thông tin bảo mật tuyệt đối • Chúng tôi phân tích trong 24h • Kết quả gửi
+                        qua Telegram</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">🧧 Nối <span class="logo-accent">Duyên</span></div>
+                    <p>Tử Vi ghép đôi — Tìm người hợp mệnh, kết duyên trọn đời.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">🎵</a>
+                        <a href="#" class="social-link">📸</a>
+                        <a href="#" class="social-link">💬</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Dịch Vụ</h4>
+                    <ul>
+                        <li><a href="#do-duyen">Đo Duyên</a></li>
+                        <li><a href="#pricing">Gói Khám Phá 190K</a></li>
+                        <li><a href="#pricing">Gói Nối Duyên</a></li>
+                        <li><a href="#pricing">Gói VIP</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Đặc Quyền</h4>
+                    <ul>
+                        <li><a href="#duyen-card">Duyên Card</a></li>
+                        <li><a href="#duyen-card">Date Deals</a></li>
+                        <li><a href="#stories">Câu Chuyện</a></li>
+                        <li><a href="#how-it-works">Cách Hoạt Động</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Liên Hệ</h4>
+                    <ul>
+                        <li>📍 TP. Hồ Chí Minh</li>
+                        <li>📞 0901 234 567</li>
+                        <li>📧 hello@noiduyen.vn</li>
+                        <li>💬 Telegram: Nối Duyên</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Nối Duyên. Tử Vi ghép đôi — Kết duyên trọn đời.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating CTA -->
+    <div class="floating-cta" id="floating-cta">
+        <a href="https://t.me/NoiDuyen" target="_blank" class="float-btn telegram-float">
+            💬 <span>Telegram</span>
+        </a>
+        <a href="tel:0901234567" class="float-btn phone-float">
+            📞 <span>Gọi ngay</span>
+        </a>
+        <button class="float-btn main-float" id="toggle-float">🧧</button>
+    </div>
+
+    <!-- TELEGRAM CONFIRMATION MODAL -->
+    <div class="modal-overlay" id="telegram-confirm-modal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6); z-index:9999; justify-content:center; align-items:center;">
+        <div class="glass-card" style="background:white; max-width:400px; width:90%; padding:30px; border-radius:20px; text-align:center; position:relative;">
+            <div style="font-size: 3rem; margin-bottom: 10px;">✈️</div>
+            <h3 style="color:#0088cc; margin-bottom: 15px;">Xác nhận liên hệ</h3>
+            <p style="color:#555; font-size:15px; margin-bottom:25px; line-height:1.5;">Vì lý do bảo mật, chúng tôi sẽ gửi thông tin kết quả kiểm tra tử vi của bạn và tư vấn đặc biệt qua ứng dụng Telegram. Bạn có đang sử dụng Telegram không?</p>
+            <div style="display:flex; flex-direction:column; gap:10px;">
+                <button id="btn-tg-yes" class="btn-primary pulse-glow" style="background:#0088cc; border:none; padding:12px; width: 100%; border-radius: 8px; color: white; cursor: pointer; font-weight: bold;">Có</button>
+                <button id="btn-tg-no" class="btn-secondary" style="border:1px solid #0088cc; color:#0088cc; padding:12px; width: 100%; border-radius: 8px; cursor: pointer; background: transparent; font-weight: bold;">Không, tải Telegram ngay</button>
+            </div>
+            <p id="tg-note" style="display:none; color:#d6336c; font-size:13px; margin-top:15px; font-weight:500;">* Ghi chú: Sau khi có tài khoản Telegram, hãy quay lại điền Form để nhận thông tin nhé!</p>
+        </div>
+    </div>
+
+    <!-- Payment Modal -->
+    <div id="payment-modal" class="payment-modal" style="display:none;">
+        <div class="payment-card glass-card">
+            <h3>Quét QR Thanh Toán</h3>
+            <p>Vui lòng chuyển khoản để hoàn tất đăng ký gói <strong id="pay-package-name">...</strong></p>
+            <div class="qr-container">
+                <img id="vietqr-img" src="" alt="QR Chuyển Khoản">
+            </div>
+            <div class="payment-details">
+                <p>Ngân hàng: <strong>Vietcombank</strong></p>
+                <p>Số tài khoản: <strong>0123456789</strong> (LE THI B)</p>
+                <p>Số tiền: <strong id="pay-amount" class="pay-amount">...</strong> VNĐ</p>
+                <p>Nội dung CK: <strong id="pay-content">...</strong></p>
+            </div>
+            <button id="confirm-payment-btn" class="btn-primary btn-full pulse-glow">✅ Tôi Đã Chuyển Khoản</button>
+            <button id="cancel-payment-btn">Hủy & Sửa thông tin</button>
+        </div>
+    </div>
+
+    <!-- Toast notification -->
+    <div id="toast" class="toast" style="display:none;"></div>
+
+    <script src="web-noi-duyen.js"></script>
+</body>
+
+</html>
