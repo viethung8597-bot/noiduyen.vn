@@ -1,0 +1,4106 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Nối Duyên — Tìm Người Định Mệnh Bằng Tử Vi & Ngũ Hành</title>
+    <meta name="description"
+        content="Nối Duyên — Nền tảng ghép đôi bằng Tử Vi & Ngũ Hành tại TP.HCM. Phân tích ngày giờ sinh để tìm người hợp mệnh nhất. Đo duyên miễn phí!">
+    <meta property="og:title" content="Nối Duyên — Tìm Người Định Mệnh Bằng Tử Vi & Ngũ Hành">
+    <meta property="og:description" content="Tử Vi Ghép Đôi — TP.HCM. Phân tích Tử Vi & Ngũ Hành để tìm người hợp mệnh nhất. Đo duyên miễn phí ngay!">
+    <meta property="og:image" content="https://noiduyen.vn/og-noiduyen.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://noiduyen.vn/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="vi_VN">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nối Duyên — Tìm Người Định Mệnh Bằng Tử Vi & Ngũ Hành">
+    <meta name="twitter:description" content="Tử Vi Ghép Đôi — TP.HCM. Phân tích Tử Vi & Ngũ Hành để tìm người hợp mệnh nhất. Đo duyên miễn phí ngay!">
+    <meta name="twitter:image" content="https://noiduyen.vn/og-noiduyen.png">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧧</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Facebook Pixel Code -->
+    <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js'); fbq('init', '4372002279724585'); fbq('track', 'PageView');</script>
+    <noscript><img height="1" width="1" src="https://www.facebook.com/tr?id=4372002279724585&ev=PageView&noscript=1"/></noscript>
+    <!-- End Facebook Pixel Code -->
+        <style>
+        /* ===================== VARIABLES ===================== */
+        :root {
+            --rose-gold: #B76E79;
+            --coral: #FF6B8A;
+            --deep-rose: #C2185B;
+            --warm-cream: #FFF8F0;
+            --charcoal: #2D2D2D;
+            --blush: #FFE4E8;
+            --bg-dark: #1A0A10;
+            --bg-section: #FFF5F7;
+            --glass-bg: rgba(255, 255, 255, 0.75);
+            --glass-border: rgba(255, 107, 138, 0.15);
+            --glass-shadow: 0 8px 32px rgba(183, 110, 121, 0.12);
+            --gradient-primary: linear-gradient(135deg, #FF6B8A, #C2185B);
+            --gradient-hero: linear-gradient(180deg, rgba(26, 10, 16, 0.7) 0%, rgba(26, 10, 16, 0.4) 50%, rgba(26, 10, 16, 0.85) 100%);
+            --gradient-card: linear-gradient(135deg, #1A0A10 0%, #2D1520 50%, #3D1830 100%);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --radius: 16px;
+            --radius-sm: 10px;
+            --radius-lg: 24px;
+        }
+
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px
+        }
+
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            color: var(--charcoal);
+            background: var(--warm-cream);
+            line-height: 1.7;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: 'Playfair Display', serif;
+            line-height: 1.2
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition)
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px
+        }
+
+        .section {
+            padding: 100px 0
+        }
+
+        /* ===================== PAGES ===================== */
+        .page {
+            display: none
+        }
+
+        .page.active {
+            display: block
+        }
+
+        /* ===================== GLASS ===================== */
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius);
+            box-shadow: var(--glass-shadow);
+            transition: var(--transition)
+        }
+
+        .glass-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 48px rgba(183, 110, 121, 0.2)
+        }
+
+        /* ===================== TEXT ===================== */
+        .text-gradient {
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text
+        }
+
+        .text-gradient-alt {
+            background: linear-gradient(135deg, #FFB6C1, #FF6B8A, #C2185B);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text
+        }
+
+        /* ===================== BUTTONS ===================== */
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 32px;
+            background: var(--gradient-primary);
+            color: #fff;
+            font-weight: 600;
+            font-size: 1rem;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 20px rgba(255, 107, 138, 0.4)
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(255, 107, 138, 0.5)
+        }
+
+        .btn-primary:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none
+        }
+
+        .btn-primary-sm {
+            padding: 10px 24px;
+            background: var(--gradient-primary);
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.9rem;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(255, 107, 138, 0.3)
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 32px;
+            background: rgba(255, 255, 255, 0.15);
+            color: #fff;
+            font-weight: 600;
+            font-size: 1rem;
+            border: 1.5px solid rgba(255, 255, 255, 0.4);
+            border-radius: 50px;
+            cursor: pointer;
+            backdrop-filter: blur(10px);
+            transition: var(--transition)
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.25)
+        }
+
+        .btn-full {
+            width: 100%;
+            text-align: center
+        }
+
+        .btn-lg {
+            padding: 18px 36px;
+            font-size: 1.1rem
+        }
+
+        .btn-retry {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.3);
+            color: rgba(255, 255, 255, 0.8);
+            padding: 10px 24px;
+            font-size: 0.9rem;
+            font-family: inherit
+        }
+
+        .pulse-glow {
+            animation: pulseGlow 2s ease-in-out infinite
+        }
+
+        @keyframes pulseGlow {
+
+            0%,
+            100% {
+                box-shadow: 0 4px 20px rgba(255, 107, 138, 0.4)
+            }
+
+            50% {
+                box-shadow: 0 4px 40px rgba(255, 107, 138, 0.7), 0 0 60px rgba(255, 107, 138, 0.3)
+            }
+        }
+
+        /* ===================== SECTION HEADERS ===================== */
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px
+        }
+
+        .section-badge {
+            display: inline-block;
+            padding: 6px 18px;
+            background: var(--blush);
+            color: var(--deep-rose);
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 16px
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 16px;
+            color: var(--charcoal)
+        }
+
+        .section-desc {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto
+        }
+
+        .required {
+            color: var(--coral)
+        }
+
+        /* ===================== NAV ===================== */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 16px 0;
+            transition: var(--transition)
+        }
+
+        .nav.scrolled {
+            background: rgba(255, 248, 240, 0.92);
+            backdrop-filter: blur(20px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+            padding: 10px 0
+        }
+
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 1.5rem;
+            font-weight: 700;
+            font-family: 'Playfair Display', serif;
+            cursor: pointer
+        }
+
+        .logo-icon {
+            font-size: 1.8rem
+        }
+
+        .logo-accent {
+            color: var(--coral)
+        }
+
+        .nav.scrolled .nav-logo {
+            color: var(--charcoal)
+        }
+
+        .nav:not(.scrolled) .nav-logo {
+            color: #fff
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 32px
+        }
+
+        .nav-links a {
+            font-size: 0.95rem;
+            font-weight: 500;
+            opacity: 0.85;
+            cursor: pointer
+        }
+
+        .nav-links a:hover {
+            opacity: 1
+        }
+
+        .nav:not(.scrolled) .nav-links a {
+            color: #fff
+        }
+
+        .nav.scrolled .nav-links a {
+            color: var(--charcoal)
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 16px
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px
+        }
+
+        .mobile-menu-btn span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: #fff;
+            margin: 5px 0;
+            transition: var(--transition)
+        }
+
+        .nav.scrolled .mobile-menu-btn span {
+            background: var(--charcoal)
+        }
+
+        /* ===================== HERO ===================== */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            overflow: hidden
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            background: linear-gradient(135deg, #1A0A10 0%, #3D0A1E 30%, #5C1A30 50%, #3D0A1E 70%, #1A0A10 100%)
+        }
+
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at 30% 50%, rgba(255, 107, 138, 0.25) 0%, transparent 60%), radial-gradient(ellipse at 70% 30%, rgba(194, 24, 91, 0.2) 0%, transparent 50%), radial-gradient(ellipse at 50% 80%, rgba(255, 107, 138, 0.15) 0%, transparent 40%)
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: var(--gradient-hero)
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: #fff;
+            padding-top: 80px
+        }
+
+        .hero-badge {
+            display: inline-block;
+            padding: 8px 24px;
+            background: rgba(255, 107, 138, 0.2);
+            border: 1px solid rgba(255, 107, 138, 0.4);
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-bottom: 24px;
+            animation: fadeInDown 0.8s ease
+        }
+
+        .hero-title {
+            font-size: 4rem;
+            font-weight: 800;
+            margin-bottom: 24px;
+            letter-spacing: -1px;
+            animation: fadeInUp 0.8s ease 0.2s both
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            max-width: 650px;
+            margin: 0 auto 40px;
+            opacity: 0.9;
+            line-height: 1.8;
+            animation: fadeInUp 0.8s ease 0.4s both
+        }
+
+        .hero-stats {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 48px;
+            animation: fadeInUp 0.8s ease 0.6s both
+        }
+
+        .stat-item {
+            text-align: center
+        }
+
+        .stat-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 800
+        }
+
+        .stat-suffix {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--coral)
+        }
+
+        .stat-label {
+            display: block;
+            font-size: 0.85rem;
+            opacity: 0.7;
+            margin-top: 4px
+        }
+
+        .stat-divider {
+            width: 1px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.2)
+        }
+
+        .hero-cta {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            animation: fadeInUp 0.8s ease 0.8s both
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.8rem;
+            animation: bounce 2s ease-in-out infinite
+        }
+
+        .scroll-arrow {
+            width: 20px;
+            height: 20px;
+            border-right: 2px solid rgba(255, 255, 255, 0.5);
+            border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+            transform: rotate(45deg)
+        }
+
+        /* ===================== PROBLEM ===================== */
+        .problem-section {
+            background: var(--warm-cream)
+        }
+
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-bottom: 40px
+        }
+
+        .problem-card {
+            padding: 32px 24px;
+            text-align: center
+        }
+
+        .problem-icon {
+            font-size: 3rem;
+            margin-bottom: 16px
+        }
+
+        .problem-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+            color: var(--charcoal)
+        }
+
+        .problem-card p {
+            font-size: 0.95rem;
+            color: #666
+        }
+
+        .problem-cta {
+            text-align: center
+        }
+
+        .highlight-text {
+            font-size: 1.1rem;
+            padding: 20px 32px;
+            background: var(--blush);
+            border-radius: var(--radius-sm);
+            display: inline-block
+        }
+
+        /* ===================== HOW IT WORKS ===================== */
+        .howitworks-section {
+            background: var(--bg-section)
+        }
+
+        .steps-grid {
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            gap: 0
+        }
+
+        .step-card {
+            flex: 1;
+            text-align: center;
+            padding: 32px 20px;
+            max-width: 260px
+        }
+
+        .step-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--coral);
+            margin-bottom: 12px
+        }
+
+        .step-icon {
+            font-size: 2.5rem;
+            margin-bottom: 16px
+        }
+
+        .step-card h3 {
+            font-size: 1.15rem;
+            margin-bottom: 10px
+        }
+
+        .step-card p {
+            font-size: 0.9rem;
+            color: #666
+        }
+
+        .step-connector {
+            display: flex;
+            align-items: center;
+            padding-top: 60px
+        }
+
+        .thread-line {
+            width: 60px;
+            height: 2px;
+            background: var(--gradient-primary);
+            position: relative
+        }
+
+        .thread-line::after {
+            content: '';
+            position: absolute;
+            right: -4px;
+            top: -4px;
+            width: 10px;
+            height: 10px;
+            background: var(--coral);
+            border-radius: 50%
+        }
+
+        /* ===================== ĐO DUYÊN ===================== */
+        .doduyen-section {
+            background: var(--bg-dark);
+            color: #fff;
+            position: relative;
+            overflow: hidden
+        }
+
+        .doduyen-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 30% 50%, rgba(255, 107, 138, 0.1) 0%, transparent 60%), radial-gradient(circle at 70% 80%, rgba(194, 24, 91, 0.08) 0%, transparent 50%)
+        }
+
+        .doduyen-section .section-header {
+            position: relative;
+            z-index: 1
+        }
+
+        .doduyen-section .section-badge {
+            background: rgba(255, 107, 138, 0.2);
+            color: var(--coral)
+        }
+
+        .doduyen-section h2 {
+            color: #fff
+        }
+
+        .doduyen-section .section-desc {
+            color: rgba(255, 255, 255, 0.7)
+        }
+
+        .doduyen-card {
+            max-width: 750px;
+            margin: 0 auto;
+            padding: 48px;
+            background: rgba(255, 255, 255, 0.06);
+            border-color: rgba(255, 107, 138, 0.2);
+            position: relative;
+            z-index: 1
+        }
+
+        .doduyen-form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px
+        }
+
+        .form-group label {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.8)
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            padding: 14px 18px;
+            border-radius: var(--radius-sm);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            background: rgba(255, 255, 255, 0.08);
+            color: #fff;
+            font-size: 1rem;
+            font-family: inherit;
+            transition: var(--transition);
+            resize: vertical
+        }
+
+        .form-group textarea {
+            min-height: 80px
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: rgba(255, 255, 255, 0.4)
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--coral);
+            box-shadow: 0 0 0 3px rgba(255, 107, 138, 0.2)
+        }
+
+        .form-group select option {
+            background: #2D2D2D;
+            color: #fff
+        }
+
+        .form-note-inline {
+            text-align: center;
+            padding: 12px;
+            margin-top: 4px
+        }
+
+        .slots-badge {
+            display: inline-block;
+            padding: 8px 20px;
+            background: rgba(255, 107, 138, 0.15);
+            border: 1px solid rgba(255, 107, 138, 0.3);
+            border-radius: 50px;
+            font-size: 0.9rem;
+            color: var(--coral);
+            animation: pulseGlow 3s ease-in-out infinite
+        }
+
+        .doduyen-result {
+            text-align: center;
+            padding: 40px 20px
+        }
+
+        .result-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            animation: float 2s ease-in-out infinite
+        }
+
+        .result-content {
+            margin: 24px 0 32px
+        }
+
+        .result-actions {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap
+        }
+
+        /* ===================== DUYÊN CARD SECTION (trong trang chính) ===================== */
+        .duyencard-section {
+            background: var(--bg-section)
+        }
+
+        .duyencard-showcase {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            align-items: center;
+            margin-bottom: 48px
+        }
+
+        .duyencard-visual {
+            display: flex;
+            justify-content: center;
+            order: 2;
+            margin-top: 20px
+        }
+
+        .card-3d {
+            width: 380px;
+            height: 240px;
+            perspective: 1000px;
+            animation: cardFloat 4s ease-in-out infinite
+        }
+
+        @keyframes cardFloat {
+
+            0%,
+            100% {
+                transform: translateY(0) rotateY(0deg)
+            }
+
+            25% {
+                transform: translateY(-8px) rotateY(3deg)
+            }
+
+            75% {
+                transform: translateY(-4px) rotateY(-3deg)
+            }
+        }
+
+        .card-front {
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-card);
+            border-radius: 20px;
+            padding: 28px 32px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3), 0 0 40px rgba(255, 107, 138, 0.15);
+            border: 1px solid rgba(255, 107, 138, 0.2)
+        }
+
+        .card-front::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 107, 138, 0.08) 0%, transparent 60%)
+        }
+
+        .card-front::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gradient-primary)
+        }
+
+        .card-brand {
+            color: #fff;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            position: relative;
+            z-index: 1
+        }
+
+        .card-name-label {
+            color: var(--coral);
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1
+        }
+
+        .card-chip {
+            font-size: 2rem;
+            margin-bottom: 16px;
+            position: relative;
+            z-index: 1
+        }
+
+        .card-number {
+            color: rgba(255, 255, 255, 0.6);
+            font-family: monospace;
+            font-size: 1.1rem;
+            letter-spacing: 3px;
+            margin-bottom: 12px;
+            position: relative;
+            z-index: 1
+        }
+
+        .card-holder {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            position: relative;
+            z-index: 1
+        }
+
+        .card-validity {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.7rem;
+            position: absolute;
+            bottom: 16px;
+            right: 32px;
+            z-index: 1
+        }
+
+        .duyencard-benefits {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            order: 1;
+            width: 100%
+        }
+
+        .benefit-item {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            padding: 20px 24px
+        }
+
+        .benefit-item:hover {
+            transform: translateY(-2px)
+        }
+
+        .benefit-icon {
+            font-size: 2.2rem;
+            flex-shrink: 0
+        }
+
+        .benefit-info h4 {
+            font-size: 1.05rem;
+            margin-bottom: 4px;
+            font-family: 'Be Vietnam Pro', sans-serif
+        }
+
+        .benefit-info p {
+            font-size: 0.9rem;
+            color: #666;
+            line-height: 1.5
+        }
+
+        .duyencard-cta {
+            text-align: center;
+            padding: 32px;
+            background: var(--blush);
+            border-radius: var(--radius)
+        }
+
+        .duyencard-cta p {
+            font-size: 1.1rem;
+            margin-bottom: 16px;
+            color: var(--charcoal)
+        }
+
+        /* ===================== STORIES ===================== */
+        .stories-section {
+            background: var(--warm-cream)
+        }
+
+        .stories-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px
+        }
+
+        .story-card {
+            padding: 32px;
+            display: flex;
+            flex-direction: column
+        }
+
+        .story-quote {
+            font-size: 1.05rem;
+            font-style: italic;
+            color: #555;
+            line-height: 1.8;
+            flex: 1;
+            margin-bottom: 24px;
+            padding-left: 20px;
+            border-left: 3px solid var(--coral)
+        }
+
+        .story-author {
+            display: flex;
+            align-items: center;
+            gap: 16px
+        }
+
+        .story-avatar {
+            font-size: 2rem;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--blush);
+            border-radius: 50%
+        }
+
+        .story-author strong {
+            display: block;
+            font-size: 0.95rem
+        }
+
+        .story-author span {
+            font-size: 0.8rem;
+            color: #999
+        }
+
+        /* ===================== PRICING ===================== */
+        .pricing-section {
+            background: var(--bg-section)
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            align-items: start
+        }
+
+        .pricing-card {
+            padding: 40px 32px;
+            text-align: center;
+            position: relative
+        }
+
+        .pricing-card.popular {
+            border: 2px solid var(--coral);
+            transform: scale(1.05);
+            box-shadow: 0 20px 60px rgba(255, 107, 138, 0.2)
+        }
+
+        .popular-badge {
+            position: absolute;
+            top: -14px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--gradient-primary);
+            color: #fff;
+            padding: 6px 20px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            white-space: nowrap
+        }
+
+        .pricing-name {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--rose-gold);
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            letter-spacing: 2px
+        }
+
+        .pricing-price {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--charcoal)
+        }
+
+        .price-currency {
+            font-size: 1.5rem;
+            vertical-align: super;
+            font-weight: 600
+        }
+
+        .pricing-period {
+            font-size: 0.9rem;
+            color: #999;
+            margin-bottom: 12px
+        }
+
+        .pricing-promo {
+            display: inline-block;
+            padding: 4px 14px;
+            background: var(--gradient-primary);
+            color: #fff;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            animation: pulseGlow 2s ease-in-out infinite
+        }
+
+        .pricing-original {
+            font-size: 0.85rem;
+            color: #999;
+            margin-bottom: 20px;
+            font-style: italic
+        }
+
+        .pricing-features {
+            list-style: none;
+            margin-bottom: 32px;
+            text-align: left
+        }
+
+        .pricing-features li {
+            padding: 10px 0;
+            font-size: 0.95rem;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05)
+        }
+
+        /* ===================== REGISTER ===================== */
+        .register-section {
+            background: var(--bg-dark);
+            color: #fff;
+            position: relative;
+            overflow: hidden
+        }
+
+        .register-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 50% 0%, rgba(255, 107, 138, 0.15) 0%, transparent 50%)
+        }
+
+        .register-card {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 48px;
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(255, 107, 138, 0.15);
+            position: relative;
+            z-index: 1
+        }
+
+        .register-content {
+            text-align: center
+        }
+
+        .register-icon {
+            font-size: 4rem;
+            margin-bottom: 16px;
+            animation: float 3s ease-in-out infinite
+        }
+
+        .register-content h2 {
+            font-size: 2.2rem;
+            margin-bottom: 12px;
+            color: #fff
+        }
+
+        .register-content>p {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 32px;
+            font-size: 1.1rem
+        }
+
+        .register-form {
+            display: flex;
+            flex-direction: column;
+            gap: 16px
+        }
+
+        .register-form .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px
+        }
+
+        .register-form input,
+        .register-form select,
+        .register-form textarea {
+            padding: 16px 20px;
+            border-radius: var(--radius-sm);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            background: rgba(255, 255, 255, 0.08);
+            color: #fff;
+            font-size: 1rem;
+            font-family: inherit;
+            transition: var(--transition);
+            resize: vertical
+        }
+
+        .register-form input::placeholder,
+        .register-form textarea::placeholder {
+            color: rgba(255, 255, 255, 0.4)
+        }
+
+        .register-form input:focus,
+        .register-form select:focus,
+        .register-form textarea:focus {
+            outline: none;
+            border-color: var(--coral);
+            box-shadow: 0 0 0 3px rgba(255, 107, 138, 0.2)
+        }
+
+        .register-form select option {
+            background: #2D2D2D;
+            color: #fff
+        }
+
+        .register-form .form-group label {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.8)
+        }
+
+        .form-note {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.5);
+            margin-top: 16px
+        }
+
+        /* ===================== FOOTER ===================== */
+        .footer {
+            background: #0D0509;
+            color: rgba(255, 255, 255, 0.7);
+            padding: 60px 0 30px
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px
+        }
+
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 16px
+        }
+
+        .footer-brand p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 20px
+        }
+
+        .social-links {
+            display: flex;
+            gap: 12px
+        }
+
+        .social-link {
+            width: 42px;
+            height: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 50%;
+            font-size: 1.2rem;
+            transition: var(--transition)
+        }
+
+        .social-link:hover {
+            background: var(--coral);
+            transform: translateY(-3px)
+        }
+
+        .footer-col h4 {
+            color: #fff;
+            font-size: 1rem;
+            margin-bottom: 20px;
+            font-family: 'Be Vietnam Pro', sans-serif;
+            font-weight: 600
+        }
+
+        .footer-col ul {
+            list-style: none
+        }
+
+        .footer-col li {
+            margin-bottom: 12px;
+            font-size: 0.9rem
+        }
+
+        .footer-col a:hover {
+            color: var(--coral)
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding-top: 24px;
+            text-align: center;
+            font-size: 0.85rem
+        }
+
+        /* ===================== FLOATING CTA (replaced by chatbot trigger) ===================== */
+        .floating-cta { display: none; }
+
+        /* ===================== TOAST ===================== */
+        .toast {
+            position: fixed;
+            top: 24px;
+            right: 24px;
+            z-index: 10000;
+            padding: 16px 28px;
+            border-radius: var(--radius-sm);
+            font-size: 1rem;
+            font-weight: 500;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+            animation: slideInRight 0.4s ease;
+            max-width: 400px
+        }
+
+        .toast.success {
+            background: #25D366;
+            color: #fff
+        }
+
+        .toast.error {
+            background: #E53935;
+            color: #fff
+        }
+
+        .toast.info {
+            background: var(--gradient-primary);
+            color: #fff
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(100px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0)
+            }
+        }
+
+        /* ===================== PAYMENT MODAL ===================== */
+        .payment-modal {
+            position: fixed;
+            inset: 0;
+            z-index: 10000;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(5px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px
+        }
+
+        .payment-card {
+            background: var(--warm-cream);
+            max-width: 450px;
+            width: 100%;
+            padding: 40px 32px;
+            text-align: center;
+            border-radius: var(--radius-lg);
+            position: relative;
+            animation: fadeInUp 0.4s ease
+        }
+
+        .payment-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+            color: var(--charcoal)
+        }
+
+        .payment-card p {
+            font-size: 0.95rem;
+            color: #666;
+            margin-bottom: 24px
+        }
+
+        .qr-container {
+            background: #fff;
+            padding: 16px;
+            border-radius: var(--radius-sm);
+            margin-bottom: 24px;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1)
+        }
+
+        .qr-container img {
+            width: 250px;
+            height: 250px;
+            object-fit: contain
+        }
+
+        .payment-details {
+            background: rgba(0, 0, 0, 0.03);
+            padding: 16px;
+            border-radius: var(--radius-sm);
+            text-align: left;
+            margin-bottom: 24px
+        }
+
+        .payment-details p {
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+            color: var(--charcoal)
+        }
+
+        .payment-details p:last-child {
+            margin-bottom: 0
+        }
+
+        .pay-amount {
+            color: var(--coral);
+            font-size: 1.1rem
+        }
+
+        #pay-content {
+            font-family: monospace;
+            font-size: 1rem;
+            color: var(--deep-rose);
+            background: #fff;
+            padding: 2px 6px;
+            border-radius: 4px
+        }
+
+        #cancel-payment-btn {
+            color: #888;
+            font-size: 0.9rem;
+            margin-top: 16px;
+            text-decoration: underline;
+            background: none;
+            border: none;
+            cursor: pointer;
+            display: block;
+            width: 100%;
+            transition: var(--transition)
+        }
+
+        #cancel-payment-btn:hover {
+            color: var(--coral)
+        }
+
+        /* ===================== ANIMATIONS ===================== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0)
+            }
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0)
+            }
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0)
+            }
+
+            50% {
+                transform: translateY(-10px)
+            }
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateX(-50%) translateY(0)
+            }
+
+            50% {
+                transform: translateX(-50%) translateY(8px)
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0)
+        }
+
+        /* ===================== RESPONSIVE ===================== */
+        @media(max-width:1024px) {
+            .problem-grid {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr)
+            }
+        }
+
+        @media(max-width:768px) {
+            .section {
+                padding: 60px 0
+            }
+
+            .section-header h2 {
+                font-size: 1.8rem
+            }
+
+            .hero-title {
+                font-size: 2.4rem
+            }
+
+            .hero-subtitle {
+                font-size: 1rem
+            }
+
+            .hero-stats {
+                gap: 20px;
+                flex-wrap: wrap
+            }
+
+            .stat-number {
+                font-size: 1.8rem
+            }
+
+            .hero-cta {
+                flex-direction: column
+            }
+
+            .hero-cta .btn-primary,
+            .hero-cta .btn-secondary {
+                width: 100%;
+                text-align: center;
+                justify-content: center
+            }
+
+            .nav-links {
+                display: none;
+                position: fixed;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background: rgba(255, 248, 240, 0.98);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                padding: 24px;
+                gap: 24px;
+                z-index: 999
+            }
+
+            .nav-links.active {
+                display: flex
+            }
+
+            .nav-links a {
+                color: var(--charcoal) !important;
+                font-size: 1.2rem
+            }
+
+            .btn-primary-sm {
+                display: none
+            }
+
+            .mobile-menu-btn {
+                display: flex;
+                flex-direction: column;
+                z-index: 1001
+            }
+
+            .problem-grid {
+                grid-template-columns: 1fr
+            }
+
+            .stories-grid {
+                grid-template-columns: 1fr
+            }
+
+            .pricing-grid {
+                grid-template-columns: 1fr
+            }
+
+            .pricing-card.popular {
+                transform: scale(1)
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr
+            }
+
+            .steps-grid {
+                flex-direction: column;
+                align-items: center
+            }
+
+            .step-connector {
+                transform: rotate(90deg);
+                padding: 0
+            }
+
+            .form-row,
+            .register-form .form-row,
+            .doduyen-form .form-row {
+                grid-template-columns: 1fr !important;
+                gap: 12px
+            }
+
+            .doduyen-card {
+                padding: 28px 18px
+            }
+
+            .register-card {
+                padding: 32px 18px
+            }
+
+            .register-content h2 {
+                font-size: 2rem
+            }
+
+            .register-form input,
+            .register-form select,
+            .register-form textarea,
+            .form-group input,
+            .form-group select,
+            .form-group textarea {
+                font-size: 16px;
+                width: 100%;
+                min-width: 0;
+                box-sizing: border-box
+            }
+
+            .duyencard-benefits {
+                grid-template-columns: 1fr
+            }
+
+            .card-3d {
+                width: 100%;
+                max-width: 340px;
+                height: 210px
+            }
+
+            .result-actions {
+                flex-direction: column;
+                align-items: center
+            }
+
+            .result-actions .btn-primary,
+            .result-actions .btn-secondary {
+                width: 100%;
+                justify-content: center
+            }
+
+            .payment-modal {
+                align-items: flex-end;
+                padding: 0
+            }
+
+            .payment-card {
+                max-width: 100%;
+                width: 100%;
+                max-height: 88vh;
+                overflow-y: auto;
+                border-radius: 24px 24px 0 0;
+                padding: 28px 20px 40px;
+                animation: slideUpMobile 0.35s ease
+            }
+
+            .qr-container {
+                display: block;
+                width: 100%;
+                text-align: center
+            }
+
+            .qr-container img {
+                width: 100%;
+                max-width: 220px;
+                height: auto
+            }
+
+            .toast {
+                right: 12px;
+                left: 12px;
+                max-width: none;
+                font-size: 0.9rem
+            }
+
+            .floating-cta {
+                bottom: 16px;
+                right: 16px
+            }
+
+            .float-btn span {
+                display: none !important
+            }
+        }
+
+        @keyframes slideUpMobile {
+            from {
+                transform: translateY(100%);
+                opacity: 0
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1
+            }
+        }
+
+        @media(max-width:480px) {
+            .container {
+                padding: 0 14px
+            }
+
+            .hero-title {
+                font-size: 1.9rem
+            }
+
+            .hero-subtitle {
+                font-size: 0.92rem
+            }
+
+            .stat-number {
+                font-size: 1.5rem
+            }
+
+            .section {
+                padding: 48px 0
+            }
+
+            .section-header h2 {
+                font-size: 1.5rem
+            }
+
+            .doduyen-card {
+                padding: 22px 14px
+            }
+
+            .register-card {
+                padding: 24px 14px
+            }
+
+            .pricing-card {
+                padding: 28px 18px
+            }
+
+            .pricing-price {
+                font-size: 2.4rem
+            }
+
+            .payment-card {
+                padding: 24px 14px 36px
+            }
+
+            .qr-container img {
+                max-width: 190px
+            }
+
+            .deals-container {
+                grid-template-columns: 1fr
+            }
+        }
+        /* ===================== CHATBOT TRỢ LÝ DUYÊN ===================== */
+        .chatbot-trigger-wrap {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 9990;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+        }
+        .chatbot-trigger-wrap.hidden { display: none; }
+        .chatbot-trigger {
+            width: 62px;
+            height: 62px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #9b59b6, #c2185b, #ff6b8a);
+            color: #fff;
+            font-size: 1.7rem;
+            border: 2px solid rgba(255,255,255,0.3);
+            cursor: pointer;
+            box-shadow: 0 4px 24px rgba(155, 89, 182, 0.45), 0 0 40px rgba(194, 24, 91, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+        .chatbot-trigger-label {
+            font-size: 0.65rem;
+            font-weight: 700;
+            color: #fff;
+            background: linear-gradient(135deg, #9b59b6, #c2185b);
+            padding: 2px 8px;
+            border-radius: 20px;
+            letter-spacing: 0.02em;
+            white-space: nowrap;
+            box-shadow: 0 2px 8px rgba(155,89,182,0.35);
+        }
+        .chatbot-trigger:hover { transform: scale(1.1); }
+        .chatbot-trigger.hidden { display: none; }
+
+        .chatbot-container {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 9991;
+            width: 380px;
+            max-height: 580px;
+            border-radius: var(--radius-lg);
+            background: #fff;
+            box-shadow: 0 12px 48px rgba(0,0,0,0.18);
+            display: none;
+            flex-direction: column;
+            overflow: hidden;
+            animation: slideUpMobile 0.35s ease;
+        }
+        .chatbot-container.open { display: flex; }
+
+        .chatbot-header {
+            background: linear-gradient(135deg, #6b2fa0, #c2185b, #ff6b8a);
+            color: #fff;
+            padding: 16px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-shrink: 0;
+        }
+        .chatbot-header-left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .chatbot-avatar {
+            width: 38px; height: 38px;
+            background: linear-gradient(135deg, rgba(155,89,182,0.3), rgba(255,255,255,0.2));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        .chatbot-name {
+            font-weight: 700;
+            font-size: 1rem;
+        }
+        .chatbot-status {
+            font-size: 0.75rem;
+            opacity: 0.85;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .chatbot-status .dot {
+            width: 7px; height: 7px;
+            background: #4ade80;
+            border-radius: 50%;
+            display: inline-block;
+            animation: pulseGlow 2s infinite;
+        }
+        .chatbot-close {
+            background: none;
+            border: none;
+            color: #fff;
+            font-size: 1.4rem;
+            cursor: pointer;
+            padding: 4px;
+            opacity: 0.8;
+        }
+        .chatbot-close:hover { opacity: 1; }
+
+        .chatbot-messages {
+            flex: 1;
+            overflow-y: auto;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            background: #fef7f8;
+            min-height: 300px;
+            max-height: 380px;
+        }
+
+        .chat-bubble {
+            max-width: 85%;
+            padding: 10px 14px;
+            border-radius: 16px;
+            font-size: 0.9rem;
+            line-height: 1.55;
+            animation: fadeInUp 0.3s ease;
+        }
+        .chat-bubble.bot {
+            align-self: flex-start;
+            background: #fff;
+            color: var(--charcoal);
+            border: 1px solid rgba(255,107,138,0.12);
+            border-bottom-left-radius: 4px;
+        }
+        .chat-bubble.user {
+            align-self: flex-end;
+            background: var(--gradient-primary);
+            color: #fff;
+            border-bottom-right-radius: 4px;
+        }
+
+        .typing-indicator {
+            display: flex;
+            gap: 4px;
+            padding: 12px 16px;
+            align-self: flex-start;
+        }
+        .typing-indicator span {
+            width: 8px; height: 8px;
+            background: var(--coral);
+            border-radius: 50%;
+            opacity: 0.4;
+            animation: typingBounce 1.4s ease-in-out infinite;
+        }
+        .typing-indicator span:nth-child(2) { animation-delay: 0.2s; }
+        .typing-indicator span:nth-child(3) { animation-delay: 0.4s; }
+        @keyframes typingBounce {
+            0%, 80%, 100% { transform: translateY(0); opacity: 0.4; }
+            40% { transform: translateY(-6px); opacity: 1; }
+        }
+
+        .chat-options {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            margin-top: 6px;
+        }
+        .chat-option-btn {
+            background: rgba(255,107,138,0.08);
+            border: 1px solid rgba(255,107,138,0.25);
+            color: var(--deep-rose);
+            padding: 10px 14px;
+            border-radius: 12px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-align: left;
+            transition: var(--transition);
+            font-family: inherit;
+        }
+        .chat-option-btn:hover {
+            background: var(--gradient-primary);
+            color: #fff;
+            border-color: transparent;
+        }
+        .chat-option-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .chatbot-input-area {
+            padding: 12px 16px;
+            border-top: 1px solid rgba(0,0,0,0.06);
+            display: flex;
+            gap: 8px;
+            background: #fff;
+            flex-shrink: 0;
+        }
+        .chatbot-input-area input {
+            flex: 1;
+            padding: 10px 14px;
+            border: 1px solid rgba(255,107,138,0.2);
+            border-radius: 24px;
+            font-size: 0.9rem;
+            font-family: inherit;
+            outline: none;
+            transition: var(--transition);
+        }
+        .chatbot-input-area input:focus {
+            border-color: var(--coral);
+            box-shadow: 0 0 0 3px rgba(255,107,138,0.1);
+        }
+        .chatbot-send-btn {
+            width: 40px; height: 40px;
+            border-radius: 50%;
+            background: var(--gradient-primary);
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            transition: var(--transition);
+        }
+        .chatbot-send-btn:hover { transform: scale(1.05); }
+
+        .chat-package-card {
+            background: #fff;
+            border: 1px solid rgba(255,107,138,0.2);
+            border-radius: 12px;
+            padding: 12px;
+            margin-top: 6px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .chat-package-card:hover {
+            border-color: var(--coral);
+            box-shadow: 0 4px 15px rgba(255,107,138,0.15);
+        }
+        .chat-package-card.selected {
+            border-color: var(--coral);
+            background: rgba(255,107,138,0.05);
+        }
+        .chat-package-name {
+            font-weight: 700;
+            color: var(--deep-rose);
+            font-size: 0.92rem;
+        }
+        .chat-package-price {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: var(--charcoal);
+        }
+        .chat-package-desc {
+            font-size: 0.8rem;
+            color: #888;
+            margin-top: 4px;
+        }
+
+        @media(max-width:480px) {
+            .chatbot-container {
+                width: calc(100% - 16px);
+                right: 8px;
+                bottom: 8px;
+                max-height: 85vh;
+                border-radius: 20px;
+            }
+            .chatbot-trigger {
+                bottom: 16px;
+                right: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  PAGE 1: TRANG CHÍNH NỐI DUYÊN             -->
+    <!-- ═══════════════════════════════════════════ -->
+    <div id="page-main" class="page active">
+
+        <nav class="nav" id="main-nav">
+            <div class="container nav-inner">
+                <a href="#" class="nav-logo" onclick="goToPage('main')">
+                    <span class="logo-icon">🧧</span>
+                    <span>Nối <span class="logo-accent">Duyên</span></span>
+                </a>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#how-it-works">Cách Hoạt Động</a></li>
+                    <li><a href="#do-duyen">Đo Duyên</a></li>
+                    <li><a href="#duyen-app">Duyên App</a></li>
+                    <li><a href="#pricing">Bảng Giá</a></li>
+                    <li><a href="#stories">Câu Chuyện</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="#register" class="btn-primary-sm">Đăng Ký Ngay</a>
+                    <button class="mobile-menu-btn"
+                        id="mobile-menu-btn"><span></span><span></span><span></span></button>
+                </div>
+            </div>
+        </nav>
+
+        <section class="hero" id="hero">
+            <div class="hero-bg">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="thread-particles" id="thread-particles"></div>
+            <div class="container hero-content">
+                <div class="hero-badge">🔮 Phân Tích Tử Vi — Ghép Đôi Tự Động</div>
+                <h1 class="hero-title">Tìm Người <span class="text-gradient">Định Mệnh</span><br>Bằng <span
+                        class="text-gradient-alt">Tử Vi</span></h1>
+                <p class="hero-subtitle">Chúng tôi phân tích <strong>ngày giờ sinh & Tử Vi</strong> của bạn để
+                    <strong>tự động tìm ra người hợp mệnh nhất</strong>. Không phải may rủi — là khoa học tâm linh kết
+                    tinh qua các thuật toán phần mềm.</p>
+                <div class="hero-stats">
+                    <div class="stat-item"><span class="stat-number" data-target="285">0</span><span
+                            class="stat-suffix">K+</span><span class="stat-label">Người độc thân tại TP.HCM *</span></div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item"><span class="stat-number" data-target="89">0</span><span
+                            class="stat-suffix">%</span><span class="stat-label">Tỷ lệ hợp duyên lên đến</span></div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item"><span class="stat-number" data-target="100">0</span><span
+                            class="stat-suffix">🎁</span><span class="stat-label">Suất ưu đãi còn lại</span></div>
+                </div>
+                <div class="hero-cta">
+                    <a href="#do-duyen" class="btn-primary pulse-glow">🔮 Đo Duyên Miễn Phí</a>
+                    <a href="#pricing" class="btn-primary pulse-glow" style="background:linear-gradient(135deg,#FFB6C1,#FF6B8A,#C2185B);font-size:1.05rem;">Xem gói Nối Duyên ưu đãi 190k ✨</a>
+                </div>
+            </div>
+            <div class="scroll-indicator"><span>Cuộn xuống</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </section>
+
+        <section class="section problem-section" id="problem">
+            <div class="container">
+                <div class="section-header"><span class="section-badge">💔 Nỗi Đau</span>
+                    <h2>Bạn Đang Gặp Vấn Đề Này?</h2>
+                </div>
+                <div class="problem-grid">
+                    <div class="problem-card glass-card">
+                        <div class="problem-icon">📱</div>
+                        <h3>Chán quẹt Tinder?</h3>
+                        <p>80% profile fake, chat 100 người gặp được 1. Tốn thời gian, tổn thương tinh thần.</p>
+                    </div>
+                    <div class="problem-card glass-card">
+                        <div class="problem-icon">⏰</div>
+                        <h3>Quá bận để yêu?</h3>
+                        <p>25-35 tuổi, tập trung sự nghiệp, xung quanh toàn đồng nghiệp đã có đôi.</p>
+                    </div>
+                    <div class="problem-card glass-card">
+                        <div class="problem-icon">🎯</div>
+                        <h3>Không biết mình hợp ai?</h3>
+                        <p>Yêu rồi chia, chia rồi yêu. Không biết "type" nào mới thật sự phù hợp với mình.</p>
+                    </div>
+                    <div class="problem-card glass-card">
+                        <div class="problem-icon">🔮</div>
+                        <h3>Tin vào duyên số?</h3>
+                        <p>Muốn tìm người "hợp mệnh, hợp tuổi" nhưng không biết cách xem — hay xem rồi không biết tìm
+                            ai.</p>
+                    </div>
+                </div>
+                <div class="problem-cta">
+                    <p class="highlight-text">👆 Nếu bạn gật đầu ít nhất 1 lần — <strong>Nối Duyên</strong> chính là
+                        giải pháp.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section howitworks-section" id="how-it-works">
+            <div class="container">
+                <div class="section-header"><span class="section-badge">🤖 Tử Vi</span>
+                    <h2>Cách <span class="text-gradient">Chúng Tôi Ghép Đôi</span> Hoạt Động</h2>
+                    <p class="section-desc">4 bước đơn giản — Chúng tôi làm hết phần phức tạp cho bạn</p>
+                </div>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-number">01</div>
+                        <div class="step-icon">📝</div>
+                        <h3>Nhập Ngày Giờ Sinh</h3>
+                        <p>Bạn cung cấp ngày, tháng, năm, giờ sinh. Càng chính xác, kết quả càng chuẩn.</p>
+                    </div>
+                    <div class="step-connector">
+                        <div class="thread-line"></div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">02</div>
+                        <div class="step-icon">🤖</div>
+                        <h3>Phân Tích Tử Vi</h3>
+                        <p>Chúng tôi phân tích Tử Vi, Thần Số Học, Ngũ Hành để xác định bản đồ tình duyên của bạn.</p>
+                    </div>
+                    <div class="step-connector">
+                        <div class="thread-line"></div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">03</div>
+                        <div class="step-icon">💕</div>
+                        <h3>Tự Động Ghép Đôi</h3>
+                        <p>Hệ thống phân tích và so khớp hồ sơ để tìm người <strong>hợp mệnh nhất</strong>. Kết quả gửi qua Trợ Lý Duyên ngay trên website.</p>
+                    </div>
+                    <div class="step-connector">
+                        <div class="thread-line"></div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">04</div>
+                        <div class="step-icon">☕</div>
+                        <h3>Gặp Gỡ & Kết Nối</h3>
+                        <p>Hẹn gặp tại quán café đối tác (ưu đãi trên Duyên App). An toàn, thoải mái, đúng người.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section doduyen-section" id="do-duyen">
+            <div class="container">
+                <div class="section-header"><span class="section-badge">🔮 Đo Duyên</span>
+                    <h2>Phân Tích <span class="text-gradient">Tử Vi Tình Duyên</span></h2>
+                    <p class="section-desc">Nhập ngày giờ sinh — Chúng tôi sẽ phân tích Tử Vi và cho bạn biết bạn hợp
+                        với ai</p>
+                </div>
+                <div class="doduyen-card glass-card">
+                    <form id="doduyen-form" class="doduyen-form">
+                        <div class="form-row">
+                            <div class="form-group"><label>Họ tên <span class="required">*</span></label><input
+                                    type="text" id="dd-name" placeholder="Nguyễn Văn A" required></div>
+                            <div class="form-group"><label>Giới tính <span class="required">*</span></label><select
+                                    id="dd-gender" required>
+                                    <option value="">Chọn...</option>
+                                    <option value="nam">Nam</option>
+                                    <option value="nu">Nữ</option>
+                                </select></div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group"><label>Ngày sinh (dương lịch) <span
+                                        class="required">*</span></label><input type="date" id="dd-birthday" required>
+                            </div>
+                            <div class="form-group"><label>Giờ sinh (nếu biết)</label><select id="dd-birthtime">
+                                    <option value="">Không rõ</option>
+                                    <option value="ty">Tý (23h-1h)</option>
+                                    <option value="suu">Sửu (1h-3h)</option>
+                                    <option value="dan">Dần (3h-5h)</option>
+                                    <option value="mao">Mão (5h-7h)</option>
+                                    <option value="thin">Thìn (7h-9h)</option>
+                                    <option value="ti">Tỵ (9h-11h)</option>
+                                    <option value="ngo">Ngọ (11h-13h)</option>
+                                    <option value="mui">Mùi (13h-15h)</option>
+                                    <option value="than">Thân (15h-17h)</option>
+                                    <option value="dau">Dậu (17h-19h)</option>
+                                    <option value="tuat">Tuất (19h-21h)</option>
+                                    <option value="hoi">Hợi (21h-23h)</option>
+                                </select></div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group"><label>Số điện thoại <span
+                                        class="required">*</span></label><input type="tel" id="dd-phone"
+                                    placeholder="0896 638 597" required></div>
+                            <div class="form-group"><label>Khu vực sinh sống <span
+                                        class="required">*</span></label><select id="dd-location" required>
+                                    <option value="">Chọn khu vực...</option>
+                                    <option>Quận 1</option>
+                                    <option>Quận 3</option>
+                                    <option>Quận 4</option>
+                                    <option>Quận 5</option>
+                                    <option>Quận 6</option>
+                                    <option>Quận 7</option>
+                                    <option>Quận 8</option>
+                                    <option>Quận 10</option>
+                                    <option>Quận 11</option>
+                                    <option>Quận 12</option>
+                                    <option>Bình Thạnh</option>
+                                    <option>Gò Vấp</option>
+                                    <option>Phú Nhuận</option>
+                                    <option>Tân Bình</option>
+                                    <option>Tân Phú</option>
+                                    <option>Bình Tân</option>
+                                    <option>TP Thủ Đức</option>
+                                    <option>Hóc Môn</option>
+                                    <option>Bình Chánh</option>
+                                    <option>Nhà Bè</option>
+                                    <option>Củ Chi</option>
+                                    <option>Cần Giờ</option>
+                                    <option>Khác</option>
+                                </select></div>
+                        </div>
+                        <div class="form-group"><label>Bạn mong muốn nửa kia như thế nào? (tuỳ chọn)</label><textarea
+                                id="dd-note" rows="3"
+                                placeholder="Ví dụ: Người hiền lành, chín chắn, yêu gia đình..."></textarea></div>
+                        <div class="form-note-inline"><span class="slots-badge">🔥 Còn <strong
+                                    id="slots-count">100</strong> suất ưu đãi 190K</span></div>
+                        <button type="submit" class="btn-primary btn-full" id="doduyen-submit">
+                            <span class="btn-text">🔮 Phân Tích Tử Vi & Đăng Ký Ghép Đôi</span>
+                            <span class="btn-loading" style="display:none;">⏳ Đang gửi...</span>
+                        </button>
+                    </form>
+                    <div id="doduyen-result" class="doduyen-result" style="display:none;">
+                        <div class="result-icon">🧧</div>
+                        <h3 id="result-title"></h3>
+                        <div id="result-content" class="result-content"></div>
+                        <div class="result-actions">
+                            <a href="#pricing" class="btn-primary">💕 Xem Gói Ghép Đôi Chính Thức</a>
+                            <button class="btn-secondary btn-retry" onclick="resetDoDuyen()">🔄 Thử Lại</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section duyencard-section" id="duyen-app">
+            <div class="container">
+                <div class="section-header"><span class="section-badge">📱 Đặc Quyền</span>
+                    <h2><span class="text-gradient">Duyên App</span> — Hệ Sinh Thái Hẹn Hò</h2>
+                    <p class="section-desc">Ứng dụng dành riêng cho thành viên Nối Duyên — ưu đãi, quà tặng, tích điểm và hơn thế nữa</p>
+                </div>
+                <div class="duyencard-showcase">
+                    <div class="duyencard-visual">
+                        <div class="card-3d">
+                            <div class="card-front">
+                                <div class="card-brand">🧧 Nối Duyên</div>
+                                <div class="card-name-label">DUYÊN APP</div>
+                                <div class="card-chip">📱</div>
+                                <div class="card-number">•••• •••• •••• 2026</div>
+                                <div class="card-holder">THÀNH VIÊN NỐI DUYÊN</div>
+                                <div class="card-validity">Hiệu lực: 12 tháng</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="duyencard-benefits">
+                        <div class="benefit-item glass-card">
+                            <div class="benefit-icon">☕</div>
+                            <div class="benefit-info">
+                                <h4>50+ Quán Café & Nhà Hàng</h4>
+                                <p>Giảm 10-30% tại các quán café đẹp, nhà hàng lãng mạn TP.HCM</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item glass-card">
+                            <div class="benefit-icon">🎁</div>
+                            <div class="benefit-info">
+                                <h4>Duyên Box — Hộp Quà Bất Ngờ</h4>
+                                <p>Mở hộp quà ngẫu nhiên nhận voucher, sản phẩm tình yêu độc quyền</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item glass-card">
+                            <div class="benefit-icon">🪙</div>
+                            <div class="benefit-info">
+                                <h4>Duyên Coin — Tích Điểm Đổi Quà</h4>
+                                <p>Mỗi hoạt động tích coin, đổi lấy ưu đãi và quà tặng giá trị</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item glass-card">
+                            <div class="benefit-icon">🛍️</div>
+                            <div class="benefit-info">
+                                <h4>Duyên Store — Mua Sắm Cặp Đôi</h4>
+                                <p>Sản phẩm tình yêu, quà tặng, phụ kiện hẹn hò độc quyền</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item glass-card">
+                            <div class="benefit-icon">🔮</div>
+                            <div class="benefit-info">
+                                <h4>Tử Vi Trong App</h4>
+                                <p>Tra cứu lá số, xem vận trình tình duyên theo thời gian thực</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item glass-card">
+                            <div class="benefit-icon">💕</div>
+                            <div class="benefit-info">
+                                <h4>Nối Duyên — Ghép Đôi</h4>
+                                <p>Quản lý hành trình ghép đôi, lịch hẹn café trực tiếp trong app</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item glass-card">
+                            <div class="benefit-icon">📊</div>
+                            <div class="benefit-info">
+                                <h4>Lịch Sử & Thống Kê</h4>
+                                <p>Theo dõi coin, đơn hàng, ngày yêu nhau và kỷ niệm</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item glass-card">
+                            <div class="benefit-icon">🤝</div>
+                            <div class="benefit-info">
+                                <h4>Giới Thiệu Bạn Bè</h4>
+                                <p>Giới thiệu bạn đăng ký, nhận thêm Duyên Coin mỗi lượt</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="duyencard-cta" style="display:flex;flex-direction:column;align-items:center;gap:15px;">
+                    <p>Duyên App tặng <strong>MIỄN PHÍ</strong> khi đăng ký gói <strong>Nối Duyên</strong> trở lên</p>
+                    <div style="display:flex;gap:15px;flex-wrap:wrap;justify-content:center;">
+                        <button onclick="openDuyenApp()" class="btn-primary pulse-glow"
+                            style="background:linear-gradient(135deg,#d6336c,#a61e4d);">Mở Duyên App 📱</button>
+                        <a href="#pricing" class="btn-primary"
+                            style="background:transparent;border:2px solid var(--deep-rose);color:var(--deep-rose);box-shadow:none;">Xem
+                            Bảng Giá →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section stories-section" id="stories">
+            <div class="container">
+                <div class="section-header"><span class="section-badge">💕 Hình Dung</span>
+                    <h2>Câu Chuyện <span class="text-gradient">Có Thể Là Bạn</span></h2>
+                    <p class="section-desc" style="font-size:0.9rem;color:#999;margin-top:8px;">* Các câu chuyện minh họa dựa trên mô hình ghép đôi của Nối Duyên</p>
+                </div>
+                <div class="stories-grid">
+                    <div class="story-card glass-card">
+                        <div class="story-quote">"Hệ thống phân tích tử vi cho mình và anh ấy hợp mệnh Kim - Thổ. Ban
+                            đầu không tin, nhưng gặp nhau thì đúng là 'duyên trời định'. Giờ đã cưới rồi!"</div>
+                        <div class="story-author">
+                            <div class="story-avatar">👩‍❤️‍👨</div>
+                            <div><strong>Minh Thư & Hoàng Nam</strong><span>Ghép đôi tháng 8/2025 → Cưới tháng
+                                    3/2026</span></div>
+                        </div>
+                    </div>
+                    <div class="story-card glass-card">
+                        <div class="story-quote">"Mình introvert, ngại app hẹn hò. Nối Duyên xem tử vi rồi tự ghép với
+                            anh ấy — mọi thứ 'click' từ lần gặp đầu tiên. Giờ yêu nhau hạnh phúc lắm."</div>
+                        <div class="story-author">
+                            <div class="story-avatar">💑</div>
+                            <div><strong>Thanh Hà & Đức Anh</strong><span>Ghép đôi tháng 11/2025 → Yêu nhau 5
+                                    tháng</span></div>
+                        </div>
+                    </div>
+                    <div class="story-card glass-card">
+                        <div class="story-quote">"Bạn bè introduce app quẹt hoài không được. Thử Nối Duyên, nhập đúng
+                            ngày giờ sinh — 190K mà đổi đời luôn!"</div>
+                        <div class="story-author">
+                            <div class="story-avatar">❤️</div>
+                            <div><strong>Phương Linh</strong><span>Đăng ký tháng 1/2026 — Đã có người yêu</span></div>
+                        </div>
+                    </div>
+                    <div class="story-card glass-card">
+                        <div class="story-quote">"Lúc đầu chỉ định xem tử vi cho vui. Không ngờ hệ thống phân tích đúng
+                            tính cách đến vậy. Bạn nam được ghép rất tinh tế, nói chuyện hợp gu."</div>
+                        <div class="story-author">
+                            <div class="story-avatar">🥰</div>
+                            <div><strong>Thu Trang & Nhật Minh</strong><span>Ghép đôi tháng 2/2026 → Đang tìm
+                                    hiểu</span></div>
+                        </div>
+                    </div>
+                    <div class="story-card glass-card">
+                        <div class="story-quote">"Mình làm IT, môi trường toàn nam nên cực khó kiếm người yêu. Nối Duyên
+                            giúp mình tiết kiệm bao nhiêu thời gian quẹt app mệt mỏi."</div>
+                        <div class="story-author">
+                            <div class="story-avatar">👨‍💻</div>
+                            <div><strong>Hoàng Bách</strong><span>Gói Premium → Hẹn hò 3 tháng</span></div>
+                        </div>
+                    </div>
+                    <div class="story-card glass-card">
+                        <div class="story-quote">"Từng đổ vỡ nên mình rất sợ chọn sai người lần nữa. Chuyên viên tử vi
+                            tư vấn rất sâu. Người hiện tại có lá số bù trừ hoàn hảo. Cảm ơn Nối Duyên!"</div>
+                        <div class="story-author">
+                            <div class="story-avatar">💍</div>
+                            <div><strong>Ngọc Mai & Tiến Dũng</strong><span>Ghép đôi tháng 10/2025 → Đã đính hôn</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section pricing-section" id="pricing">
+            <div class="container">
+                <div class="section-header"><span class="section-badge">💰 Bảng Giá</span>
+                    <h2>Chọn Gói <span class="text-gradient">Phù Hợp</span></h2>
+                    <p class="section-desc">Chúng tôi phân tích tử vi hoàn toàn miễn phí — chọn gói để được ghép đôi
+                        chính thức</p>
+                </div>
+                <div class="pricing-grid">
+                    <div class="pricing-card glass-card">
+                        <div class="pricing-name">Khám Phá</div>
+                        <div class="pricing-price"><span class="price-currency">đ</span>190K</div>
+                        <div class="pricing-period"><span class="pricing-promo">🔥 Ưu đãi 100 suất đầu tiên</span></div>
+                        <div class="pricing-original">Chỉ thanh toán trước 50% (95K)<br>Hoàn tất thanh toán khi ghép đôi
+                        </div>
+                        <ul class="pricing-features">
+                            <li>✅ Xem tử vi & hỗ trợ duyên miễn phí</li>
+                            <li>✅ Ghép đôi 1 lần</li>
+                            <li>✅ Báo cáo duyên số chi tiết</li>
+                            <li>✅ Tham gia group cộng đồng</li>
+                            <li>❌ Setup buổi hẹn</li>
+                            <li>❌ Duyên App</li>
+                        </ul><a href="#register" class="btn-primary btn-full pulse-glow">🔥 Đăng Ký 190K →</a>
+                    </div>
+                    <div class="pricing-card glass-card popular">
+                        <div class="popular-badge">⭐ PHỔ BIẾN NHẤT</div>
+                        <div class="pricing-name">Nối Duyên</div>
+                        <div class="pricing-price"><span class="price-currency">đ</span>490K</div>
+                        <div class="pricing-period">Combo hẹn hò trọn gói</div>
+                        <div class="pricing-original">Chỉ thanh toán trước 50% (245K)<br>Hoàn tất thanh toán khi ghép
+                            đôi</div>
+                        <ul class="pricing-features">
+                            <li>✅ Tất cả gói Khám Phá</li>
+                            <li>✅ <strong>1 buổi hẹn tại quán Café</strong></li>
+                            <li>✅ Setup bàn riêng lãng mạn</li>
+                            <li>✅ Nước trái cây cho 2 người</li>
+                            <li>✅ Hoa tươi & đèn trang trí</li>
+                            <li>✅ <strong>Duyên App + Ưu đãi độc quyền</strong></li>
+                        </ul><a href="#register" class="btn-primary btn-full">Đăng Ký Ngay 🧧</a>
+                    </div>
+                    <div class="pricing-card glass-card">
+                        <div class="pricing-name">Nối Duyên Premium</div>
+                        <div class="pricing-price"><span class="price-currency">đ</span>1.990K</div>
+                        <div class="pricing-period">/ 3 tháng</div>
+                        <div class="pricing-original">Chỉ thanh toán trước 50% (995K)<br>Hoàn tất thanh toán khi ghép
+                            đôi</div>
+                        <ul class="pricing-features">
+                            <li>✅ Tất cả gói Nối Duyên 490K</li>
+                            <li>✅ Ghép đôi 3 lần/tháng</li>
+                            <li>✅ <strong>Duyên App VIP MIỄN PHÍ</strong></li>
+                            <li>✅ Tư vấn hẹn hò 1 buổi</li>
+                            <li>✅ Báo cáo tử vi tương hợp chuyên sâu</li>
+                            <li>✅ Hỗ trợ ưu tiên 24/7</li>
+                        </ul><a href="#register" class="btn-primary btn-full">Liên Hệ Tư Vấn</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section register-section" id="register">
+            <div class="container">
+                <div class="register-card glass-card">
+                    <div class="register-content" id="register-content-form">
+                        <div class="register-icon">🧧</div>
+                        <h2>Đăng Ký <span class="text-gradient">Ghép Đôi</span></h2>
+                        <p>Nhập thông tin tử vi — Chúng tôi sẽ tìm người hợp duyên nhất cho bạn</p>
+                        <form id="register-form" class="register-form" autocomplete="on" style="text-align:left;">
+                            <div class="form-row">
+                                <div class="form-group"><label>Họ tên <span class="required">*</span></label><input type="text" id="reg-name" placeholder="Nguyễn Văn A" required autocomplete="name"></div>
+                                <div class="form-group"><label>Giới tính <span class="required">*</span></label><select id="reg-gender" required>
+                                    <option value="">Chọn...</option>
+                                    <option value="nam">Nam</option>
+                                    <option value="nu">Nữ</option>
+                                </select></div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group"><label>Ngày sinh (dương lịch) <span class="required">*</span></label><input type="date" id="reg-birthday" required autocomplete="bday"></div>
+                                <div class="form-group"><label>Giờ sinh (nếu biết)</label><select id="reg-birthtime">
+                                    <option value="">Không rõ</option>
+                                    <option value="ty">Tý (23h-1h)</option>
+                                    <option value="suu">Sửu (1h-3h)</option>
+                                    <option value="dan">Dần (3h-5h)</option>
+                                    <option value="mao">Mão (5h-7h)</option>
+                                    <option value="thin">Thìn (7h-9h)</option>
+                                    <option value="ti">Tỵ (9h-11h)</option>
+                                    <option value="ngo">Ngọ (11h-13h)</option>
+                                    <option value="mui">Mùi (13h-15h)</option>
+                                    <option value="than">Thân (15h-17h)</option>
+                                    <option value="dau">Dậu (17h-19h)</option>
+                                    <option value="tuat">Tuất (19h-21h)</option>
+                                    <option value="hoi">Hợi (21h-23h)</option>
+                                </select></div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group"><label>Số điện thoại <span class="required">*</span></label><input type="tel" id="reg-phone" placeholder="0896 638 597" required autocomplete="tel" inputmode="tel"></div>
+                                <div class="form-group"><label>Email (tuỳ chọn)</label><input type="email" id="reg-email" placeholder="email@gmail.com" autocomplete="email" inputmode="email"></div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group"><label>Gói quan tâm <span class="required">*</span></label><select id="reg-package" required>
+                                    <option value="">Chọn gói...</option>
+                                    <option value="kham-pha">Khám Phá (190K — 100 suất)</option>
+                                    <option value="noi-duyen">Nối Duyên Combo (490K) ⭐</option>
+                                    <option value="premium">Nối Duyên Premium (1.990K)</option>
+                                </select></div>
+                                <div class="form-group"><label>Khu vực tiện gặp mặt <span class="required">*</span></label><select id="reg-location" required>
+                                    <option value="">Chọn khu vực...</option>
+                                    <option>Quận 1</option>
+                                    <option>Quận 3</option>
+                                    <option>Quận 4</option>
+                                    <option>Quận 5</option>
+                                    <option>Quận 6</option>
+                                    <option>Quận 7</option>
+                                    <option>Quận 8</option>
+                                    <option>Quận 10</option>
+                                    <option>Quận 11</option>
+                                    <option>Quận 12</option>
+                                    <option>Bình Thạnh</option>
+                                    <option>Gò Vấp</option>
+                                    <option>Phú Nhuận</option>
+                                    <option>Tân Bình</option>
+                                    <option>Tân Phú</option>
+                                    <option>Bình Tân</option>
+                                    <option>TP Thủ Đức</option>
+                                    <option>Hóc Môn</option>
+                                    <option>Bình Chánh</option>
+                                    <option>Nhà Bè</option>
+                                    <option>Củ Chi</option>
+                                    <option>Cần Giờ</option>
+                                    <option>Khác</option>
+                                </select></div>
+                            </div>
+                            <div class="form-group"><label>Bạn mong muốn nửa kia như thế nào? (tuỳ chọn)</label><textarea id="reg-note" rows="2" placeholder="Ví dụ: Người hiền lành, chín chắn, yêu gia đình..."></textarea></div>
+                            <button type="submit" class="btn-primary btn-full btn-lg" id="register-submit"><span
+                                    class="btn-text">🧧 Đăng Ký Ghép Đôi</span><span class="btn-loading"
+                                    style="display:none;">⏳ Đang gửi thông tin...</span></button>
+                        </form>
+                        <p class="form-note">🔒 Thông tin bảo mật tuyệt đối • Chúng tôi phân tích trong 24h • Kết quả
+                            gửi qua Trợ Lý Duyên</p>
+                    </div>
+                    <div id="register-result" class="doduyen-result"
+                        style="display:none;color:#1a1a2e;text-align:left;max-width:600px;margin:0 auto;"></div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <div class="footer-logo">🧧 Nối <span class="logo-accent">Duyên</span></div>
+                        <p>Tử Vi ghép đôi — Tìm người hợp mệnh, kết duyên trọn đời.</p>
+                        <div class="social-links"><a href="#" onclick="toggleChatbot();return false;" class="social-link">💬 Chat</a></div>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Dịch Vụ</h4>
+                        <ul>
+                            <li><a href="#do-duyen">Đo Duyên</a></li>
+                            <li><a href="#pricing">Gói Khám Phá 190K</a></li>
+                            <li><a href="#pricing">Gói Nối Duyên</a></li>
+                            <li><a href="#pricing">Gói VIP</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Đặc Quyền</h4>
+                        <ul>
+                            <li><a onclick="openDuyenApp()" style="cursor:pointer">Duyên App</a></li>
+                            <li><a onclick="openDuyenApp()" style="cursor:pointer">Duyên Store</a></li>
+                            <li><a href="#stories">Câu Chuyện</a></li>
+                            <li><a href="#how-it-works">Cách Hoạt Động</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Liên Hệ</h4>
+                        <ul>
+                            <li>📍 TP. Hồ Chí Minh</li>
+                            <li>📞 0896 638 597</li>
+                            <li>📧 noiduyen.vn@gmail.com</li>
+                            <li>💬 Chat: Trợ Lý Duyên</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>© 2026 Nối Duyên. Tử Vi ghép đôi — Kết duyên trọn đời.</p>
+                    <p style="font-size:0.75rem;color:#999;margin-top:8px;">* Số liệu người độc thân TP.HCM theo Tổng cục Thống kê. Duyên App đang trong quá trình mở rộng đối tác.</p>
+                    <div style="margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,0.1);">
+                        <p style="font-size:0.75rem;color:#999;"><strong>Chính sách bảo mật:</strong> Nối Duyên cam kết bảo mật thông tin cá nhân của bạn. Dữ liệu ngày sinh, số điện thoại và thông tin cá nhân chỉ được sử dụng cho mục đích phân tích tử vi và ghép đôi. Chúng tôi không chia sẻ thông tin của bạn cho bên thứ ba nào mà không có sự đồng ý của bạn. Bạn có quyền yêu cầu xóa dữ liệu bất cứ lúc nào bằng cách nhắn Trợ Lý Duyên trên website.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Chatbot Trigger Button -->
+        <div class="chatbot-trigger-wrap" onclick="toggleChatbot()">
+            <button class="chatbot-trigger pulse-glow" id="chatbot-trigger">🔮</button>
+            <span class="chatbot-trigger-label">Trợ Lý Duyên</span>
+        </div>
+
+        <!-- Confirm Modal (simplified) -->
+        <div id="zalo-confirm-modal"
+            style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.6);z-index:9999;justify-content:center;align-items:center;">
+            <div class="glass-card"
+                style="background:white;max-width:400px;width:90%;padding:30px;border-radius:20px;text-align:center;position:relative;">
+                <button id="btn-zalo-close" aria-label="Đóng" style="position:absolute;top:12px;right:14px;background:transparent;border:none;font-size:1.6rem;color:#999;cursor:pointer;line-height:1;padding:4px;">×</button>
+                <div style="font-size:3rem;margin-bottom:10px;">🧧</div>
+                <h3 style="color:#c2185b;margin-bottom:15px;">Xác nhận thông tin</h3>
+                <p style="color:#555;font-size:15px;margin-bottom:25px;line-height:1.5;">Cho phép mình phân tích lá số Tử Vi và lưu thông tin để hỗ trợ bạn. Bạn sẵn sàng chưa?</p>
+                <div style="display:flex;flex-direction:column;gap:10px;">
+                    <button id="btn-zalo-yes"
+                        style="background:linear-gradient(135deg,#FF6B8A,#C2185B);border:none;padding:12px;width:100%;border-radius:8px;color:white;cursor:pointer;font-weight:bold;font-size:1rem;">✅ Sẵn sàng — Phân tích ngay</button>
+                    <button id="btn-zalo-no"
+                        style="border:1px solid #ccc;color:#888;padding:10px;width:100%;border-radius:8px;cursor:pointer;background:transparent;font-weight:500;font-size:0.9rem;">Để sau</button>
+                </div>
+                <p id="zalo-note" style="display:none;color:#d6336c;font-size:13px;margin-top:15px;font-weight:500;">*
+                    Bạn có thể nhắn Trợ Lý Duyên bất cứ lúc nào!</p>
+            </div>
+        </div>
+
+        <!-- Payment Modal -->
+        <div id="payment-modal" class="payment-modal" style="display:none;">
+            <div class="payment-card glass-card">
+                <h3>Quét QR Thanh Toán</h3>
+                <p>Vui lòng chuyển khoản <b>đặt cọc 50%</b> để hoàn tất đăng ký gói <strong id="pay-package-name">...</strong></p>
+                <div class="qr-container"><img id="vietqr-img" src="" alt="QR Chuyển Khoản"></div>
+                <div class="payment-details">
+                    <p>Ngân hàng: <strong>Vietcombank</strong></p>
+                    <p>Số tài khoản: <strong>0261003491045</strong> (LE VIET HUNG)</p>
+                    <p>Đặt cọc 50%: <strong id="pay-amount" class="pay-amount">...</strong> VNĐ</p>
+                    <p style="font-size:0.82rem;color:#888;">Phần còn lại thanh toán sau khi ghép đôi thành công</p>
+                    <p>Nội dung CK: <strong id="pay-content">...</strong></p>
+                </div>
+                <button id="confirm-payment-btn" class="btn-primary btn-full pulse-glow">✅ Tôi Đã Chuyển Khoản</button>
+                <button id="cancel-payment-btn">Hủy & Sửa thông tin</button>
+            </div>
+        </div>
+
+        <div id="toast" class="toast" style="display:none;"></div>
+    </div><!-- end page-main -->
+
+
+    <!-- Duyên App được mở riêng qua openDuyenApp() → duyenapp-claude.html -->
+
+
+    <script>
+        /* ═══════════════════════════════════════════════════════
+           NAVIGATION BETWEEN PAGES
+        ═══════════════════════════════════════════════════════ */
+        function goToPage(page) {
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            document.getElementById('page-' + page).classList.add('active');
+            window.scrollTo(0, 0);
+        }
+
+        // ⚙️ URL Duyên App — đổi tại đây nếu deploy domain khác
+        const DUYEN_APP_URL = 'https://noiduyen.store';
+        function openDuyenApp() {
+            window.open(DUYEN_APP_URL, '_blank');
+        }
+
+        /* ═══════════════════════════════════════════════════════
+           GOOGLE SHEET
+        ═══════════════════════════════════════════════════════ */
+        const GOOGLE_SHEET_URL = 'https://script.google.com/macros/s/AKfycbwnHC0AFzLKSuopdoMReWKYrqV3p18u6FAKVEzPvULr0ESVyyrRc1K0GuAN5EczdZEb/exec';
+
+        async function sendToGoogleSheet(data) {
+            try { await fetch(GOOGLE_SHEET_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, body: JSON.stringify(data) }); return true; } catch (e) { console.warn('Google Sheet submit error:', e); return false; }
+        }
+
+        function isValidPhone(phone) {
+            return /^(0[0-9]{9,10})$/.test(phone.replace(/[\s\-\.]/g, ''));
+        }
+
+        function genReferralCode(phone) {
+            // Dùng 4 số cuối SĐT làm suffix — dễ nhận dạng, không trùng ngẫu nhiên
+            const tail = phone ? phone.replace(/[\s\-\.]/g, '').slice(-4) : Math.random().toString(36).substring(2, 6).toUpperCase();
+            return 'DUYEN' + tail;
+        }
+
+        /* ═══ V.6: Pre-fill form Đăng Ký từ data Đo Duyên ═══ */
+        function prefillRegisterForm(data) {
+            try {
+                if (!data) return;
+                const setVal = (id, val) => { const el = document.getElementById(id); if (el && val != null && val !== '') el.value = val; };
+                setVal('reg-name', data.name);
+                setVal('reg-gender', data.gender);
+                setVal('reg-birthday', data.birthday);
+                setVal('reg-birthtime', data.birthTime);
+                setVal('reg-phone', data.phone);
+                // Khu vực: form đăng ký dùng cùng danh sách quận
+                if (data.location) setVal('reg-location', data.location);
+            } catch (e) { console.warn('prefill error', e); }
+        }
+
+
+
+        /* ═══════════════════════════════════════════════════════
+           TỬ VI ENGINE
+        ═══════════════════════════════════════════════════════ */
+        function analyzeTuVi(birthday, birthTime, gender) {
+            const date = new Date(birthday), year = date.getFullYear(), month = date.getMonth() + 1, day = date.getDate();
+            const thienCan = ['Giáp', 'Ất', 'Bính', 'Đinh', 'Mậu', 'Kỷ', 'Canh', 'Tân', 'Nhâm', 'Quý'];
+            const diaChi = ['Tý', 'Sửu', 'Dần', 'Mão', 'Thìn', 'Tỵ', 'Ngọ', 'Mùi', 'Thân', 'Dậu', 'Tuất', 'Hợi'];
+            const canIndex = (year - 4) % 10, chiIndex = (year - 4) % 12;
+            const canChi = `${thienCan[canIndex]} ${diaChi[chiIndex]}`;
+            const napAmIndex = Math.floor(((year - 4) % 60) / 2) % 5;
+            const napAmLookupIndex = Math.floor(((year - 4) % 60) / 2);
+            const menhList = [
+                'Kim', 'Hoả', 'Mộc', 'Thổ', 'Kim', // 0 - 4: Giáp Tý đến Ất Hợi
+                'Hoả', 'Thuỷ', 'Thổ', 'Kim', 'Mộc', // 5 - 9: Bính Tý đến Quý Mùi
+                'Thuỷ', 'Thổ', 'Hoả', 'Mộc', 'Thuỷ', // 10 - 14: Giáp Thân đến Quý Tỵ
+                'Kim', 'Hoả', 'Mộc', 'Thổ', 'Kim', // 15 - 19: Giáp Ngọ đến Quý Mão
+                'Hoả', 'Thuỷ', 'Thổ', 'Kim', 'Mộc', // 20 - 24: Giáp Thìn đến Quý Sửu
+                'Thuỷ', 'Thổ', 'Hoả', 'Mộc', 'Thuỷ'  // 25 - 29: Giáp Dần đến Quý Hợi
+            ];
+            const menh = menhList[napAmLookupIndex];
+            const zodiacSigns = [{ name: 'Ma Kết', s: [1, 1], e: [1, 19] }, { name: 'Bảo Bình', s: [1, 20], e: [2, 18] }, { name: 'Song Ngư', s: [2, 19], e: [3, 20] }, { name: 'Bạch Dương', s: [3, 21], e: [4, 19] }, { name: 'Kim Ngưu', s: [4, 20], e: [5, 20] }, { name: 'Song Tử', s: [5, 21], e: [6, 20] }, { name: 'Cự Giải', s: [6, 21], e: [7, 22] }, { name: 'Sư Tử', s: [7, 23], e: [8, 22] }, { name: 'Xử Nữ', s: [8, 23], e: [9, 22] }, { name: 'Thiên Bình', s: [9, 23], e: [10, 22] }, { name: 'Bọ Cạp', s: [10, 23], e: [11, 21] }, { name: 'Nhân Mã', s: [11, 22], e: [12, 21] }, { name: 'Ma Kết', s: [12, 22], e: [12, 31] }];
+            let cungHoangDao = 'Ma Kết';
+            for (const z of zodiacSigns) { const md = month * 100 + day; if (md >= z.s[0] * 100 + z.s[1] && md <= z.e[0] * 100 + z.e[1]) { cungHoangDao = z.name; break; } }
+            const db = {
+                'Kim': { core: "Bạn là người có ý chí kiên cường, tư duy logic và khả năng lãnh đạo tốt. Tính cách mạnh mẽ, quyết đoán nhưng đôi khi hơi cứng nhắc. Bạn trọng nghĩa khí, giữ lời hứa và có trách nhiệm cao. Khi yêu, bạn yêu trọn vẹn, không nửa vời — một khi đã tin tưởng, bạn sẽ hết lòng bảo vệ người mình yêu.", match: "Người ôn hòa, biết lắng nghe — hợp nhất với Mệnh Thủy (được nâng đỡ) và Mệnh Thổ (được sinh ra). Nữ tương sinh nam là cát lành nhất.", loveStyle: "Yêu chậm nhưng chắc. Bạn thường khó bộc lộ cảm xúc, quan sát kỹ trước khi tin tưởng. Nhưng một khi yêu sẽ rất chung thủy và sẵn sàng hy sinh vì gia đình.", weakPoint: "Dễ xây tường bảo vệ quá cao, đôi khi khiến đối phương cảm thấy bị xa cách. Cần học cách mềm mỏng hơn trong giao tiếp.", partners: "1991, 1993, 1999, 2001, 2004, 2005", luckyColors: "Trắng, Vàng kim, Bạc", luckyNumbers: "1, 6, 7", luckyDirection: "Tây & Tây Bắc", fortune: "Vận tình duyên 2026–2027 có nhiều biến động tích cực. Kim mệnh đang bước vào chu kỳ 'Kim thủy tương sinh' — đây là giai đoạn duyên số sáng nhất trong 10 năm qua.", suNghiep: "Hợp với tài chính, ngân hàng, quản lý, luật pháp, kinh doanh kim loại, bất động sản. Tài lộc ổn định nhưng cần cẩn trọng chi tiêu.", sucKhoe: "Chú ý hệ hô hấp và xương khớp. Nên tập yoga, thiền để giảm stress và giữ cân bằng." },
+                'Mộc': { core: "Bạn là người nhân hậu, vị tha, có trái tim nhân ái và giàu tính sáng tạo. Bạn thích khám phá điều mới, yêu thiên nhiên và dễ thương cảm. Bạn biết chia sẻ nhưng đôi khi hơi nhạy cảm và dễ tổn thương. Yêu bằng sự chân thành và bao dung vô điều kiện — đó chính là sức mạnh lớn nhất của bạn.", match: "Người tinh tế, sâu sắc — hợp nhất với Mệnh Thủy (được nuôi dưỡng) và Mệnh Hỏa (giúp bạn phát triển). Cặp Thủy–Mộc tương sinh rất tốt.", loveStyle: "Yêu bằng cảm xúc và trực giác. Bạn lãng mạn, trân trọng tình cảm và mong muốn một mối quan hệ bền lâu. Cần người bạn đời chân thành và biết nâng đỡ.", weakPoint: "Đôi khi hy sinh bản thân quá nhiều, dễ suy nghĩ nhiều và lo lắng thái quá. Hãy tin tưởng vào bản thân hơn.", partners: "1996, 1997, 1998, 2002, 2004, 2005", luckyColors: "Xanh lá, Xanh ngọc, Nâu đất", luckyNumbers: "3, 4, 8", luckyDirection: "Đông & Đông Nam", fortune: "2026–2027 là chu kỳ 'khai hoa kết trái' trong tình duyên. Mệnh Mộc sẽ gặp nhiều cơ hội gắn kết sâu sắc — hãy mở lòng đón nhận.", suNghiep: "Thích hợp với giáo dục, nghệ thuật, thiết kế, nông nghiệp, môi trường, y tế. Tài lộc đến từ sự kiên trì và sáng tạo.", sucKhoe: "Chú ý gan, mắt và hệ thần kinh. Nên duy trì lối sống lành mạnh, ngủ đủ giấc và tránh thức khuya." },
+                'Thuỷ': { core: "Bạn là người thông minh, nhạy bén với trực giác tốt. Có khả năng thích nghi linh hoạt, tư duy sâu sắc và am hiểu tâm lý con người. Tâm hồn sâu sắc như đại dương, đôi khi hơi bí ẩn và khó đoán. Bạn hay thay đổi nhưng luôn tìm kiếm sự đồng điệu thật sự trong tình cảm.", match: "Người vững chãi, thực tế — hợp nhất với Mệnh Kim (được bổ sung sức mạnh) và Mệnh Mộc (có người thấu hiểu sâu sắc).", loveStyle: "Yêu sâu sắc, cần thời gian để tin tưởng và mở lòng. Bạn khao khát sự kết nối tâm hồn chứ không chỉ bề ngoài. Khi yêu thật lòng, bạn sẽ là người bạn đời tinh tế nhất.", weakPoint: "Dễ bị cuốn vào vòng xoáy cảm xúc, đôi khi thiếu kiên định với mục tiêu. Cần ổn định hơn để đi xa.", partners: "1992, 1993, 1997, 1999, 2001, 2007", luckyColors: "Đen, Xanh navy, Tím", luckyNumbers: "1, 6, 9", luckyDirection: "Bắc & Đông Bắc", fortune: "Vận trình 2026–2027 mang đến những mối duyên sâu sắc và bền lâu. Mệnh Thủy đang bước vào giai đoạn 'nước chảy về nguồn' — tình duyên sẽ ổn định hơn bao giờ hết.", suNghiep: "Hợp với truyền thông, ngoại thương, du lịch, nghệ thuật, công nghệ, nghiên cứu. Tài lộc biến động nhưng tiềm năng rất lớn.", sucKhoe: "Chú ý thận, bàng quang và hệ tuần hoàn. Nên uống đủ nước, tránh lạnh và giữ ấm cơ thể." },
+                'Hoả': { core: "Bạn là người tràn đầy năng lượng, nhiệt huyết và đam mê. Có sức cuốn hút mạnh mẽ, thích thể hiện bản thân và luôn hướng đến mục tiêu. Sẵn sàng đốt cháy tất cả để bảo vệ người mình yêu. Đôi khi bạn hơi nóng nảy nhưng luôn chân thành và thẳng thắn.", match: "Người dịu dàng, đủ kiên nhẫn — hợp nhất với Mệnh Mộc (được tiếp thêm nhiên liệu) và Mệnh Thổ (được nâng đỡ ổn định).", loveStyle: "Yêu hết lòng, hết nhiệt. Chủ động, lãng mạn và không ngại thể hiện tình cảm. Cần người bạn đời theo kịp nhịp sống năng động của mình.", weakPoint: "Cảm xúc đôi khi lấn át lý trí, dễ nóng nảy trong tranh cãi. Hãy bình tĩnh và học cách lắng nghe nhiều hơn.", partners: "1994, 1995, 1998, 2002, 2003, 2008", luckyColors: "Đỏ, Cam, Hồng cánh sen", luckyNumbers: "2, 7, 9", luckyDirection: "Nam & Đông Nam", fortune: "2026–2027 là năm bùng nổ tình duyên. Mệnh Hỏa gặp vận 'Mộc sinh Hỏa' — năng lượng tình cảm mạnh mẽ, dễ gặp người định mệnh.", suNghiep: "Phù hợp với truyền thông, giải trí, nghệ thuật biểu diễn, kinh doanh, marketing, năng lượng. Thu nhập cao khi tận dụng đam mê.", sucKhoe: "Chú ý tim mạch, huyết áp và hệ tuần hoàn. Cần kiểm soát cảm xúc, tránh căng thẳng quá mức." },
+                'Thổ': { core: "Bạn là người thực tế, đáng tin cậy và có trách nhiệm. Tính cách vững vàng, kiên nhẫn và biết đợi chờ. Bạn trọng tình nghĩa, chung thủy — là bến đỗ bình yên nhất mà bất kỳ ai cũng mong muốn. Đôi khi hơi cứng nhắc nhưng bù lại bạn không bao giờ bỏ rơi người mình yêu.", match: "Người năng động, ấm áp — hợp nhất với Mệnh Hỏa (được sinh ra) và Mệnh Kim (được nâng đỡ vững chắc).", loveStyle: "Yêu kiên định, nghiêm túc và trọn vẹn theo thời gian. Chậm nồng nhưng rất chung thủy và có trách nhiệm cao với gia đình.", weakPoint: "Đôi khi quá cứng nhắc với quan điểm, khó thay đổi thói quen. Hãy mở lòng với sự mới mẻ để cuộc sống thêm phong phú.", partners: "1990, 1991, 1996, 1997, 2001, 2003", luckyColors: "Vàng đất, Nâu, Be kem", luckyNumbers: "2, 5, 8", luckyDirection: "Tây Nam & Đông Bắc", fortune: "Vận tình duyên 2026–2027 ổn định và cực kỳ thuận lợi. Mệnh Thổ đang trong giai đoạn 'đất lành chim đậu' — người phù hợp sẽ tự tìm đến bạn.", suNghiep: "Phù hợp với bất động sản, xây dựng, nông nghiệp, giáo dục, quản lý hành chính. Tích lũy tài sản chậm nhưng vững chắc.", sucKhoe: "Chú ý dạ dày, lách và hệ tiêu hóa. Nên ăn uống điều độ, đúng giờ và nghỉ ngơi hợp lý." }
+            };
+            const canMeanings = { 'Giáp': 'Cương trực, chí tiến thủ mạnh mẽ', 'Ất': 'Uyển chuyển, tinh tế và khéo léo', 'Bính': 'Rực rỡ, nhiệt tình, có sức hút tự nhiên', 'Đinh': 'Âm thầm mà bền vững, kiên trì', 'Mậu': 'Trung dung, điềm tĩnh, đáng tin cậy', 'Kỷ': 'Khiêm tốn, chu đáo, nhìn xa trông rộng', 'Canh': 'Quyết đoán, dứt khoát, nói là làm', 'Tân': 'Tinh tế, nhạy cảm, thẩm mỹ cao', 'Nhâm': 'Trí tuệ linh hoạt, luôn tìm ra hướng đi mới', 'Quý': 'Sâu sắc, nội tâm phong phú, giàu lòng trắc ẩn' };
+            const chiMeanings = { 'Tý': 'Nhanh nhẹn, thông minh, có duyên giao tiếp', 'Sửu': 'Cần cù, bền bỉ, trung thành', 'Dần': 'Dũng cảm, tự tin, có sức hút lãnh đạo', 'Mão': 'Dịu dàng, khéo léo, được nhiều người mến', 'Thìn': 'Tham vọng lớn, quyết tâm cao', 'Tỵ': 'Thông thái, bí ẩn, sâu sắc', 'Ngọ': 'Nhiệt huyết, yêu tự do', 'Mùi': 'Nhân hậu, giàu tình cảm, nghệ thuật', 'Thân': 'Thông minh, hài hước, linh hoạt', 'Dậu': 'Tỉ mỉ, chỉn chu, tiêu chuẩn cao', 'Tuất': 'Trung thành, bảo vệ người thân', 'Hợi': 'Hào phóng, thật thà, hậu vận tốt' };
+            const gioMap = { 'ty': 'Tý (23h–1h): Duyên ngầm cực lớn, giỏi giao tiếp tự nhiên.', 'suu': 'Sửu (1h–3h): Thẳng thắn, yêu ghét rõ ràng.', 'dan': 'Dần (3h–5h): Cá tính mạnh, thích làm chủ cuộc chơi.', 'mao': 'Mão (5h–7h): Khéo léo, tinh tế, duyên gặp người tốt.', 'thin': 'Thìn (7h–9h): Tham vọng lớn, cần người bạn đời đồng chí hướng.', 'ti': 'Tỵ (9h–11h): Thông minh, khi tin rồi thì tin tuyệt đối.', 'ngo': 'Ngọ (11h–13h): Yêu tự do, cần được tôn trọng.', 'mui': 'Mùi (13h–15h): Tình cảm, trái tim ấm áp nhất.', 'than': 'Thân (15h–17h): Thông minh, hài hước, mang lại niềm vui.', 'dau': 'Dậu (17h–19h): Tỉ mỉ, khi chọn rồi thì trọn vẹn.', 'tuat': 'Tuất (19h–21h): Chung thủy tuyệt đối, sống vì gia đình.', 'hoi': 'Hợi (21h–23h): Hiền lành, dễ gần, hậu vận rất tốt.' };
+            const r = db[menh];
+
+            // Calculate Numerology (Life Path Number)
+            const dateParts = birthday.split('-');
+            const y = parseInt(dateParts[0]), m = parseInt(dateParts[1]), d = parseInt(dateParts[2]);
+            let digits = String(y) + String(m) + String(d);
+            let sum = 0;
+            for (const c of digits) sum += parseInt(c);
+            while (sum > 9 && sum !== 11 && sum !== 22) {
+                let s2 = 0;
+                for (const c of String(sum)) s2 += parseInt(c);
+                sum = s2;
+            }
+            const lifePathNumber = sum;
+            const numTypes = {
+                1: 'Người lãnh đạo', 2: 'Người hợp tác', 3: 'Người sáng tạo',
+                4: 'Người thực tế', 5: 'Người tự do', 6: 'Người yêu thương',
+                7: 'Người tư duy', 8: 'Người tham vọng', 9: 'Người nhân ái',
+                11: 'Người trực giác', 22: 'Người kiến tạo'
+            };
+            const numType = numTypes[lifePathNumber] || 'Người nhân ái';
+
+            // Calculate Astrological Matches (Tam Hop, Luc Hop)
+            const chi = diaChi[chiIndex];
+            const tamHopMap = {
+                'Tý': ['Thân', 'Thìn'], 'Sửu': ['Tỵ', 'Dậu'], 'Dần': ['Ngọ', 'Tuất'], 'Mão': ['Mùi', 'Hợi'],
+                'Thìn': ['Tý', 'Thân'], 'Tỵ': ['Sửu', 'Dậu'], 'Ngọ': ['Dần', 'Tuất'], 'Mùi': ['Mão', 'Hợi'],
+                'Thân': ['Tý', 'Thìn'], 'Dậu': ['Sửu', 'Tỵ'], 'Tuất': ['Dần', 'Ngọ'], 'Hợi': ['Mão', 'Mùi']
+            };
+            const lucHopMap = {
+                'Tý': 'Sửu', 'Sửu': 'Tý', 'Dần': 'Hợi', 'Mão': 'Tuất', 'Thìn': 'Dậu', 'Tỵ': 'Thân',
+                'Ngọ': 'Mùi', 'Mùi': 'Ngọ', 'Thân': 'Tỵ', 'Dậu': 'Thìn', 'Tuất': 'Mão', 'Hợi': 'Dần'
+            };
+            const tamHopArr = tamHopMap[chi] || [];
+            const lucHopVal = lucHopMap[chi] || '';
+            const allMatch = [...tamHopArr];
+            if (lucHopVal && !allMatch.includes(lucHopVal)) allMatch.push(lucHopVal);
+            const numMatch = allMatch.join(', ');
+
+            return {
+                canChi,
+                menh,
+                canStr: thienCan[canIndex],
+                chiStr: diaChi[chiIndex],
+                canMeaning: canMeanings[thienCan[canIndex]] || '',
+                chiMeaning: chiMeanings[diaChi[chiIndex]] || '',
+                core: r.core,
+                match: r.match,
+                loveStyle: r.loveStyle,
+                weakPoint: r.weakPoint,
+                partners: r.partners,
+                luckyColors: r.luckyColors,
+                luckyNumbers: r.luckyNumbers,
+                luckyDirection: r.luckyDirection,
+                fortune: r.fortune,
+                suNghiep: r.suNghiep || '',
+                sucKhoe: r.sucKhoe || '',
+                gioTrait: gioMap[birthTime] || 'Tâm hồn phong phú, dễ kết nối với nhiều kiểu người.',
+                score: 75 + ((canIndex * 7 + chiIndex * 5 + napAmIndex * 3 + day) % 20),
+                cungHoangDao,
+                hopMenh: r.match,
+                duyenScore: 75 + ((canIndex * 7 + chiIndex * 5 + napAmIndex * 3 + day) % 20),
+                lifePathNumber,
+                numType,
+                numMatch,
+                summary: `${canChi} | ${menh} | ${gioMap[birthTime] || 'Tâm hồn phong phú.'}`
+            };
+        }
+
+        /* ═══════════════════════════════════════════════════════
+           TRANG CHÍNH — INIT
+        ═══════════════════════════════════════════════════════ */
+        document.addEventListener('DOMContentLoaded', () => {
+            const ZALO_PHONE = '0896638597';
+
+            // NAV
+            const nav = document.getElementById('main-nav');
+            window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 80));
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const navLinks = document.getElementById('nav-links');
+            menuBtn.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+                document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+            });
+            navLinks.querySelectorAll('a').forEach(l => l.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                document.body.style.overflow = '';
+            }));
+
+            // COUNTERS
+            const counterObserver = new IntersectionObserver(entries => {
+                entries.forEach(e => { if (e.isIntersecting) { const el = e.target, target = parseInt(el.dataset.target); let cur = 0, inc = target / 60; const t = setInterval(() => { cur += inc; if (cur >= target) { el.textContent = target.toLocaleString('vi-VN'); clearInterval(t); } else { el.textContent = Math.floor(cur).toLocaleString('vi-VN'); } }, 25); counterObserver.unobserve(el); } });
+            }, { threshold: 0.5 });
+            document.querySelectorAll('.stat-number').forEach(c => counterObserver.observe(c));
+
+            // FADE IN
+            const fadeEls = document.querySelectorAll('.problem-card,.step-card,.story-card,.pricing-card,.benefit-item');
+            fadeEls.forEach(el => el.classList.add('fade-in'));
+            const fadeObs = new IntersectionObserver(entries => { entries.forEach((e, i) => { if (e.isIntersecting) { setTimeout(() => e.target.classList.add('visible'), i * 100); fadeObs.unobserve(e.target); } }); }, { threshold: 0.15 });
+            fadeEls.forEach(el => fadeObs.observe(el));
+
+            // TOAST
+            window.showToast = function (msg, type = 'success', dur = 4000) {
+                const t = document.getElementById('toast'); t.textContent = msg; t.className = `toast ${type}`; t.style.display = 'block'; setTimeout(() => t.style.display = 'none', dur);
+            };
+
+            // CONFIRM MODAL
+            let pendingFormAction = null;
+            const zaloModal = document.getElementById('zalo-confirm-modal');
+            document.getElementById('btn-zalo-no').addEventListener('click', () => { zaloModal.style.display = 'none'; });
+            document.getElementById('btn-zalo-close').addEventListener('click', () => { zaloModal.style.display = 'none'; });
+            document.getElementById('btn-zalo-yes').addEventListener('click', () => { zaloModal.style.display = 'none'; if (pendingFormAction) pendingFormAction(); });
+            zaloModal.addEventListener('click', (e) => { if (e.target === zaloModal) { zaloModal.style.display = 'none'; pendingFormAction = null; } });
+            document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { zaloModal.style.display = 'none'; pendingFormAction = null; } });
+
+            // ĐO DUYÊN
+            document.getElementById('doduyen-form').addEventListener('submit', e => {
+                e.preventDefault();
+                const name = document.getElementById('dd-name').value.trim(), gender = document.getElementById('dd-gender').value, birthday = document.getElementById('dd-birthday').value, birthTime = document.getElementById('dd-birthtime').value, phone = document.getElementById('dd-phone').value.trim(), loc = document.getElementById('dd-location').value, noteInput = document.getElementById('dd-note').value.trim();
+                const note = noteInput ? `Khu vực: ${loc} - ${noteInput}` : `Khu vực: ${loc}`;
+                if (!name || !gender || !birthday || !phone || !loc) { showToast('Vui lòng điền đầy đủ thông tin bắt buộc!', 'error'); return; }
+                if (!isValidPhone(phone)) { showToast('Số điện thoại không hợp lệ! Vui lòng nhập SĐT 10-11 số.', 'error'); return; }
+                pendingFormAction = async () => {
+                    const btn = document.getElementById('doduyen-submit'); btn.querySelector('.btn-text').style.display = 'none'; btn.querySelector('.btn-loading').style.display = 'inline'; btn.disabled = true;
+                    const tv = analyzeTuVi(birthday, birthTime, gender);
+                    // ✅ Lưu thông tin phân tích tử vi vào sessionStorage (xóa khi close tab)
+                    const tuViData = {
+                        name, gender, birthday, birthTime, phone, location: loc, note: noteInput,
+                        tuVi: tv
+                    };
+                    sessionStorage.setItem('tuViDataFromWeb', JSON.stringify(tuViData));
+                    // ✅ Lưu vào window object để chatbot có thể access
+                    window.lastTuViData = tuViData;
+                    // ✅ V.6: Pre-fill form Đăng Ký để user không phải nhập lại
+                    prefillRegisterForm(tuViData);
+                    await sendToGoogleSheet({
+                        timestamp: new Date().toLocaleString('vi-VN'),
+                        source: 'do-duyen-form',
+                        name,
+                        gender: gender === 'nam' ? 'Nam' : 'Nữ',
+                        birthday,
+                        birthTime: birthTime || 'Không rõ',
+                        phone,
+                        email: '',
+                        note,
+                        referralCode: genReferralCode(phone),
+                        canChi: tv.canChi,
+                        menh: tv.menh,
+                        cungHoangDao: tv.cungHoangDao,
+                        lifePathNumber: tv.lifePathNumber,
+                        numType: tv.numType,
+                        hopMenh: tv.hopMenh,
+                        numMatch: tv.numMatch,
+                        duyenScore: tv.duyenScore,
+                        tuViSummary: tv.summary,
+                        status: 'Khảo sát',
+                        package: 'Đo Duyên Miễn Phí',
+                        core: tv.core,
+                        loveStyle: tv.loveStyle,
+                        weakPoint: tv.weakPoint,
+                        partners: tv.partners,
+                        luckyColors: tv.luckyColors,
+                        luckyNumbers: tv.luckyNumbers,
+                        luckyDirection: tv.luckyDirection,
+                        fortune: tv.fortune,
+                        suNghiep: tv.suNghiep,
+                        sucKhoe: tv.sucKhoe,
+                        gioTrait: tv.gioTrait,
+                        canMeaning: tv.canMeaning,
+                        chiMeaning: tv.chiMeaning
+                    });
+                    await new Promise(r => setTimeout(r, 2000));
+                    const x = gender === 'nam' ? 'Anh' : 'Chị';
+                    document.getElementById('result-title').style.display = 'none';
+                    document.getElementById('result-content').innerHTML = `<div style="text-align:left;font-family:'Be Vietnam Pro',sans-serif;line-height:1.6;color:#1a1a2e;">
+                <div style="background:linear-gradient(135deg,#c0392b,#ee0979,#ff6b8b);color:white;padding:22px 20px 18px;border-radius:14px;margin-bottom:18px;box-shadow:0 4px 20px rgba(238,9,121,0.35);">
+                    <div style="font-size:0.78rem;letter-spacing:2px;text-transform:uppercase;opacity:0.8;margin-bottom:6px;">⭐ LÁ SỐ ĐỊNH MỆNH</div>
+                    <h3 style="margin:0 0 6px;font-size:1.5rem;font-weight:800;">${x} ${name}</h3>
+                    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;">
+                        <span style="background:rgba(255,255,255,0.2);padding:4px 10px;border-radius:20px;font-size:0.85rem;">🌿 ${tv.canChi}</span>
+                        <span style="background:rgba(255,255,255,0.2);padding:4px 10px;border-radius:20px;font-size:0.85rem;">🔥 Mệnh ${tv.menh}</span>
+                        <span style="background:rgba(255,255,255,0.2);padding:4px 10px;border-radius:20px;font-size:0.85rem;">♈ ${tv.cungHoangDao}</span>
+                    </div>
+                </div>
+                <div style="background:#fff;border:1px solid #f0e0f0;border-radius:12px;padding:18px;margin-bottom:14px;">
+                    <h4 style="color:#c0392b;margin:0 0 12px;font-size:1rem;">💎 Bản Mệnh & Cá Tính</h4>
+                    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px;">
+                        <div style="background:#fef9ff;padding:10px 12px;border-radius:8px;border-left:3px solid #9b59b6;"><div style="font-size:0.78rem;color:#9b59b6;font-weight:700;margin-bottom:3px;">THIÊN CAN · ${tv.canStr}</div><div style="font-size:0.88rem;color:#4a4a6a;">${tv.canMeaning}</div></div>
+                        <div style="background:#fff8f0;padding:10px 12px;border-radius:8px;border-left:3px solid #e67e22;"><div style="font-size:0.78rem;color:#e67e22;font-weight:700;margin-bottom:3px;">ĐỊA CHI · ${tv.chiStr}</div><div style="font-size:0.88rem;color:#4a4a6a;">${tv.chiMeaning}</div></div>
+                    </div>
+                    <p style="margin:0 0 8px;font-size:0.92rem;color:#2d2d44;">${tv.core}</p>
+                    <div style="background:#f8f0ff;padding:8px 12px;border-radius:8px;font-size:0.85rem;color:#6b3fa0;">🕐 <strong>Giờ sinh:</strong> ${tv.gioTrait}</div>
+                </div>
+                <div style="background:#fff;border:1px solid #ffd6e0;border-radius:12px;padding:18px;margin-bottom:14px;">
+                    <h4 style="color:#ee0979;margin:0 0 12px;font-size:1rem;">💗 Phong Cách Yêu Đương</h4>
+                    <p style="margin:0 0 10px;font-size:0.91rem;color:#333;">${tv.loveStyle}</p>
+                    <div style="background:#fff5f7;padding:10px 12px;border-radius:8px;border-left:3px solid #f06292;"><div style="font-size:0.8rem;font-weight:700;color:#c2185b;margin-bottom:4px;">⚡ Điểm mù trong tình yêu</div><p style="margin:0;font-size:0.88rem;color:#555;">${tv.weakPoint}</p></div>
+                </div>
+                <div style="background:#fff;border:1px solid #d4edda;border-radius:12px;padding:18px;margin-bottom:14px;">
+                    <h4 style="color:#1e7e34;margin:0 0 12px;font-size:1rem;">🍀 Yếu Tố May Mắn</h4>
+                    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px;text-align:center;">
+                        <div style="background:#f0fff4;padding:12px 8px;border-radius:10px;"><div style="font-size:1.2rem;margin-bottom:4px;">🎨</div><div style="font-size:0.75rem;color:#2f855a;font-weight:700;margin-bottom:2px;">Màu may mắn</div><div style="font-size:0.82rem;">${tv.luckyColors}</div></div>
+                        <div style="background:#fffbf0;padding:12px 8px;border-radius:10px;"><div style="font-size:1.2rem;margin-bottom:4px;">🔢</div><div style="font-size:0.75rem;color:#b7791f;font-weight:700;margin-bottom:2px;">Số may mắn</div><div style="font-size:0.82rem;">${tv.luckyNumbers}</div></div>
+                        <div style="background:#f0f8ff;padding:12px 8px;border-radius:10px;"><div style="font-size:1.2rem;margin-bottom:4px;">🧭</div><div style="font-size:0.75rem;color:#2c5282;font-weight:700;margin-bottom:2px;">Hướng tốt</div><div style="font-size:0.82rem;">${tv.luckyDirection}</div></div>
+                        <div style="background:#fdf2f8;padding:12px 8px;border-radius:10px;"><div style="font-size:1.2rem;margin-bottom:4px;">💞</div><div style="font-size:0.75rem;color:#9d174d;font-weight:700;margin-bottom:2px;">Năm sinh hợp</div><div style="font-size:0.82rem;">${tv.partners}</div></div>
+                    </div>
+                </div>
+                <div style="background:linear-gradient(135deg,#1a1a2e,#16213e);border-radius:14px;padding:24px 20px;text-align:center;box-shadow:0 6px 24px rgba(0,0,0,0.3);">
+                    <div style="font-size:0.8rem;color:rgba(255,255,255,0.5);letter-spacing:2px;text-transform:uppercase;margin-bottom:8px;">Dự báo vận trình</div>
+                    <p style="color:#ffd700;font-size:0.95rem;font-weight:700;margin:0 0 12px;">🌟 ${tv.fortune}</p>
+                </div>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;margin-bottom:14px;">
+                    <div style="background:#fff;border:1px solid #d4edda;border-radius:12px;padding:14px;">
+                        <h4 style="color:#1e7e34;margin:0 0 8px;font-size:0.9rem;">💼 Sự Nghiệp & Tài Lộc</h4>
+                        <p style="margin:0;font-size:0.85rem;color:#444;line-height:1.5;">${tv.suNghiep}</p>
+                    </div>
+                    <div style="background:#fff;border:1px solid #bee5eb;border-radius:12px;padding:14px;">
+                        <h4 style="color:#0c5460;margin:0 0 8px;font-size:0.9rem;">🏥 Sức Khỏe</h4>
+                        <p style="margin:0;font-size:0.85rem;color:#444;line-height:1.5;">${tv.sucKhoe}</p>
+                    </div>
+                </div>
+                <div style="background:linear-gradient(135deg,#1a1a2e,#16213e);border-radius:14px;padding:24px 20px;text-align:center;box-shadow:0 6px 24px rgba(0,0,0,0.3);">
+                    <div style="font-size:0.8rem;color:rgba(255,255,255,0.5);letter-spacing:2px;text-transform:uppercase;margin-bottom:8px;">Bước tiếp theo</div>
+                    <p style="color:white;font-size:1.05rem;font-weight:700;margin:0 0 6px;">Bản phân tích đầy đủ đang chờ ${x} 📩</p>
+                    <p style="color:rgba(255,255,255,0.65);font-size:0.88rem;margin:0 0 16px;">Điểm duyên số · Vận 2026–2027 · Danh sách ứng viên hợp mệnh — miễn phí</p>
+                    <button onclick="openChatbotWithTuVi()" style="display:block;width:100%;background:linear-gradient(135deg,#FF6B8A,#C2185B);color:white;font-size:0.95rem;font-weight:700;padding:13px;border-radius:10px;border:none;cursor:pointer;margin-bottom:10px;">💬 Mở Ngay - Trợ Duyên sẽ giúp bạn</button>
+                    <a href="${DUYEN_APP_URL}" target="_blank" style="display:block;width:100%;background:linear-gradient(135deg,#667eea,#764ba2);color:white;font-size:0.95rem;font-weight:700;padding:13px;border-radius:10px;border:none;cursor:pointer;text-decoration:none;">📱 Mở Ngay Duyên App</a>
+                </div>
+            </div>`;
+                    document.getElementById('doduyen-form').style.display = 'none';
+                    document.getElementById('doduyen-result').style.display = 'block';
+                    document.getElementById('doduyen-result').scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    if (typeof fbq !== 'undefined') fbq('track', 'Lead', { content_name: 'do_duyen_form' });
+                    showToast('🧧 Phân tích tử vi hoàn tất!', 'success', 4000);
+                };
+                document.getElementById('zalo-note').style.display = 'none'; zaloModal.style.display = 'flex';
+            });
+
+            window.resetDoDuyen = function () {
+                document.getElementById('doduyen-form').style.display = 'flex'; document.getElementById('doduyen-result').style.display = 'none'; document.getElementById('doduyen-form').reset();
+                const b = document.getElementById('doduyen-submit'); b.querySelector('.btn-text').style.display = 'inline'; b.querySelector('.btn-loading').style.display = 'none'; b.disabled = false;
+            };
+
+            // REGISTER FORM
+            let pendingRegistrationData = null;
+            const paymentModal = document.getElementById('payment-modal');
+            const packageNames = { 'kham-pha': 'Khám Phá', 'noi-duyen': 'Nối Duyên Combo', 'premium': 'Nối Duyên Premium' };
+            const packagePrices = { 'kham-pha': 95000, 'noi-duyen': 245000, 'premium': 995000 };
+
+            document.getElementById('register-form').addEventListener('submit', e => {
+                e.preventDefault();
+                const name = document.getElementById('reg-name').value.trim(), gender = document.getElementById('reg-gender').value, birthday = document.getElementById('reg-birthday').value, birthTime = document.getElementById('reg-birthtime').value, phone = document.getElementById('reg-phone').value.trim(), email = document.getElementById('reg-email').value.trim(), pkg = document.getElementById('reg-package').value, loc = document.getElementById('reg-location').value, note = document.getElementById('reg-note').value.trim();
+                if (!name || !gender || !birthday || !phone || !pkg || !loc) { showToast('Vui lòng điền đầy đủ thông tin bắt buộc!', 'error'); return; }
+                if (!isValidPhone(phone)) { showToast('Số điện thoại không hợp lệ! Vui lòng nhập SĐT 10-11 số.', 'error'); return; }
+                pendingFormAction = async () => {
+                    const btn = document.getElementById('register-submit');
+                    btn.querySelector('.btn-text').style.display = 'none';
+                    btn.querySelector('.btn-loading').style.display = 'inline';
+                    btn.disabled = true;
+                    const tv = analyzeTuVi(birthday, birthTime, gender);
+                    pendingRegistrationData = {
+                        timestamp: new Date().toLocaleString('vi-VN'),
+                        source: 'register-form',
+                        name,
+                        gender: gender === 'nam' ? 'Nam' : 'Nữ',
+                        birthday,
+                        birthTime: birthTime || 'Không rõ',
+                        phone,
+                        email,
+                        note: `Khu vực: ${loc}${note ? ' - ' + note : ''}`,
+                        referralCode: genReferralCode(phone),
+                        canChi: tv.canChi,
+                        menh: tv.menh,
+                        cungHoangDao: tv.cungHoangDao,
+                        lifePathNumber: tv.lifePathNumber,
+                        numType: tv.numType,
+                        hopMenh: tv.hopMenh,
+                        numMatch: tv.numMatch,
+                        duyenScore: tv.duyenScore,
+                        tuViSummary: tv.summary,
+                        status: 'Chờ Thanh Toán',
+                        package: packageNames[pkg] || pkg,
+                        core: tv.core,
+                        loveStyle: tv.loveStyle,
+                        weakPoint: tv.weakPoint,
+                        partners: tv.partners,
+                        luckyColors: tv.luckyColors,
+                        luckyNumbers: tv.luckyNumbers,
+                        luckyDirection: tv.luckyDirection,
+                        fortune: tv.fortune,
+                        suNghiep: tv.suNghiep,
+                        sucKhoe: tv.sucKhoe,
+                        gioTrait: tv.gioTrait,
+                        canMeaning: tv.canMeaning,
+                        chiMeaning: tv.chiMeaning
+                    };
+                    const price = packagePrices[pkg]; document.getElementById('pay-package-name').textContent = packageNames[pkg]; document.getElementById('pay-amount').textContent = price.toLocaleString('vi-VN');
+                    const payContent = `NOI DUYEN ${phone}`; document.getElementById('pay-content').textContent = payContent;
+                    document.getElementById('vietqr-img').src = `https://img.vietqr.io/image/VCB-0261003491045-compact2.jpg?amount=${price}&addInfo=${encodeURIComponent(payContent)}&accountName=${encodeURIComponent('LE VIET HUNG')}`;
+                    // Reset button trước khi mở payment modal
+                    btn.querySelector('.btn-text').style.display = 'inline';
+                    btn.querySelector('.btn-loading').style.display = 'none';
+                    btn.disabled = false;
+                    paymentModal.style.display = 'flex';
+                };
+                document.getElementById('zalo-note').style.display = 'none'; zaloModal.style.display = 'flex';
+            });
+
+            document.getElementById('cancel-payment-btn').addEventListener('click', () => {
+                paymentModal.style.display = 'none'; pendingRegistrationData = null;
+                const sb = document.getElementById('register-submit');
+                sb.querySelector('.btn-text').style.display = 'inline';
+                sb.querySelector('.btn-loading').style.display = 'none';
+                sb.disabled = false;
+            });
+
+            window.resetRegisterForm = function () {
+                document.getElementById('register-content-form').style.display = 'block';
+                document.getElementById('register-result').style.display = 'none';
+                document.getElementById('register-form').reset();
+                const sb = document.getElementById('register-submit');
+                sb.querySelector('.btn-text').style.display = 'inline';
+                sb.querySelector('.btn-loading').style.display = 'none';
+                sb.querySelector('.btn-text').textContent = '🧧 Đăng Ký Ghép Đôi';
+                sb.disabled = false;
+                sb.style.background = '';
+                const cpb = document.getElementById('confirm-payment-btn');
+                cpb.textContent = '✅ Tôi Đã Chuyển Khoản';
+                cpb.disabled = false;
+            };
+
+            document.getElementById('confirm-payment-btn').addEventListener('click', async () => {
+                if (!pendingRegistrationData) return;
+                const btn = document.getElementById('confirm-payment-btn'); btn.textContent = '⏳ Đang xác nhận...'; btn.disabled = true;
+                pendingRegistrationData.status = 'Đã Thanh Toán Khách Báo';
+                await sendToGoogleSheet(pendingRegistrationData); await new Promise(r => setTimeout(r, 1500));
+
+                const data = pendingRegistrationData;
+                const x = data.gender === 'Nam' ? 'Anh' : 'Chị';
+                // Lưu giá trước khi clear (tránh mất reference sau pendingRegistrationData = null)
+                const trackedPkg = document.getElementById('reg-package').value;
+                const trackedPrice = packagePrices[trackedPkg] || 0;
+
+                paymentModal.style.display = 'none';
+                btn.textContent = '✅ Tôi Đã Chuyển Khoản';
+                btn.disabled = false;
+                pendingRegistrationData = null;
+
+                if (typeof fbq !== 'undefined') fbq('track', 'Purchase', { content_name: data.package, value: trackedPrice, currency: 'VND' });
+
+                document.getElementById('register-content-form').style.display = 'none';
+
+                const resultEl = document.getElementById('register-result');
+                resultEl.innerHTML = `<div style="text-align:left;font-family:'Be Vietnam Pro',sans-serif;line-height:1.6;color:#1a1a2e;">
+            <div style="background:linear-gradient(135deg,#c2185b,#ff6b8a);color:white;padding:24px 20px 20px;border-radius:16px;margin-bottom:20px;box-shadow:0 4px 20px rgba(194,24,91,0.25);position:relative;overflow:hidden;">
+                <div style="position:absolute;right:-20px;bottom:-20px;font-size:8rem;opacity:0.1;pointer-events:none;">💕</div>
+                <div style="font-size:0.75rem;letter-spacing:2px;text-transform:uppercase;opacity:0.9;margin-bottom:6px;font-weight:700;">⭐ ĐĂNG KÝ THÀNH CÔNG</div>
+                <h3 style="margin:0 0 6px;font-size:1.6rem;font-weight:800;color:white;font-family:'Playfair Display',serif;">Cảm ơn ${x} ${data.name}!</h3>
+                <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;">
+                    <span style="background:rgba(255,255,255,0.2);padding:4px 12px;border-radius:20px;font-size:0.82rem;font-weight:600;backdrop-filter:blur(5px);">🌿 ${data.canChi}</span>
+                    <span style="background:rgba(255,255,255,0.2);padding:4px 12px;border-radius:20px;font-size:0.82rem;font-weight:600;backdrop-filter:blur(5px);">🔥 Mệnh ${data.menh}</span>
+                    <span style="background:rgba(255,255,255,0.2);padding:4px 12px;border-radius:20px;font-size:0.82rem;font-weight:600;backdrop-filter:blur(5px);">✨ Gói: ${data.package}</span>
+                </div>
+            </div>
+            
+            <div style="background:white;border:1px solid rgba(255,107,138,0.15);border-radius:16px;padding:22px;margin-bottom:20px;box-shadow:0 8px 32px rgba(183,110,121,0.06);">
+                <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
+                    <div style="font-size:2rem;background:#fff0f2;width:50px;height:50px;display:flex;align-items:center;justify-content:center;border-radius:50%;">⏳</div>
+                    <div>
+                        <h4 style="color:#E89A8E;margin:0;font-size:1.15rem;font-weight:700;">Đang chờ xác nhận thanh toán</h4>
+                        <div style="font-size:0.8rem;color:#777;margin-top:2px;">Admin sẽ xác nhận trong 24 giờ</div>
+                    </div>
+                </div>
+                <p style="margin:0 0 12px;font-size:0.95rem;color:#444;line-height:1.6;">Nối Duyên đã nhận thông tin chuyển khoản gói <strong>${data.package}</strong> của ${x}. Sau khi admin xác nhận, chuyên viên Tử Vi sẽ bắt đầu lập lá số và tìm kiếm ứng viên phù hợp nhất.</p>
+                <div style="background:#fff8f9;border-left:4px solid #ff6b8a;padding:12px 16px;border-radius:0 8px 8px 0;margin:16px 0 0;">
+                    <p style="margin:0;font-size:0.95rem;color:#c2185b;font-weight:600;line-height:1.6;">💬 Chúng tôi sẽ phản hồi và gửi thông tin chi tiết đến ${x} trong vòng 24 giờ qua Trợ Lý Duyên.</p>
+                </div>
+            </div>
+
+            <!-- HÀNH TRÌNH NỐI DUYÊN — 4 GĐ STEPPER -->
+            <div style="background:white;border:1px solid rgba(255,107,138,0.15);border-radius:16px;padding:22px;margin-bottom:20px;box-shadow:0 8px 32px rgba(183,110,121,0.06);">
+                <div style="text-align:center;font-size:1rem;font-weight:700;color:#776B66;margin-bottom:18px;">💫 Hành Trình Nối Duyên</div>
+
+                <div class="nd-step" onclick="this.classList.toggle('expanded')" style="display:flex;align-items:flex-start;gap:12px;cursor:pointer;">
+                    <div style="display:flex;flex-direction:column;align-items:center;flex-shrink:0;">
+                        <div style="width:34px;height:34px;border-radius:50%;background:#E89A8E;display:flex;align-items:center;justify-content:center;font-size:14px;color:#fff;font-weight:700;">📝</div>
+                        <div style="width:2px;height:32px;background:#E0DBD8;"></div>
+                    </div>
+                    <div style="padding-top:6px;flex:1;">
+                        <div style="font-size:0.88rem;font-weight:700;color:#E89A8E;">Đã đăng ký <span style="font-size:0.75rem;font-weight:600;color:#F0C49B;margin-left:4px;">(Chờ xác nhận TT)</span></div>
+                        <div class="nd-step-desc" style="font-size:0.8rem;color:#9A8E89;line-height:1.5;margin-top:6px;padding:8px 10px;background:#FAF7F5;border-radius:8px;border:1px solid #EDE7E4;display:none;">Chúng tôi đã nhận thông tin chuyển khoản. Admin sẽ xác nhận trong vòng 24 giờ và bạn sẽ nhận được thông báo.</div>
+                    </div>
+                    <div style="padding-top:9px;font-size:10px;color:#9A8E89;flex-shrink:0;">▼</div>
+                </div>
+
+                <div class="nd-step" onclick="this.classList.toggle('expanded')" style="display:flex;align-items:flex-start;gap:12px;cursor:pointer;">
+                    <div style="display:flex;flex-direction:column;align-items:center;flex-shrink:0;">
+                        <div style="width:34px;height:34px;border-radius:50%;background:#D1CCC9;display:flex;align-items:center;justify-content:center;font-size:14px;color:#fff;font-weight:700;">🔍</div>
+                        <div style="width:2px;height:32px;background:#E0DBD8;"></div>
+                    </div>
+                    <div style="padding-top:6px;flex:1;">
+                        <div style="font-size:0.88rem;font-weight:500;color:#9A8E89;">Đang sàng lọc hồ sơ</div>
+                        <div class="nd-step-desc" style="font-size:0.8rem;color:#9A8E89;line-height:1.5;margin-top:6px;padding:8px 10px;background:#FAF7F5;border-radius:8px;border:1px solid #EDE7E4;display:none;">Chuyên viên Tử Vi phân tích lá số và so khớp hồ sơ để tìm ứng viên có độ tương hợp cao nhất (>85%).</div>
+                    </div>
+                    <div style="padding-top:9px;font-size:10px;color:#9A8E89;flex-shrink:0;">▼</div>
+                </div>
+
+                <div class="nd-step" onclick="this.classList.toggle('expanded')" style="display:flex;align-items:flex-start;gap:12px;cursor:pointer;">
+                    <div style="display:flex;flex-direction:column;align-items:center;flex-shrink:0;">
+                        <div style="width:34px;height:34px;border-radius:50%;background:#D1CCC9;display:flex;align-items:center;justify-content:center;font-size:14px;color:#fff;font-weight:700;">💕</div>
+                        <div style="width:2px;height:32px;background:#E0DBD8;"></div>
+                    </div>
+                    <div style="padding-top:6px;flex:1;">
+                        <div style="font-size:0.88rem;font-weight:500;color:#9A8E89;">Tìm thấy match</div>
+                        <div class="nd-step-desc" style="font-size:0.8rem;color:#9A8E89;line-height:1.5;margin-top:6px;padding:8px 10px;background:#FAF7F5;border-radius:8px;border:1px solid #EDE7E4;display:none;">Khi tìm được ứng viên phù hợp, bạn sẽ nhận thông báo để xem hồ sơ và quyết định.</div>
+                    </div>
+                    <div style="padding-top:9px;font-size:10px;color:#9A8E89;flex-shrink:0;">▼</div>
+                </div>
+
+                <div class="nd-step" onclick="this.classList.toggle('expanded')" style="display:flex;align-items:flex-start;gap:12px;cursor:pointer;">
+                    <div style="display:flex;flex-direction:column;align-items:center;flex-shrink:0;">
+                        <div style="width:34px;height:34px;border-radius:50%;background:#D1CCC9;display:flex;align-items:center;justify-content:center;font-size:14px;color:#fff;font-weight:700;">📅</div>
+                    </div>
+                    <div style="padding-top:6px;flex:1;">
+                        <div style="font-size:0.88rem;font-weight:500;color:#9A8E89;">Đã chốt lịch hẹn</div>
+                        <div class="nd-step-desc" style="font-size:0.8rem;color:#9A8E89;line-height:1.5;margin-top:6px;padding:8px 10px;background:#FAF7F5;border-radius:8px;border:1px solid #EDE7E4;display:none;">Buổi hẹn hò sẽ được sắp xếp tại quán cà phê đối tác, bàn riêng với nến và hoa tươi.</div>
+                    </div>
+                    <div style="padding-top:9px;font-size:10px;color:#9A8E89;flex-shrink:0;">▼</div>
+                </div>
+            </div>
+            <style>.nd-step.expanded .nd-step-desc{display:block!important}.nd-step.expanded>div:last-child{transform:rotate(180deg)}</style>
+            
+            <div style="background:linear-gradient(135deg,#1c0d15,#2d1520);border-radius:16px;padding:24px 20px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,0.25);border:1px solid rgba(255,107,138,0.15);">
+                <div style="font-size:0.8rem;color:rgba(255,255,255,0.45);letter-spacing:2px;text-transform:uppercase;margin-bottom:8px;font-weight:700;">Kích Hoạt Nhanh</div>
+                <p style="color:white;font-size:1.15rem;font-weight:700;margin:0 0 8px;font-family:'Playfair Display',serif;">Kích Hoạt Duyên App 📱</p>
+                <p style="color:rgba(255,255,255,0.65);font-size:0.88rem;margin:0 0 22px;line-height:1.5;">${x} vui lòng nhấp nút dưới đây để kết nối với Duyên App và kích hoạt hồ sơ.</p>
+                <button onclick="openDuyenApp()" style="display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,#FF6B8A,#C2185B);color:white;font-size:1rem;font-weight:700;padding:14px 28px;border-radius:12px;border:none;cursor:pointer;box-shadow:0 4px 15px rgba(255,107,138,0.3);width:100%;box-sizing:border-box;transition:transform 0.2s;">
+                    <span>📱 Mở Duyên App — Kích hoạt dịch vụ</span>
+                </button>
+            </div>
+            
+            <div style="text-align:center;margin-top:24px;">
+                <button onclick="openDuyenApp()" style="color:#b76e79;border:1px solid rgba(183,110,121,0.3);background:rgba(255,255,255,0.5);padding:10px 20px;border-radius:30px;font-size:0.88rem;font-weight:600;cursor:pointer;transition:all 0.2s;">🔄 Đăng ký cho người khác</button>
+            </div>
+        </div>`;
+
+                resultEl.style.display = 'block';
+                resultEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+                showToast('🧧 Đăng ký & Thanh toán thành công!', 'success', 6000);
+            });
+
+            // FLOATING CTA
+            // Floating CTA replaced by chatbot trigger
+
+            // PARTICLES
+            const canvas = document.getElementById('thread-particles');
+            if (canvas) { for (let i = 0; i < 20; i++) { const p = document.createElement('div'); p.style.cssText = `position:absolute;width:${Math.random() * 4 + 2}px;height:${Math.random() * 4 + 2}px;background:rgba(255,107,138,${Math.random() * 0.5 + 0.2});border-radius:50%;top:${Math.random() * 100}%;left:${Math.random() * 100}%;animation:float ${Math.random() * 4 + 3}s ease-in-out infinite;animation-delay:${Math.random() * 2}s;pointer-events:none;`; canvas.appendChild(p); } }
+
+            // SMOOTH SCROLL — chỉ áp dụng cho page-main
+            document.getElementById('page-main').querySelectorAll('a[href^="#"]').forEach(a => { a.addEventListener('click', function (e) { e.preventDefault(); const t = document.querySelector(this.getAttribute('href')); if (t) { window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth' }); } }); });
+        });
+
+        /* Duyên Card đã được thay bằng Duyên App (duyenapp-claude.html) */
+
+
+
+    /* ═══════════════════════════════════════════════════════
+    /* ═══════════════════════════════════════════════════════
+       TRỢ LÝ DUYÊN — AI CHATBOT ENGINE (Anthropic API)
+    ═══════════════════════════════════════════════════════ */
+    const chatbotState = {
+        step: 0, // 0=closed, 1=welcome, 2=name, 3=gender, 4=birthday, 5=birthtime, 6=phone, 10=ready
+        name: '', gender: '', birthday: '', birthTime: '', phone: '',
+        package: '', duyenCoin: 0, open: false,
+        tuViData: null,
+        isProcessing: false,
+        askedTopics: new Set()
+    };
+
+    // ─── Danh sách tất cả chủ đề Q&A ───
+    const CHAT_TOPICS = [
+        { key: 'hop-ai',     text: '💗 Hợp với ai?',              msg: 'Lá số hợp với ai?' },
+        { key: 'lan-dan',    text: '💔 Sao tình duyên lận đận?',  msg: 'Tại sao đường tình lận đận?' },
+        { key: 'dao-hoa',    text: '🌸 Khi nào gặp định mệnh?',   msg: 'Khi nào hạn đào hoa tới?' },
+        { key: 'phong-cach', text: '💑 Phong cách yêu của mình?', msg: 'Phong cách yêu và điểm mù?' },
+        { key: 'so-yeu',     text: '😨 Sợ yêu, phải làm sao?',   msg: 'Mình sợ yêu sợ bị tổn thương' },
+        { key: 'tu-tin',     text: '✨ Làm sao tự tin hơn?',      msg: 'Làm sao tự tin thu hút người khác?' },
+        { key: 'gap-moi',    text: '🌺 Chuẩn bị gặp người mới?', msg: 'Làm quen và gặp người mới thế nào?' },
+        { key: 'ket-hon',    text: '💍 Bao lâu thì kết hôn?',     msg: 'Bao lâu thì mình kết hôn?' },
+        { key: 'mau-man',    text: '🎨 Màu may mắn?',             msg: 'Màu may mắn của mình?' },
+        { key: 'than-so',    text: '🔢 Thần số học?',             msg: 'Số chủ đạo và số may mắn?' },
+        { key: 'huong-tot',  text: '🧭 Hướng xuất hành tốt?',    msg: 'Hướng tốt cho mình là gì?' },
+        { key: 'cung-hd',    text: '♈ Cung hoàng đạo?',          msg: 'Cung hoàng đạo của mình là gì?' },
+        { key: 'tam-hop',    text: '⭕ Tam hợp / Lục hợp?',       msg: 'Tam hợp lục hợp của mình?' },
+        { key: 'su-nghiep',  text: '💼 Sự nghiệp & tài lộc?',    msg: 'Sự nghiệp và tài lộc của mình?' },
+        { key: 'suc-khoe',   text: '🏥 Sức khỏe?',               msg: 'Sức khỏe của mệnh mình?' },
+        { key: 'tin-tuvi',   text: '🔮 Tử vi có chính xác?',      msg: 'Tử vi có chính xác không?' },
+        { key: 'nuoc-ngoai', text: '🌏 Duyên người nước ngoài?',  msg: 'Mình có duyên với người nước ngoài không?' },
+        { key: 'dich-vu',    text: '🧧 Nối Duyên có gì?',         msg: 'Nối Duyên có dịch vụ gì?' },
+    ];
+
+    // Hiển thị gợi ý chủ đề chưa hỏi, dạng 2 cột
+    // Gọi trực tiếp — timing do onDone callback của botSay xử lý
+    function showTopicSuggestions(skipKey) {
+        if (skipKey) chatbotState.askedTopics.add(skipKey);
+        const remaining = CHAT_TOPICS.filter(t => !chatbotState.askedTopics.has(t.key));
+        if (remaining.length === 0) {
+            botSay('🌸 Bạn đã khám phá rất nhiều chủ đề rồi! Muốn mình tư vấn gói dịch vụ phù hợp không?', [
+                { text: '📋 Xem gói dịch vụ', action: () => showPackages() }
+            ]);
+            return;
+        }
+        const x = chatbotState.gender === 'nam' ? 'Anh' : 'Chị';
+        const m = getChatMessages();
+        const wrap = document.createElement('div');
+        wrap.className = 'chat-bubble bot';
+        wrap.innerHTML = `<div style="font-size:0.82rem;color:#888;margin-bottom:8px;">${x} muốn khám phá thêm chủ đề nào?</div>`;
+        const grid = document.createElement('div');
+        grid.style.cssText = 'display:grid;grid-template-columns:1fr 1fr;gap:6px;';
+        remaining.forEach(t => {
+            const btn = document.createElement('button');
+            btn.className = 'chat-option-btn';
+            btn.style.cssText = 'font-size:0.78rem;padding:6px 8px;text-align:left;';
+            btn.textContent = t.text;
+            btn.addEventListener('click', () => {
+                wrap.querySelectorAll('.chat-option-btn').forEach(b => b.disabled = true);
+                userSay(t.text);
+                setTimeout(() => fallbackResponse(t.msg, t.key), 300);
+            });
+            grid.appendChild(btn);
+        });
+        wrap.appendChild(grid);
+        m.appendChild(wrap); scrollChat();
+    }
+
+    function openChatbotWithTuVi() {
+        // Mở chatbot Trợ Lý Duyên (nếu chưa mở)
+        if (!chatbotState.open) {
+            toggleChatbot();
+        }
+    }
+
+    function toggleChatbot() {
+        const container = document.getElementById('chatbot-container');
+        const triggerWrap = document.querySelector('.chatbot-trigger-wrap');
+        if (!container) return;
+        chatbotState.open = !chatbotState.open;
+        container.classList.toggle('open', chatbotState.open);
+        if (triggerWrap) triggerWrap.classList.toggle('hidden', chatbotState.open);
+
+        if (chatbotState.open && chatbotState.step === 0) {
+            // Step 1: Chào bạn
+            chatbotState.step = 1;
+            setTimeout(() => botSay('Chào bạn! 🔮'), 400);
+
+            // Step 2: Giới thiệu (NO options, NO callback)
+            setTimeout(() => {
+                botSay('Mình là <b>Trợ Lý Duyên</b> — chuyên gia Tử Vi & Phong Thủy tình duyên của hệ sinh thái <b>Nối Duyên</b>.<br><br>Mình có thể giúp bạn:<br>• Phân tích lá số bản mệnh & tình duyên<br>• Giải đáp vì sao đường tình lận đận<br>• Xem khi nào hạn đào hoa đến<br>• Tư vấn dịch vụ ghép đôi Nối Duyên', null, false, null);
+            }, 1000);
+
+            // Step 11: Hỏi "Bạn đã điền form chưa?"
+            setTimeout(() => {
+                chatbotState.step = 11;
+                setChatInput(false, '');
+                botSay('Bạn đã điền form đăng ký trên noiduyen.vn chưa?', null, false, () => {
+                    // Sau khi hiển thị câu hỏi, thêm 2 nút
+                    const m = getChatMessages();
+                    const lastBubble = m.lastElementChild;
+                    if (lastBubble && !lastBubble.querySelector('.chat-options')) {
+                        const optDiv = document.createElement('div');
+                        optDiv.className = 'chat-options';
+
+                        const btnYes = document.createElement('button');
+                        btnYes.className = 'chat-option-btn';
+                        btnYes.textContent = '✅ Có rồi';
+                        btnYes.addEventListener('click', () => {
+                            optDiv.querySelectorAll('.chat-option-btn').forEach(b => b.disabled = true);
+                            userSay('✅ Có rồi');
+                            setTimeout(() => handleFormStatusQuestion('yes'), 300);
+                        });
+                        optDiv.appendChild(btnYes);
+
+                        const btnNo = document.createElement('button');
+                        btnNo.className = 'chat-option-btn';
+                        btnNo.textContent = '❌ Chưa';
+                        btnNo.addEventListener('click', () => {
+                            optDiv.querySelectorAll('.chat-option-btn').forEach(b => b.disabled = true);
+                            userSay('❌ Chưa');
+                            setTimeout(() => handleFormStatusQuestion('no'), 300);
+                        });
+                        optDiv.appendChild(btnNo);
+
+                        lastBubble.appendChild(optDiv);
+                        scrollChat();
+                    }
+                });
+            }, 2800);
+        }
+    }
+
+    // ✅ Xử lý "Có rồi" hoặc "Chưa"
+    function handleFormStatusQuestion(status) {
+        if (status === 'yes') {
+            // Nếu đã điền form: Hỏi SĐT để lấy info
+            chatbotState.step = 12;
+            botSay('Tuyệt! Cho mình xin <b>SĐT đã đăng ký của bạn</b>.');
+            setChatInput(true, 'Nhập SĐT (0xxx xxxxxx)...');
+        } else {
+            // Nếu chưa điền: Bắt đầu từ step 2
+            chatbotState.step = 2;
+            botSay('Không sao! Cho mình xin thông tin nhé.');
+            setTimeout(() => {
+                botSay('Bạn tên gì? 🌸');
+                setChatInput(true, 'Nhập họ tên...');
+            }, 300);
+        }
+    }
+
+    function closeChatbot() {
+        chatbotState.open = false;
+        document.getElementById('chatbot-container').classList.remove('open');
+        const wrap = document.querySelector('.chatbot-trigger-wrap');
+        if (wrap) wrap.classList.remove('hidden');
+    }
+
+    function getChatMessages() { return document.getElementById('chatbot-messages'); }
+    function scrollChat() { const m = getChatMessages(); setTimeout(() => m.scrollTop = m.scrollHeight, 60); }
+
+    // Bật/tắt ô nhập + đổi placeholder
+    function setChatInput(enabled, placeholder) {
+        const inp = document.getElementById('chatbot-input');
+        const btn = document.querySelector('.chatbot-send-btn');
+        inp.disabled = !enabled;
+        inp.placeholder = placeholder || (enabled ? 'Nhập tin nhắn...' : 'Chọn một lựa chọn bên trên...');
+        if (btn) btn.disabled = !enabled;
+    }
+
+    function showTyping() {
+        hideTyping();
+        const m = getChatMessages();
+        const t = document.createElement('div');
+        t.className = 'typing-indicator'; t.id = 'typing';
+        t.innerHTML = '<span></span><span></span><span></span>';
+        m.appendChild(t); scrollChat();
+    }
+    function hideTyping() { const t = document.getElementById('typing'); if (t) t.remove(); }
+
+    function botSay(html, options, noTyping, onDone) {
+        if (!noTyping) showTyping();
+        const delay = noTyping ? 100 : Math.min(600 + html.length * 5, 1800);
+        setTimeout(() => {
+            hideTyping();
+            const m = getChatMessages();
+            const bubble = document.createElement('div');
+            bubble.className = 'chat-bubble bot';
+            bubble.innerHTML = html;
+            if (options && options.length) {
+                const optDiv = document.createElement('div');
+                optDiv.className = 'chat-options';
+                options.forEach(opt => {
+                    const btn = document.createElement('button');
+                    btn.className = 'chat-option-btn';
+                    btn.innerHTML = opt.text;
+                    btn.addEventListener('click', () => {
+                        optDiv.querySelectorAll('.chat-option-btn').forEach(b => b.disabled = true);
+                        userSay(opt.text.replace(/<[^>]*>/g, ''));
+                        setTimeout(() => opt.action(), 300);
+                    });
+                    optDiv.appendChild(btn);
+                });
+                bubble.appendChild(optDiv);
+            }
+            m.appendChild(bubble); scrollChat();
+            if (onDone) setTimeout(onDone, 250); // chờ 250ms sau khi bubble xuất hiện
+        }, delay);
+    }
+
+    function userSay(text) {
+        const m = getChatMessages();
+        const bubble = document.createElement('div');
+        bubble.className = 'chat-bubble user';
+        bubble.textContent = text;
+        m.appendChild(bubble); scrollChat();
+    }
+
+    function botSayRaw(html) {
+        hideTyping();
+        const m = getChatMessages();
+        const bubble = document.createElement('div');
+        bubble.className = 'chat-bubble bot';
+        bubble.innerHTML = html;
+        m.appendChild(bubble); scrollChat();
+    }
+
+    // ─── Structured onboarding flow ───
+    function handleChatInput() {
+        const input = document.getElementById('chatbot-input');
+        const val = input.value.trim();
+        if (!val || chatbotState.isProcessing) return;
+        input.value = '';
+        userSay(val);
+
+        switch (chatbotState.step) {
+            case 12: // SĐT từ flow "Có rồi" (đã điền form)
+                const cleaned12 = val.replace(/[\s\-\.]/g, '');
+                if (/^0\d{9,10}$/.test(cleaned12)) {
+                    chatbotState.phone = cleaned12;
+                    chatbotState.isProcessing = true;
+                    setChatInput(false, '');
+                    botSay('⏳ Mình đang tìm thông tin của bạn...');
+                    // Query Sheet bằng fetch (hoạt động trên cả mobile)
+                    setTimeout(() => {
+                        querySheetUserInfo(cleaned12);
+                    }, 500);
+                    // Timeout nếu không nhận được response
+                    setTimeout(() => {
+                        if (chatbotState.isProcessing) {
+                            botSay('❌ Lỗi kết nối. Vui lòng nhập lại SĐT!');
+                            setChatInput(true, 'Nhập SĐT...');
+                            chatbotState.isProcessing = false;
+                        }
+                    }, 8000);
+                } else {
+                    botSay('❌ SĐT chưa đúng. Nhập 10–11 số (bắt đầu bằng 0) nhé!');
+                }
+                break;
+            case 2: // Tên
+                chatbotState.name = val;
+                chatbotState.step = 3;
+                setChatInput(false, 'Chọn một lựa chọn bên trên...');
+                setTimeout(() => botSay(`Rất vui gặp <b>${val}</b>! 😊 Bạn là?`, [
+                    { text: '👨 Nam', action: () => { chatbotState.gender = 'nam'; onGenderDone(); } },
+                    { text: '👩 Nữ', action: () => { chatbotState.gender = 'nu'; onGenderDone(); } }
+                ]), 300);
+                break;
+            case 3: // Giới tính — hỗ trợ gõ text thay vì chỉ click button
+                const gv = val.toLowerCase().trim();
+                if (/^(nam|boy|anh|male|m)$/.test(gv)) {
+                    chatbotState.gender = 'nam'; onGenderDone();
+                } else if (/^(nữ|nu|girl|chị|female|f)$/.test(gv)) {
+                    chatbotState.gender = 'nu'; onGenderDone();
+                } else {
+                    botSay('Bạn chọn giúp mình nhé: 👨 <b>Nam</b> hay 👩 <b>Nữ</b>?', [
+                        { text: '👨 Nam', action: () => { chatbotState.gender = 'nam'; onGenderDone(); } },
+                        { text: '👩 Nữ', action: () => { chatbotState.gender = 'nu'; onGenderDone(); } }
+                    ]);
+                }
+                break;
+            case 4: // Ngày sinh
+                const bd = parseBirthday(val);
+                if (bd) {
+                    chatbotState.birthday = bd;
+                    chatbotState.step = 5;
+                    setChatInput(false, 'Chọn một lựa chọn bên trên...');
+                    setTimeout(() => askBirthTime(), 300);
+                } else {
+                    botSay('Mình chưa hiểu rõ. Nhập theo <b>DD/MM/YYYY</b> nhé (VD: 15/08/1995)');
+                }
+                break;
+            case 6: // SĐT
+                const cleaned = val.replace(/[\s\-\.]/g, '');
+                if (/^0\d{9,10}$/.test(cleaned)) {
+                    chatbotState.phone = cleaned;
+                    onPhoneDone();
+                } else {
+                    botSay('SĐT chưa đúng. Nhập 10–11 số (bắt đầu bằng 0) nhé!');
+                }
+                break;
+            case 10: // Hội thoại tự do
+                sendToAI(val);
+                break;
+            default:
+                if (chatbotState.step < 10) {
+                    botSay('Cho mình biết thông tin từng bước để phân tích chính xác nhé! 🌸');
+                }
+        }
+    }
+
+    function parseBirthday(val) {
+        let iso = null;
+        if (/^\d{1,2}[\/\-\.]\d{1,2}[\/\-\.]\d{4}$/.test(val)) {
+            const p = val.split(/[\/\-\.]/);
+            iso = `${p[2]}-${p[1].padStart(2,'0')}-${p[0].padStart(2,'0')}`;
+        } else if (/^\d{4}[\/\-\.]\d{1,2}[\/\-\.]\d{1,2}$/.test(val)) {
+            iso = val.replace(/[\/\.]/g, '-');
+        }
+        if (!iso) return null;
+        // Validate ngày thực sự tồn tại và trong khoảng hợp lý (1920–2010)
+        const d = new Date(iso);
+        if (isNaN(d.getTime())) return null;
+        const y = d.getFullYear(), m = d.getMonth() + 1, day = d.getDate();
+        const [iy, im, id] = iso.split('-').map(Number);
+        if (m !== im || day !== id) return null; // Tránh JS tự sửa ngày (VD: 32/01 → 01/02)
+        if (y < 1920 || y > 2010) return null;
+        return iso;
+    }
+
+    function onGenderDone() {
+        chatbotState.step = 4;
+        setChatInput(true, 'DD/MM/YYYY');
+        botSay('📅 <b>Ngày tháng năm sinh</b> (dương lịch) của bạn là gì?<br><i>VD: 15/08/1995</i>');
+    }
+
+    function askBirthTime() {
+        botSay('⏰ Bạn có biết <b>giờ sinh</b> không? Giờ sinh giúp mình xác định cung mệnh chính xác hơn rất nhiều.', [
+            { text: 'Tý (23h–1h)',   action: () => setBirthTime('ty') },
+            { text: 'Sửu (1h–3h)',   action: () => setBirthTime('suu') },
+            { text: 'Dần (3h–5h)',   action: () => setBirthTime('dan') },
+            { text: 'Mão (5h–7h)',   action: () => setBirthTime('mao') },
+            { text: 'Thìn (7h–9h)',  action: () => setBirthTime('thin') },
+            { text: 'Tỵ (9h–11h)',   action: () => setBirthTime('ti') },
+            { text: 'Ngọ (11h–13h)', action: () => setBirthTime('ngo') },
+            { text: 'Mùi (13h–15h)', action: () => setBirthTime('mui') },
+            { text: 'Thân (15h–17h)',action: () => setBirthTime('than') },
+            { text: 'Dậu (17h–19h)', action: () => setBirthTime('dau') },
+            { text: 'Tuất (19h–21h)',action: () => setBirthTime('tuat') },
+            { text: 'Hợi (21h–23h)', action: () => setBirthTime('hoi') },
+            { text: '❓ Không rõ giờ sinh', action: () => setBirthTime('') }
+        ]);
+    }
+
+    function setBirthTime(val) {
+        chatbotState.birthTime = val;
+        chatbotState.step = 6;
+        setChatInput(true, 'Số điện thoại...');
+        botSay('📱 Cuối cùng, cho mình <b>số điện thoại</b> để gửi kết quả chi tiết và hỗ trợ riêng nhé!');
+    }
+
+    function onPhoneDone() {
+        chatbotState.step = 10;
+        setChatInput(true, 'Hỏi Trợ Lý Duyên bất cứ điều gì...');
+
+        // Run tử vi analysis
+        const tv = analyzeTuVi(chatbotState.birthday, chatbotState.birthTime, chatbotState.gender);
+        chatbotState.tuViData = tv;
+
+        // Send lead to Google Sheet
+        sendToGoogleSheet({
+            timestamp: new Date().toLocaleString('vi-VN'),
+            source: 'chatbot-tro-ly-duyen',
+            name: chatbotState.name,
+            gender: chatbotState.gender === 'nam' ? 'Nam' : 'Nữ',
+            birthday: chatbotState.birthday,
+            birthTime: chatbotState.birthTime || 'Không rõ',
+            phone: chatbotState.phone,
+            email: '',
+            note: 'Từ Trợ Lý Duyên AI Chatbot',
+            referralCode: genReferralCode(chatbotState.phone),
+            canChi: tv.canChi, menh: tv.menh,
+            cungHoangDao: tv.cungHoangDao,
+            lifePathNumber: tv.lifePathNumber,
+            numType: tv.numType,
+            hopMenh: tv.hopMenh,
+            numMatch: tv.numMatch,
+            duyenScore: tv.duyenScore,
+            tuViSummary: tv.summary,
+            status: 'Chatbot Lead',
+            package: 'Đo Duyên Miễn Phí (AI Chatbot)',
+            core: tv.core, loveStyle: tv.loveStyle,
+            weakPoint: tv.weakPoint, partners: tv.partners,
+            luckyColors: tv.luckyColors, luckyNumbers: tv.luckyNumbers,
+            luckyDirection: tv.luckyDirection, fortune: tv.fortune,
+            suNghiep: tv.suNghiep, sucKhoe: tv.sucKhoe,
+            gioTrait: tv.gioTrait,
+            canMeaning: tv.canMeaning, chiMeaning: tv.chiMeaning
+        });
+        if (typeof fbq !== 'undefined') fbq('track', 'Lead', { content_name: 'chatbot_ai_scan' });
+
+        // Show teaser analysis
+        botSay('⏳ <b>Đang quét lá số Tử Vi...</b><br><i>Thiên Can · Địa Chi · Ngũ Hành · Nạp Âm · Cung Hoàng Đạo...</i>');
+
+        const x = chatbotState.gender === 'nam' ? 'Anh' : 'Chị';
+
+        setTimeout(() => {
+            botSayRaw(`<div style="background:linear-gradient(135deg,#c2185b,#ff6b8a);color:white;padding:16px;border-radius:14px;margin:-2px -6px;">
+                <div style="font-size:0.72rem;letter-spacing:2px;text-transform:uppercase;opacity:0.8;margin-bottom:4px;">⭐ LÁ SỐ CỦA ${x.toUpperCase()}</div>
+                <div style="font-size:1.2rem;font-weight:800;margin-bottom:8px;">${chatbotState.name}</div>
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                    <span style="background:rgba(255,255,255,0.2);padding:3px 10px;border-radius:16px;font-size:0.82rem;">🌿 ${tv.canChi}</span>
+                    <span style="background:rgba(255,255,255,0.2);padding:3px 10px;border-radius:16px;font-size:0.82rem;">🔥 Mệnh ${tv.menh}</span>
+                    <span style="background:rgba(255,255,255,0.2);padding:3px 10px;border-radius:16px;font-size:0.82rem;">♈ ${tv.cungHoangDao}</span>
+                    <span style="background:rgba(255,255,255,0.2);padding:3px 10px;border-radius:16px;font-size:0.82rem;">🔢 Số ${tv.lifePathNumber} — ${tv.numType}</span>
+                </div>
+            </div>`);
+        }, 2200);
+
+        setTimeout(() => {
+            botSay(`💎 <b>Bản mệnh:</b> ${tv.core.substring(0, 120)}...`);
+        }, 3500);
+
+        setTimeout(() => {
+            botSay(`⚡ Lá số của ${x.toLowerCase()} đang có tín hiệu <b>dịch chuyển lớn ở cung Phu Thê</b>. Mình nhận thấy một <b>xung khắc nhẹ</b> cần được giải mã chi tiết...<br><br>🔥 <i>${tv.fortune.substring(0, 120)}...</i>`);
+        }, 5000);
+
+        setTimeout(() => {
+            botSay(`${x} có thể hỏi mình bất cứ điều gì về tử vi, tình duyên, phong thủy. Chọn chủ đề ${x.toLowerCase()} muốn khám phá:`, null, false, () => showTopicSuggestions(null));
+        }, 7000);
+    }
+
+    // ─── Route tin nhắn user → rule-based response ───
+    function sendToAI(userMessage, topicKey) {
+        fallbackResponse(userMessage, topicKey);
+    }
+
+    function fallbackResponse(msg, topicKey) {
+        const tv = chatbotState.tuViData;
+        const x = chatbotState.gender === 'nam' ? 'Anh' : 'Chị';
+        const xLow = x.toLowerCase();
+
+        // ── Tình duyên hợp ai / bản mệnh ──
+        if (/hợp.*ai|bản mệnh|hợp mệnh|hợp với ai|ghép đôi với/i.test(msg)) {
+            const k = topicKey || 'hop-ai';
+            botSay(`🔮 Với mệnh <b>${tv.menh}</b> — ${tv.match}<br><br>📅 Năm sinh lý tưởng: <b>${tv.partners}</b><br>⭕ Tam Hợp / Lục Hợp: <b>${tv.numMatch}</b>`, null, false, () => showTopicSuggestions(k));
+
+        // ── Tình duyên lận đận / thất tình ──
+        } else if (/lận đận|đổ vỡ|thất tình|chia tay|cô đơn|sao không có người yêu|tại sao ế/i.test(msg)) {
+            const k = topicKey || 'lan-dan';
+            botSay(`💗 Lá số ${xLow} cho thấy: <b>${tv.weakPoint}</b><br><br>Nhưng đừng lo — <b>${tv.fortune}</b><br><br>Đây chính là lý do Nối Duyên dùng Tử Vi để ghép đôi, không quẹt random! 🧧`, null, false, () => showTopicSuggestions(k));
+
+        // ── Đào hoa / định mệnh / khi nào ──
+        } else if (/đào hoa|định mệnh|khi nào|bao giờ|vận tình duyên|hạn tình/i.test(msg)) {
+            const k = topicKey || 'dao-hoa';
+            botSay(`🌸 <b>${tv.fortune}</b><br><br>🕐 ${tv.gioTrait}`, null, false, () => showTopicSuggestions(k));
+
+        // ── Màu may mắn ──
+        } else if (/màu may mắn|màu hợp|màu nào|màu tốt/i.test(msg)) {
+            const k = topicKey || 'mau-man';
+            botSay(`🎨 Màu may mắn của ${xLow} (Mệnh <b>${tv.menh}</b>):<br><br><b>${tv.luckyColors}</b><br><br>Mặc những màu này khi đi hẹn hò sẽ tăng vượng khí tình duyên đáng kể!`, null, false, () => showTopicSuggestions(k));
+
+        // ── Thần số học ──
+        } else if (/số may mắn|số chủ đạo|thần số|numerology|số.*hợp/i.test(msg)) {
+            const k = topicKey || 'than-so';
+            botSay(`🔢 <b>Thần Số Học</b> của ${xLow}:<br><br>Số chủ đạo: <b>${tv.lifePathNumber} — ${tv.numType}</b><br>Số may mắn: <b>${tv.luckyNumbers}</b><br><br>${tv.numType} thường có trực giác tình cảm rất nhạy bén, dễ nhận ra người phù hợp ngay lần đầu gặp.`, null, false, () => showTopicSuggestions(k));
+
+        // ── Hướng xuất hành ──
+        } else if (/hướng tốt|hướng may mắn|hướng.*xuất hành|phong thủy.*hướng/i.test(msg)) {
+            const k = topicKey || 'huong-tot';
+            botSay(`🧭 Hướng tốt nhất cho ${xLow} (Mệnh <b>${tv.menh}</b>): <b>${tv.luckyDirection}</b><br><br>Khi đi hẹn hò, chọn quán nằm về hướng này sẽ hỗ trợ vượng khí tình duyên và tài lộc!`, null, false, () => showTopicSuggestions(k));
+
+        // ── Sự nghiệp / tài lộc ──
+        } else if (/sự nghiệp|công việc|nghề nghiệp|tài lộc|làm giàu|kinh doanh|tiền bạc/i.test(msg)) {
+            const k = topicKey || 'su-nghiep';
+            botSay(`💼 <b>Sự nghiệp & Tài lộc</b> — Mệnh ${tv.menh}:<br><br>${tv.suNghiep}`, null, false, () => showTopicSuggestions(k));
+
+        // ── Sức khỏe ──
+        } else if (/sức khỏe|bệnh|đau|cơ thể|thể chất|sức lực/i.test(msg)) {
+            const k = topicKey || 'suc-khoe';
+            botSay(`🏥 <b>Sức khỏe</b> — Mệnh ${tv.menh}:<br><br>${tv.sucKhoe}`, null, false, () => showTopicSuggestions(k));
+
+        // ── Cung hoàng đạo ──
+        } else if (/cung hoàng đạo|cung gì|12 cung|zodiac|star sign/i.test(msg)) {
+            const k = topicKey || 'cung-hd';
+            botSay(`♈ Cung Hoàng Đạo của ${xLow}: <b>${tv.cungHoangDao}</b><br><br>Kết hợp với Can Chi <b>${tv.canChi}</b> và Mệnh <b>${tv.menh}</b>, đây là bộ "tam giác tính cách" quyết định phần lớn cách ${xLow} yêu và được yêu.`, null, false, () => showTopicSuggestions(k));
+
+        // ── Tam hợp / Lục hợp ──
+        } else if (/tam hợp|lục hợp|địa chi|năm sinh hợp|sinh năm nào hợp/i.test(msg)) {
+            const k = topicKey || 'tam-hop';
+            botSay(`⭕ <b>Tam Hợp / Lục Hợp</b> của ${xLow} (${tv.chiStr}):<br><br>Hợp nhất với: <b>${tv.numMatch}</b><br>Năm sinh lý tưởng: <b>${tv.partners}</b><br><br>Người sinh năm này có Địa Chi tương hợp — duyên tình thường bền và ít xung đột.`, null, false, () => showTopicSuggestions(k));
+
+        // ── Phong cách yêu / điểm mù ──
+        } else if (/phong cách yêu|yêu thế nào|yêu ra sao|tính cách|điểm mạnh|điểm yếu|điểm mù/i.test(msg)) {
+            const k = topicKey || 'phong-cach';
+            botSay(`💗 <b>Phong cách yêu</b> — Mệnh ${tv.menh}:<br><br>${tv.loveStyle}<br><br>⚡ <b>Điểm mù cần chú ý:</b> ${tv.weakPoint}`, null, false, () => showTopicSuggestions(k));
+
+        // ── Sợ yêu / sợ bị tổn thương ──
+        } else if (/sợ yêu|sợ bị tổn thương|sợ bị bỏ|không dám yêu|không dám mở lòng|rào cản tình cảm/i.test(msg)) {
+            const k = topicKey || 'so-yeu';
+            botSay(`💗 Nỗi sợ này rất con người — và lá số của ${xLow} lý giải được vì sao.<br><br>Mệnh <b>${tv.menh}</b> thường có <b>${tv.weakPoint}</b> — khiến ${xLow} dễ đặt kỳ vọng cao và khi thất vọng thì rào lòng lại.<br><br>Nhưng đây cũng chính là năng lượng giúp ${xLow} yêu rất sâu khi gặp đúng người. <b>${tv.fortune}</b><br><br>Bước đầu tiên không phải "tìm người" — mà là hiểu chính mình. Và mình đang ở đây để giúp ${xLow} làm điều đó. 🌸`, null, false, () => showTopicSuggestions(k));
+
+        // ── Tự tin / thu hút ──
+        } else if (/tự tin|thu hút|hấp dẫn hơn|làm sao để|người ta chú ý|cách tiếp cận/i.test(msg)) {
+            const k = topicKey || 'tu-tin';
+            botSay(`✨ Từ góc nhìn Tử Vi — <b>sức hút tự nhiên</b> của ${xLow} đến từ:<br><br>🎯 Mệnh <b>${tv.menh}</b>: ${tv.loveStyle}<br>🔢 Số chủ đạo <b>${tv.lifePathNumber}</b>: ${tv.numType}<br><br>Màu sắc tăng vượng khí: <b>${tv.luckyColors}</b><br>Hướng xuất hành may mắn: <b>${tv.luckyDirection}</b><br><br>Sức hút không phải là giả tạo — mà là sống đúng với bản mệnh của mình. ${xLow} đã có sẵn những điều đó rồi! 💪`, null, false, () => showTopicSuggestions(k));
+
+        // ── Gặp người mới ──
+        } else if (/gặp người mới|làm quen|bắt đầu lại|tìm người yêu|đi hẹn hò|cách tìm/i.test(msg)) {
+            const k = topicKey || 'gap-moi';
+            botSay(`🌺 ${x} đang sẵn sàng mở ra một chương mới — đây là dấu hiệu tốt!<br><br>Theo lá số, ${xLow} hợp nhất với người sinh năm <b>${tv.partners}</b> (Tam Hợp / Lục Hợp).<br><br>Lời khuyên thực tế:<br>• Màu may mắn <b>${tv.luckyColors}</b> — mặc khi đi gặp gỡ<br>• Hướng xuất hành: <b>${tv.luckyDirection}</b><br>• <b>${tv.fortune}</b><br><br>Nối Duyên có thể giúp ${xLow} gặp đúng người theo đúng bản mệnh! 🧧`, null, false, () => showTopicSuggestions(k));
+
+        // ── Tử vi có chính xác không ──
+        } else if (/tử vi có chính xác|có nên tin|tin tử vi|tử vi có đúng|phong thủy có thật|khoa học/i.test(msg)) {
+            const k = topicKey || 'tin-tuvi';
+            botSay(`🔮 Câu hỏi rất hay! Mình hiểu sự hoài nghi này.<br><br>Tử Vi không phải là "tiên tri số phận" — mà là <b>bản đồ tính cách & năng lượng</b> được đúc kết từ hàng nghìn năm quan sát con người.<br><br>Ví dụ: Mệnh <b>${tv.menh}</b> của ${xLow} mô tả đúng không? ${tv.core.substring(0, 120)}...<br><br>Nối Duyên dùng Tử Vi như một <b>công cụ lọc ban đầu</b> — ghép người có mệnh tương hợp để tăng xác suất hòa hợp lâu dài. 💑`, null, false, () => showTopicSuggestions(k));
+
+        // ── Kết hôn ──
+        } else if (/bao lâu.*kết hôn|khi nào kết hôn|bao giờ lấy chồng|bao giờ lấy vợ|vận hôn nhân|hôn nhân/i.test(msg)) {
+            const k = topicKey || 'ket-hon';
+            botSay(`💍 Hôn nhân trong Tử Vi không có "deadline cố định" — mà phụ thuộc vào <b>vận trình tình duyên</b> của từng người.<br><br>Với lá số của ${xLow} (<b>${tv.canChi} — Mệnh ${tv.menh}</b>):<br><br>🌸 ${tv.fortune}<br><br>Điều quan trọng hơn là gặp <b>đúng người</b> — đúng mệnh, đúng thời điểm — hơn là vội vàng. Nối Duyên giúp ${xLow} tối ưu xác suất đó theo đúng bản mệnh! 🧧`, null, false, () => showTopicSuggestions(k));
+
+        // ── Người nước ngoài ──
+        } else if (/người nước ngoài|tây|foreigner|ngoại quốc|duyên quốc tế|yêu người ngoại/i.test(msg)) {
+            const k = topicKey || 'nuoc-ngoai';
+            botSay(`🌏 Thú vị! Trong Tử Vi, "duyên quốc tế" thường liên quan đến Cung Mệnh có sao Thiên Mã hoặc mệnh Kim/Thủy — vốn dễ hòa hợp với nhiều nền văn hóa.<br><br>Mệnh <b>${tv.menh}</b> của ${xLow} — ${tv.match}<br><br>Duyên với người nước ngoài hoàn toàn có thể — điều quan trọng là <b>sự tương hợp về giá trị sống và bản mệnh</b>, không phụ thuộc quốc tịch. 🌸`, null, false, () => showTopicSuggestions(k));
+
+        // ── Nối Duyên có gì / dịch vụ ──
+        } else if (/nối duyên|dịch vụ|ghép đôi|có gì|giới thiệu|hệ sinh thái/i.test(msg)) {
+            const k = topicKey || 'dich-vu';
+            botSay(`Nối Duyên là hệ sinh thái ghép đôi bằng Tử Vi & Ngũ Hành tại TP.HCM 🧧<br><br>✅ Phân tích Tử Vi chuyên sâu<br>✅ Ghép đôi theo bản mệnh (không quẹt random)<br>✅ Setup buổi hẹn tại café thực tế<br>✅ Duyên App — ưu đãi & tích điểm Duyên Coin<br>✅ Duyên Box — hộp quà bất ngờ<br>✅ Duyên Store — mua sắm tình yêu<br><br>🎁 <b>${x} đang được tặng 50 Duyên Coin</b> khi đăng ký!`);
+            chatbotState.askedTopics.add(k);
+            setTimeout(() => showPackages(), 1500);
+
+        // ── Gói / đăng ký / giá ──
+        } else if (/gói|bảng giá|pricing|đăng ký|190k|490k|1990k|bao nhiêu tiền|phí/i.test(msg)) {
+            showPackages();
+
+        // ── Default ──
+        } else {
+            botSay(`💎 Với lá số <b>${tv.canChi} — Mệnh ${tv.menh}</b>:<br><br>${tv.core.substring(0, 160)}...<br><br>${xLow} muốn mình phân tích sâu thêm chủ đề nào?`, null, false, () => showTopicSuggestions(null));
+        }
+    }
+
+    // ─── Package display & Payment ───
+    function showPackages() {
+        const x = chatbotState.gender === 'nam' ? 'Anh' : 'Chị';
+        botSay(`Dưới đây là 3 gói dịch vụ của Nối Duyên — ${x.toLowerCase()} chọn gói phù hợp nhé:`);
+
+        setTimeout(() => {
+            const m = getChatMessages();
+            const bubble = document.createElement('div');
+            bubble.className = 'chat-bubble bot';
+            bubble.style.maxWidth = '95%';
+
+            const packages = [
+                { id: 'kham-pha', name: '🔍 Gói Khám Phá', price: '190K', desc: 'Ghép đôi 1 lần · Báo cáo duyên số', coins: 20, amount: 95000 },
+                { id: 'noi-duyen', name: '⭐ Gói Nối Duyên', price: '490K', desc: 'Hẹn hò + Setup café + Duyên App', coins: 50, amount: 245000, popular: true },
+                { id: 'premium', name: '👑 Premium', price: '1.990K', desc: '3 tháng · Ghép 3 lần/tháng · VIP', coins: 250, amount: 995000 }
+            ];
+
+            packages.forEach(pkg => {
+                const card = document.createElement('div');
+                card.className = 'chat-package-card' + (pkg.popular ? ' selected' : '');
+                card.innerHTML = `
+                    ${pkg.popular ? '<div style="font-size:0.7rem;color:var(--coral);font-weight:700;margin-bottom:4px;">⭐ PHỔ BIẾN NHẤT</div>' : ''}
+                    <div class="chat-package-name">${pkg.name}</div>
+                    <div class="chat-package-price">${pkg.price} <span style="font-size:0.8rem;color:#888;font-weight:400;">· Đặt cọc 50%</span></div>
+                    <div class="chat-package-desc">${pkg.desc} · <b>+${pkg.coins} Duyên Coin</b></div>
+                `;
+                card.addEventListener('click', () => selectPackage(pkg));
+                bubble.appendChild(card);
+            });
+            m.appendChild(bubble); scrollChat();
+        }, 1200);
+    }
+
+    function selectPackage(pkg) {
+        chatbotState.package = pkg.id;
+        chatbotState.duyenCoin = pkg.coins;
+        userSay(`Chọn ${pkg.name} — ${pkg.price}`);
+
+        const pkgNames = { 'kham-pha': 'Khám Phá', 'noi-duyen': 'Nối Duyên Combo', 'premium': 'Nối Duyên Premium' };
+        const pkgName = pkgNames[pkg.id];
+        const phone = chatbotState.phone || '0000000000';
+        const payContent = `NOI DUYEN ${phone}`;
+        const qrUrl = `https://img.vietqr.io/image/VCB-0261003491045-compact2.jpg?amount=${pkg.amount}&addInfo=${encodeURIComponent(payContent)}&accountName=${encodeURIComponent('LE VIET HUNG')}`;
+
+        // Sync to Google Sheet
+        sendToGoogleSheet({
+            timestamp: new Date().toLocaleString('vi-VN'),
+            source: 'chatbot-package-select',
+            name: chatbotState.name,
+            gender: chatbotState.gender === 'nam' ? 'Nam' : 'Nữ',
+            birthday: chatbotState.birthday,
+            phone: chatbotState.phone,
+            status: 'Chờ Thanh Toán (Chatbot)',
+            package: pkgName,
+            duyenCoin: pkg.coins,
+            note: `Chọn gói ${pkgName} · +${pkg.coins} Duyên Coin`
+        });
+        if (typeof fbq !== 'undefined') fbq('track', 'InitiateCheckout', { content_name: pkgName, value: pkg.amount, currency: 'VND' });
+
+        const x = chatbotState.gender === 'nam' ? 'Anh' : 'Chị';
+
+        setTimeout(() => {
+            // Show payment info with QR inline
+            botSayRaw(`<div style="text-align:center;">
+                <div style="font-weight:700;color:var(--deep-rose);margin-bottom:8px;">💰 Thanh toán gói ${pkgName}</div>
+                <div style="font-size:0.88rem;color:#666;margin-bottom:12px;">Đặt cọc 50%: <b>${pkg.amount.toLocaleString('vi-VN')}đ</b></div>
+                <div style="background:#fff;border-radius:12px;padding:10px;display:inline-block;box-shadow:0 2px 10px rgba(0,0,0,0.08);margin-bottom:12px;">
+                    <img src="${qrUrl}" alt="QR Thanh toán" style="width:180px;height:180px;object-fit:contain;border-radius:8px;">
+                </div>
+                <div style="font-size:0.82rem;color:#555;text-align:left;background:#f8f8fa;padding:10px 12px;border-radius:8px;line-height:1.6;">
+                    🏦 <b>Vietcombank</b><br>
+                    💳 <b>0261003491045</b> — LE VIET HUNG<br>
+                    📝 Nội dung: <b>${payContent}</b>
+                </div>
+                <div style="margin-top:8px;font-size:0.8rem;color:var(--coral);">🎁 +${pkg.coins} Duyên Coin sau thanh toán</div>
+            </div>`);
+        }, 500);
+
+        setTimeout(() => {
+            botSay(`Sau khi chuyển khoản, ${x.toLowerCase()} bấm nút bên dưới để xác nhận nhé:`, [
+                { text: '✅ Tôi đã chuyển khoản', action: () => confirmPayment(pkgName, pkg.amount, pkg.coins) },
+                { text: '❓ Tôi cần tư vấn thêm', action: () => sendToAI('Tôi muốn tư vấn thêm trước khi đăng ký. Hãy nói cho tôi biết vì sao nên ghép đôi bằng tử vi?') }
+            ]);
+        }, 1800);
+    }
+
+    function confirmPayment(pkgName, price, coins) {
+        botSay('⏳ Đang xác nhận thanh toán...');
+
+        sendToGoogleSheet({
+            timestamp: new Date().toLocaleString('vi-VN'),
+            source: 'chatbot-payment-confirm',
+            name: chatbotState.name,
+            gender: chatbotState.gender === 'nam' ? 'Nam' : 'Nữ',
+            birthday: chatbotState.birthday,
+            phone: chatbotState.phone,
+            status: 'Đã Thanh Toán Khách Báo (Chatbot)',
+            package: pkgName,
+            duyenCoin: coins,
+            note: `Thanh toán ${price.toLocaleString('vi-VN')}đ · +${coins} Duyên Coin`
+        });
+        if (typeof fbq !== 'undefined') fbq('track', 'Purchase', { content_name: pkgName, value: price, currency: 'VND' });
+
+        const x = chatbotState.gender === 'nam' ? 'Anh' : 'Chị';
+
+        setTimeout(() => {
+            botSayRaw(`<div style="background:linear-gradient(135deg,#c2185b,#ff6b8a);color:white;padding:18px;border-radius:14px;text-align:center;margin:-2px -6px;">
+                <div style="font-size:2rem;margin-bottom:8px;">🎊</div>
+                <div style="font-size:1.1rem;font-weight:800;margin-bottom:6px;">Đăng ký thành công!</div>
+                <div style="font-size:0.9rem;opacity:0.9;">Cảm ơn ${x} <b>${chatbotState.name}</b></div>
+                <div style="display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:10px;">
+                    <span style="background:rgba(255,255,255,0.2);padding:3px 10px;border-radius:16px;font-size:0.8rem;">✅ ${pkgName}</span>
+                    <span style="background:rgba(255,255,255,0.2);padding:3px 10px;border-radius:16px;font-size:0.8rem;">🪙 +${coins} Coin</span>
+                </div>
+            </div>`);
+        }, 2000);
+
+        setTimeout(() => {
+            botSay(`Chuyên viên Nối Duyên sẽ liên hệ ${x.toLowerCase()} trong vòng <b>24 giờ</b> để bắt đầu hành trình ghép đôi. 💕<br><br>Trong thời gian chờ, ${x.toLowerCase()} có thể khám phá <b>Duyên App</b> — ưu đãi & tích điểm Duyên Coin!`, [
+                { text: '🎁 Mở Duyên App', action: () => { closeChatbot(); openDuyenApp(); } },
+                { text: '🔄 Đăng ký cho người khác', action: () => resetChatbot() },
+                { text: '💬 Hỏi thêm về tử vi', action: () => sendToAI('Mình muốn biết thêm về vận trình tình duyên sắp tới.') }
+            ]);
+            if (window.showToast) showToast('🧧 Đăng ký thành công qua Trợ Lý Duyên!', 'success', 6000);
+        }, 4000);
+    }
+
+    function resetChatbot() {
+        chatbotState.step = 0;
+        chatbotState.name = ''; chatbotState.gender = ''; chatbotState.birthday = '';
+        chatbotState.birthTime = ''; chatbotState.phone = ''; chatbotState.package = '';
+        chatbotState.duyenCoin = 0; chatbotState.tuViData = null;
+        chatbotState.isProcessing = false;
+        chatbotState.askedTopics = new Set();
+        getChatMessages().innerHTML = '';
+        setChatInput(true, 'Nhập họ tên của bạn...');
+        chatbotState.step = 2;
+        setTimeout(() => botSay('Sẵn sàng phân tích cho người tiếp theo! 🌸 Cho mình biết <b>Họ tên</b> nhé?'), 400);
+    }
+
+    // ✅ Query Sheet bằng fetch (thay JSONP — hoạt động trên cả mobile)
+    function querySheetUserInfo(phone) {
+        const url = GOOGLE_SHEET_URL +
+                   '?action=getUserInfo' +
+                   '&phone=' + encodeURIComponent(phone);
+
+        fetch(url, { method: 'GET', mode: 'cors' })
+            .then(r => {
+                if (!r.ok) throw new Error('HTTP ' + r.status);
+                return r.json();
+            })
+            .then(data => {
+                console.log('📊 Fetch received:', data);
+                handleSheetUserDataCallback(data);
+            })
+            .catch(err => {
+                console.error('❌ Fetch error:', err);
+                botSay('❌ Lỗi kết nối. Vui lòng nhập lại SĐT!');
+                setChatInput(true, 'Nhập SĐT...');
+                chatbotState.isProcessing = false;
+            });
+        console.log('🔍 Fetch request sent:', url);
+    }
+
+    // ✅ Callback xử lý dữ liệu từ Sheet khi user nhập SĐT (flow "Có rồi")
+    window.handleSheetUserDataCallback = function(data) {
+        console.log('📊 Dữ liệu từ Sheet:', data);
+        chatbotState.isProcessing = false;
+
+        if (data && data.status === 'found' && data.user) {
+            const user = data.user;
+            chatbotState.name = user.name;
+            chatbotState.gender = user.gender === 'Nam' ? 'nam' : 'nữ';
+            chatbotState.birthday = user.dob || '';
+            chatbotState.birthTime = user.birthTime || '';
+
+            // Hiển thị thông tin tìm thấy (format ngày sinh đúng)
+            const x = chatbotState.gender === 'nam' ? 'Anh' : 'Chị';
+            const genderText = chatbotState.gender === 'nam' ? '👨 Nam' : '👩 Nữ';
+            // Parse dob: từ ISO (2001-06-17T17:00:00.000Z) → DD/MM/YYYY
+            const dobFormatted = chatbotState.birthday ? new Date(chatbotState.birthday).toLocaleDateString('vi-VN') : '';
+            botSay(`✅ Tuyệt! Tìm thấy thông tin của ${x}:<br><br><b>${user.name}</b><br>${genderText}<br>Sinh: ${dobFormatted}`);
+
+            // Hỏi xác nhận với 2 nút (không dùng showTopicSuggestions)
+            setTimeout(() => {
+                botSay('Thông tin trên có đúng không?', null, false, () => {
+                    // Callback này chạy sau khi bubble render xong
+                    setChatInput(false, '');
+
+                    // Tìm bubble mới nhất chứa "Thông tin trên có đúng không?"
+                    const m = getChatMessages();
+                    const bubbles = m.querySelectorAll('.chat-bubble.bot');
+                    let targetBubble = null;
+
+                    // Lấy bubble cuối cùng (mới nhất)
+                    for (let i = bubbles.length - 1; i >= 0; i--) {
+                        if (bubbles[i].textContent.includes('Thông tin trên có đúng không?')) {
+                            targetBubble = bubbles[i];
+                            break;
+                        }
+                    }
+
+                    if (targetBubble && !targetBubble.querySelector('.chat-options')) {
+                        const optDiv = document.createElement('div');
+                        optDiv.className = 'chat-options';
+
+                        const btnYes = document.createElement('button');
+                        btnYes.className = 'chat-option-btn';
+                        btnYes.textContent = '✅ Đúng rồi';
+                        btnYes.addEventListener('click', () => {
+                            optDiv.querySelectorAll('.chat-option-btn').forEach(b => b.disabled = true);
+                            userSay('✅ Đúng rồi');
+                            setTimeout(() => proceedToTuViAnalysis(), 300);
+                        });
+                        optDiv.appendChild(btnYes);
+
+                        const btnNo = document.createElement('button');
+                        btnNo.className = 'chat-option-btn';
+                        btnNo.textContent = '❌ Sai, nhập lại';
+                        btnNo.addEventListener('click', () => {
+                            optDiv.querySelectorAll('.chat-option-btn').forEach(b => b.disabled = true);
+                            userSay('❌ Sai, nhập lại');
+                            setTimeout(() => {
+                                chatbotState.step = 2;
+                                botSay('Vậy bạn tên gì? 🌸');
+                                setChatInput(true, 'Nhập họ tên...');
+                            }, 300);
+                        });
+                        optDiv.appendChild(btnNo);
+
+                        targetBubble.appendChild(optDiv);
+                        scrollChat();
+                        console.log('✅ Nút lựa chọn đã được thêm');
+                    } else {
+                        console.log('❌ Không tìm thấy target bubble hoặc đã có options');
+                    }
+                });
+            }, 600);
+        } else {
+            botSay('❌ Không tìm thấy thông tin. Vui lòng nhập lại SĐT!');
+            chatbotState.step = 12;
+            setChatInput(true, 'Nhập SĐT (0xxx xxxxxx)...');
+        }
+    };
+
+    // ✅ Tiếp tục phân tích tử vi sau khi xác nhận thông tin từ Sheet
+    function proceedToTuViAnalysis() {
+        chatbotState.step = 10;
+        setChatInput(true, 'Hỏi Trợ Lý Duyên bất cứ điều gì...');
+
+        // Phân tích tử vi
+        const tv = analyzeTuVi(chatbotState.birthday, chatbotState.birthTime, chatbotState.gender);
+        chatbotState.tuViData = tv;
+
+        // Gửi lead tới Google Sheet
+        sendToGoogleSheet({
+            timestamp: new Date().toLocaleString('vi-VN'),
+            source: 'chatbot-tro-ly-duyen',
+            name: chatbotState.name,
+            gender: chatbotState.gender === 'nam' ? 'Nam' : 'Nữ',
+            birthday: chatbotState.birthday,
+            birthTime: chatbotState.birthTime || 'Không rõ',
+            phone: chatbotState.phone,
+            email: '',
+            note: 'Từ Trợ Lý Duyên AI Chatbot (Lấy từ Sheet)',
+            referralCode: genReferralCode(chatbotState.phone),
+            canChi: tv.canChi, menh: tv.menh,
+            cungHoangDao: tv.cungHoangDao,
+            lifePathNumber: tv.lifePathNumber,
+            numType: tv.numType,
+            hopMenh: tv.hopMenh,
+            numMatch: tv.numMatch,
+            duyenScore: tv.duyenScore,
+            tuViSummary: tv.summary,
+            status: 'Chatbot Lead',
+            package: 'Đo Duyên Miễn Phí (AI Chatbot)',
+            core: tv.core, loveStyle: tv.loveStyle,
+            weakPoint: tv.weakPoint, partners: tv.partners,
+            luckyColors: tv.luckyColors, luckyNumbers: tv.luckyNumbers,
+            luckyDirection: tv.luckyDirection, fortune: tv.fortune,
+            suNghiep: tv.suNghiep, sucKhoe: tv.sucKhoe,
+            gioTrait: tv.gioTrait,
+            canMeaning: tv.canMeaning, chiMeaning: tv.chiMeaning
+        });
+
+        // Hiển thị flow phân tích tử vi (giống onPhoneDone)
+        botSay('⏳ <b>Đang quét lá số Tử Vi...</b><br><i>Thiên Can · Địa Chi · Ngũ Hành · Nạp Âm · Cung Hoàng Đạo...</i>');
+
+        const x = chatbotState.gender === 'nam' ? 'Anh' : 'Chị';
+
+        setTimeout(() => {
+            botSayRaw(`<div style="background:linear-gradient(135deg,#c2185b,#ff6b8a);color:white;padding:16px;border-radius:14px;margin:-2px -6px;">
+                <div style="font-size:0.72rem;letter-spacing:2px;text-transform:uppercase;opacity:0.8;margin-bottom:4px;">⭐ LÁ SỐ CỦA ${x.toUpperCase()}</div>
+                <div style="font-size:1.2rem;font-weight:800;margin-bottom:8px;">${chatbotState.name}</div>
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                    <span style="background:rgba(255,255,255,0.2);padding:3px 10px;border-radius:16px;font-size:0.82rem;">🌿 ${tv.canChi}</span>
+                    <span style="background:rgba(255,255,255,0.2);padding:3px 10px;border-radius:16px;font-size:0.82rem;">🔥 Mệnh ${tv.menh}</span>
+                    <span style="background:rgba(255,255,255,0.2);padding:3px 10px;border-radius:16px;font-size:0.82rem;">♈ ${tv.cungHoangDao}</span>
+                    <span style="background:rgba(255,255,255,0.2);padding:3px 10px;border-radius:16px;font-size:0.82rem;">🔢 Số ${tv.lifePathNumber} — ${tv.numType}</span>
+                </div>
+            </div>`);
+        }, 2200);
+
+        setTimeout(() => {
+            botSay(`💎 <b>Bản mệnh:</b> ${tv.core.substring(0, 120)}...`);
+        }, 3500);
+
+        setTimeout(() => {
+            botSay(`⚡ Lá số của ${x.toLowerCase()} đang có tín hiệu <b>dịch chuyển lớn ở cung Phu Thê</b>. Mình nhận thấy một <b>xung khắc nhẹ</b> cần được giải mã chi tiết...<br><br>🔥 <i>${tv.fortune.substring(0, 120)}...</i>`);
+        }, 5000);
+
+        setTimeout(() => {
+            botSay(`${x} có thể hỏi mình bất cứ điều gì về tử vi, tình duyên, phong thủy. Chọn chủ đề ${x.toLowerCase()} muốn khám phá:`, null, false, () => {
+                showTopicSuggestions(null);
+            });
+        }, 7000);
+    }
+    </script>
+
+    <!-- Chatbot HTML -->
+    <div class="chatbot-container" id="chatbot-container">
+        <div class="chatbot-header">
+            <div class="chatbot-header-left">
+                <div class="chatbot-avatar">🔮</div>
+                <div>
+                    <div class="chatbot-name">Trợ Lý Duyên ✦</div>
+                    <div class="chatbot-status"><span class="dot"></span> Chuyên gia Tử Vi Online</div>
+                </div>
+            </div>
+            <button class="chatbot-close" onclick="closeChatbot()">✕</button>
+        </div>
+        <div class="chatbot-messages" id="chatbot-messages"></div>
+        <div class="chatbot-input-area">
+            <input type="text" id="chatbot-input" placeholder="Nhập tin nhắn..." autocomplete="off"
+                onkeydown="if(event.key==='Enter')handleChatInput()">
+            <button class="chatbot-send-btn" onclick="handleChatInput()">➤</button>
+        </div>
+    </div>
+
+</body>
+
+</html>
